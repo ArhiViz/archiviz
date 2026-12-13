@@ -1,553 +1,371 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARCHVIZ</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wizualizacje architektoniczne 3D, spacery 360° i filmy dla deweloperów oraz biur architektonicznych.">
+<title>ARCHIVIZ | Wizualizacje architektoniczne 3D</title><link rel="icon" href="assets/znak.svg"><link rel="stylesheet" href="style.css?v=69">
+<script src="script.js?v=91" defer></script>
+<link rel="stylesheet" href="responsive.css?v=47"><link rel="stylesheet" href="exterior-color-v87.css"><link rel="stylesheet" href="od-ukladu-v95.css"><link rel="stylesheet" href="oferta-portfolio-v115.css"><link rel="stylesheet" href="home-films-v122.css"><script defer src="home-films-v122.js"></script><link rel="stylesheet" href="tour-alignment-v124.css"><link rel="stylesheet" href="marketing-portfolio-v129.css">
+<script defer src="marketing-portfolio-v129.js"></script><style>#uslugi-dodatkowe .compare-rooftop,#uslugi-dodatkowe .compare-motion{aspect-ratio:16/9;width:100%}.compare-rooftop .compare-shot{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:none}.compare-rooftop .compare-before .compare-shot{filter:none}.compare-motion .compare-shot{display:block;width:100%;height:100%;object-fit:cover;background:none}.compare-motion .compare-before .compare-shot{filter:none}.compare-motion .compare-divider{z-index:2}.compare-motion .compare-range{z-index:3}.compare-motion video{transform:scale(var(--quality-zoom,1));transform-origin:50% 50%}@media(prefers-reduced-motion:reduce){.compare-motion video{transform:none}}.video-quality-controls{display:flex;align-items:center;gap:.55rem;margin-top:.32rem}.video-quality-play{width:2rem;height:1.75rem;padding:0;border:1px solid #416777;border-radius:.3rem;background:#0b1c28;color:#e3ffff;cursor:pointer;font:inherit}.video-quality-seek{flex:1;min-width:0;margin:0;accent-color:#69ebe5}.video-quality-controls :focus-visible{outline:2px solid #7dfff8;outline-offset:3px}</style><style>@media(pointer:coarse){.video-quality-controls{gap:.65rem}.video-quality-play{width:2.75rem;height:2.75rem}.video-quality-seek{min-height:2.75rem}.compare-motion .compare-divider span{width:2.75rem;height:2.75rem}}</style><link rel="alternate" hreflang="pl" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="stylesheet" href="language-v144.css"><script src="language.js"></script></head>
 <body>
+<svg class="local-photo-filters" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="archiviz-micro-detail" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feConvolveMatrix order="3" kernelMatrix="0 -.08 0 -.08 1.32 -.08 0 -.08 0" edgeMode="duplicate" preserveAlpha="true"/>
+  </filter>
+</svg>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="header cover-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="ARCHIVIZ — strona główna"><span>ARCHIVIZ</span><i></i></a><div class="archive-language" role="group" aria-label="Język strony" data-language-nav><a href="index.html" lang="pl" hreflang="pl" aria-label="Polski" aria-current="true">PL</a><a href="index.en.html" lang="en" hreflang="en" aria-label="English">EN</a></div><span class="brand-caption">Wizualizacje<br>architektoniczne</span><button type="button" class="menu" aria-controls="nawigacja" aria-expanded="false">Menu</button><nav id="nawigacja" aria-label="Menu główne"><button type="button" aria-disabled="true">O nas</button><a class="cover-portfolio-link" href="portfolio.html">Portfolio</a><details class="offer-nav"><summary>Oferta <span class="chev" aria-hidden="true"></span></summary><ul class="offer-nav-list"><li><a href="#wizualizacje-zewnetrzne">Wizualizacje zewnętrzne</a></li><li><a href="#wizualizacje-wnetrz">Wizualizacje wnętrz</a></li><li><a href="#rzuty-3d">Rzuty 3D mieszkań</a></li><li><a href="#spacery-360">Spacery wirtualne 360°</a></li><li><a href="#animacja-architektoniczna">Animacja architektoniczna</a></li><li><a href="#karty-mieszkan">Karty mieszkań</a></li><li><a href="#pelny-marketing">Pełny marketing projektu</a></li><li><a href="#uslugi-dodatkowe">Usługi dodatkowe</a></li></ul></details><a class="cover-nav-link" href="#proces">Proces</a><a class="cover-nav-link" href="kontakt.html">Kontakt</a></nav><a class="btn small header-cta" href="kontakt.html#zapytanie">Wyceń projekt <span aria-hidden="true">⟶</span></a></div></header>
+<main id="tresc">
+<div class="section-journey"><section id="start" class="hero dusk-hero" aria-labelledby="hero-title">
+<div class="dusk-scene"><img src="assets/hero-no-fire-v54.webp" alt="Nowoczesny dom z kamienną elewacją i rozświetlonym tarasem o zmierzchu" class="hero-img" fetchpriority="high">
+<canvas class="dusk-motion" aria-hidden="true"></canvas></div>
+<div class="wrap hero-copy"><p class="eyebrow">Wizualizacje architektoniczne</p><h1 id="hero-title">Zobacz architekturę,<br> zanim powstanie</h1><p class="lead">Fotorealistyczne wizualizacje, które pomagają sprzedawać, projektować i budować lepszą architekturę.</p><div class="actions"><a class="btn primary" href="portfolio.html">Zobacz realizacje <span aria-hidden="true">⟶</span></a><a class="btn" href="kontakt.html#zapytanie">Zapytaj o ofertę</a></div>
+<ul class="hero-badges" aria-label="Zakres usług"><li><span class="badge-icon" aria-hidden="true"><span class="solid-mark"><svg viewBox="0 0 24 24"><defs><g id="cover-icon-0"><path d="M12 2.8 20.7 7.8 12 12.6 3.3 7.8z" fill="#9efcf1"/><path d="M3.3 7.8 12 12.6v9l-8.7-5z" fill="#2fabae"/><path d="M12 12.6 20.7 7.8v8.8L12 21.6z" fill="#157379"/></g></defs><use class="icon-side side-deep" href="#cover-icon-0"/><use class="icon-side side-near" href="#cover-icon-0"/><use class="icon-face" href="#cover-icon-0"/></svg></span></span><span>Wizualizacje<br>3D i animacje</span></li><li><span class="badge-icon" aria-hidden="true"><span class="solid-mark"><svg viewBox="0 0 24 24"><defs><g id="cover-icon-1"><rect x="4" y="5" width="16" height="14" rx="1.7" fill="#143a44" stroke="#8ff8ee"/><path d="m5 17 5.2-5 3.1 3.2 2.2-2.8 3.5 4.7z" fill="#5adbd5"/><circle cx="9" cy="9" r="1.35" fill="#e1fff7"/></g></defs><use class="icon-side side-deep" href="#cover-icon-1"/><use class="icon-side side-near" href="#cover-icon-1"/><use class="icon-face" href="#cover-icon-1"/></svg></span></span><span>Fotorealistyczne<br>kadry</span></li><li><span class="badge-icon" aria-hidden="true"><span class="solid-mark"><svg viewBox="0 0 24 24"><defs><g id="cover-icon-2"><path d="M8.2 14.8 5 13.4l2.8-4 3.4.3m.6 8.7 1.6 2.7 3.8-3.1-.4-3.2" fill="#3baeb4"/><path d="M8.1 13.8c1.7-6.2 6.8-9.9 12-10-.2 5.3-3.5 10.1-9.7 12.7z" fill="#9af9ec"/><circle cx="15.3" cy="9" r="1.7" fill="#165666"/><path d="m8 17-3.7 3.6.7-3.5z" fill="#61f0d7"/></g></defs><use class="icon-side side-deep" href="#cover-icon-2"/><use class="icon-side side-near" href="#cover-icon-2"/><use class="icon-face" href="#cover-icon-2"/></svg></span></span><span>Wsparcie<br>sprzedaży inwestycji</span></li></ul></div>
+<div class="hero-bridge" aria-hidden="true"></div><canvas class="living-lines hero-lines" aria-hidden="true"></canvas>
+</section>
+<section class="section portfolio-stage portfolio-home" id="portfolio">
 
-    <div class="bg-glow-1"></div>
-    <div class="bg-glow-2"></div>
-    <canvas id="bg-canvas"></canvas>
-
-    <header class="main-header">
-        <div class="header-container">
-            <div class="logo">
-                <span class="logo-box">A</span> 
-                <span class="logo-text">ARCHIVIZ</span>
-            </div>
-
-            <nav class="nav-menu">
-                <a href="#">Strona główna</a>
-                <a href="#portfolio">Portfolio</a>
-                <a href="#process">Proces</a>
-                <a href="#business">Efekt biznesowy</a>
-                <a href="#price">Cennik</a>
-                <a href="#faq">FAQ</a>
-                <a href="#cta">Kontakt</a>
-            </nav>
-
-            <div id="header" class="header-contacts">
-                <a href="tel:+48734152755" class="phone-link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                    +48 734 152 755
-                </a>
-                <a href="mailto:archiviz.pl@gmail.com" class="email-link">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-                    archiviz.pl@gmail.com
-                </a>
-            </div>
+<canvas class="living-lines portfolio-lines" aria-hidden="true"></canvas><div class="blueprint-field" aria-hidden="true">
+<svg class="holo house-holo" viewBox="0 0 250 180" fill="none" stroke="currentColor">
+<path d="M37 78 121 28l82 29-83 52zM37 78v58l83 31 83-50V57M120 109v58M54 88v41l22 8V96m15 6v41l17 6v-41m26 8 50-30v29l-50 30zM53 74l67-40 68 23-68 42zM37 142l83 32 88-51M24 76v63m-5-63h10m-10 63h10"/>
+<path stroke-dasharray="3 4" d="M24 125H212M120 23v148m-87-92 173-27"/><circle cx="120" cy="109" r="4"/><circle cx="202" cy="58" r="3"/>
+</svg>
+<svg class="holo plan-holo" viewBox="0 0 240 180" fill="none" stroke="currentColor">
+<path d="M31 31h175v114H31zM39 39h159v98H39zM107 39v43h24v55m-92-54h68m24 13h67M63 40v26h-22M162 115h31v22m-44-78h37v21h-37zM56 100h34v23H56zM53 27v-8m131 8v-8m-131 4h131m26 24h12m-12 77h12m-6-77v77"/>
+<path stroke-dasharray="3 4" d="M29 81h179m-94-48v111M31 153h176"/>
+</svg>
+<svg class="holo detail-holo" viewBox="0 0 180 170" fill="none" stroke="currentColor">
+<path d="m43 52 49-27 49 24-49 28zM43 52v51l49 29 49-29V49M92 77v55M56 67v29l24 14V81zM104 85l24-14v25l-24 15zM36 113l56 32 54-31M27 48v58m-4-58h9m-9 58h9"/>
+<circle cx="92" cy="79" r="65" stroke-dasharray="3 5"/>
+</svg></div><div class="wrap portfolio-inner"><p class="eyebrow">Wybrane projekty</p><h2>Portfolio</h2><p class="portfolio-intro">Realizacje ARCHIVIZ i studia wizualne: architektura, wnętrza oraz inwestycje. Wyszukaj projekt lub wybierz kategorię.</p>
+<div class="portfolio-tools" hidden><div class="filters" role="group" aria-label="Filtr projektów">
+<button type="button" aria-pressed="true" data-filter="all">Wszystkie</button><button type="button" aria-pressed="false" data-filter="zew">Zewnętrzne</button><button type="button" aria-pressed="false" data-filter="wn">Wnętrza</button><button type="button" aria-pressed="false" data-filter="video">Animacje</button><button type="button" aria-pressed="false" data-filter="360">Spacery 360°</button><button type="button" aria-pressed="false" data-filter="rzut">Rzuty 3D</button></div>
+<div class="portfolio-controls"><label><span class="sr">Szukaj projektu</span><input type="search" class="project-search" placeholder="Szukaj projektu"></label><label><span class="sr">Sortowanie</span><select class="project-sort"><option value="featured">Polecane</option><option value="az">Nazwa A–Z</option><option value="za">Nazwa Z–A</option></select></label></div></div>
+<p class="sr" id="liczba" aria-live="polite"></p><p class="portfolio-empty" hidden>Nie ma jeszcze projektów pasujących do tego wyboru.</p><div class="grid portfolio-grid" data-preview-limit="9"><article class="card project" data-cat="zew wn"><a href="projekt-nowy-horyzont.html"><div class="project-visual"><img src="assets/projects/nowy-horyzont/zimowa-ulica-v90.webp" alt="Nowy Horyzont zimą" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacje i spacery 360°</p><h3>Nowy Horyzont</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="video zew"><a href="projekt-apartamenty-zaleska.html"><div class="project-visual"><img src="assets/projects/zaleska-lv/elewacja.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 50%"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">LV Development · kampania wideo AI</p><h3>Apartamenty Załęska 15–17</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="wn"><a href="projekt-kuchnia-pod-mansarda.html"><div class="project-visual"><img src="assets/projects/kuchnia-pod-mansarda/kadr-02-v83.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Kuchnia w jasnym dębie</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="video zew"><a href="projekt-dom-w-42-sekundy.html"><div class="project-visual"><img src="assets/projects/rolka-domu/okladka.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 35%"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Studium montażu · film nieruchomościowy</p><h3>Dom w 42 sekundy</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="video zew"><a href="projekt-ogrody-po-zmroku.html"><div class="project-visual"><img src="assets/projects/ogrody-po-zmroku/poster.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 47%"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Studium filmu · od dnia do nocy</p><h3>Ogrody po zmroku</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project" data-cat="video zew"><a href="projekt-od-dzialki-do-osiedla.html"><div class="project-visual"><img src="assets/projects/od-dzialki-do-osiedla/cover.webp" alt="" loading="lazy" decoding="async"><span class="real-project-format" aria-hidden="true">▷ WIDEO</span><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Film architektoniczny</p><h3>Od działki do osiedla</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="wn rzut"><a href="projekt-od-ukladu-do-wnetrza.html"><div class="project-visual"><img src="assets/projects/od-ukladu-do-wnetrza/okladka.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Rzut 3D · etapy aranżacji</p><h3>Od układu do wnętrza</h3><span class="card-link">Zobacz projekt</span></div></a></article><article class="card project reference-card-v59" data-cat="zew"><a href="projekt-horyzont-stoku.html"><div class="project-visual"><img src="assets/projects/horyzont-stoku/kadr-01.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Studium wizualne · architektura na skarpie</p><h3>Nad Skarpą</h3><span class="link">Zobacz projekt →</span></div></a></article><article class="card project reference-card-v59 reference-card-v70" data-cat="wn"><a href="projekt-kuchnia-w-odcieniach-granatu.html"><div class="project-visual"><img src="assets/projects/kuchnia-w-odcieniach-granatu/kadr-01-v73.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Kuchnia w odcieniach granatu</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-tarasy-dnipra.html"><div class="project-visual"><img src="assets/projects/tarasy-dnipra/lato.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · budynek wielorodzinny</p><h3>Zielone Kaskady</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-na-granicy-lasu.html"><div class="project-visual"><img src="assets/projects/na-granicy-lasu/front-v83.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>→</span></span></div><div class="card-copy"><p class="label">Studium wizualne · zagospodarowanie</p><h3>Dom na granicy lasu</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn rzut"><a href="projekt-szalwia-i-swiatlo.html"><div class="project-visual"><img src="assets/projects/szalwia-i-swiatlo/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza i układ 3D</p><h3>Szałwia i światło</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-dupleks-dom-dla-dwojga.html"><div class="project-visual"><img src="assets/projects/dupleks-dom-dla-dwojga/oblot-v92.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne</p><h3>Dupleks „Dom dla dwojga”</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v71" data-cat="zew"><a href="projekt-dom-z-biurem.html"><div class="project-visual"><img src="assets/projects/dom-z-biurem/cover-v73.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · Dom mieszkalny z biurem na parterze</p><h3>Dom nad biurem</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project project-tour-v58" data-cat="360" data-tour-only hidden><a href="projekt-nowy-horyzont.html#spacer-parter"><div class="project-visual"><img src="assets/projects/nowy-horyzont/a008.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz spacer 360° <span>⟶</span></span></div><div class="card-copy"><p class="label">Nowy Horyzont · Spacer 360°</p><h3>Parter</h3><span class="card-link">Zobacz spacer 360°</span></div></a></article><article hidden class="card project project-tour-v58" data-cat="360" data-tour-only hidden><a href="projekt-nowy-horyzont.html#spacer-pietro"><div class="project-visual"><img src="assets/projects/nowy-horyzont/a010.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz spacer 360° <span>⟶</span></span></div><div class="card-copy"><p class="label">Nowy Horyzont · Spacer 360°</p><h3>Piętro</h3><span class="card-link">Zobacz spacer 360°</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v61" data-cat="wn"><a href="projekt-nyvky-park-czerwony-akcent.html"><div class="project-visual"><img src="assets/projects/nyvky-park-czerwony-akcent/kadr-04.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Czerwony akcent</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew"><a href="projekt-dworzec-w-tomaszowie-mazowieckim.html"><div class="project-visual"><img src="assets/projects/dworzec-w-tomaszowie-mazowieckim/cover-zima-v58.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Architektura kolejowa</p><h3>Dworzec w Tomaszowie Mazowieckim</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v61" data-cat="wn"><a href="projekt-mieszkanie-dla-mlodej-pary.html"><div class="project-visual"><img src="assets/projects/mieszkanie-dla-mlodej-pary/kadr-05.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Szmaragdowe 52 m²</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="wn video"><a href="projekt-biuro-it-kijow.html"><div class="project-visual"><img src="assets/projects/biuro-it-kijow/office-6.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne</p><h3>Biuro firmy IT</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v61" data-cat="wn"><a href="projekt-pokoj-dzieciecy-mapa.html"><div class="project-visual"><img src="assets/projects/pokoj-dzieciecy-mapa/kadr-02.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Pokój odkrywcy</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew wn rzut"><a href="projekt-wiskitki.html"><div class="project-visual"><img src="assets/projects/wiskitki/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Osiedle mieszkaniowe i karty lokali</p><h3>Wiskitki</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="video wn"><a href="projekt-lazienka-w-ruchu.html"><div class="project-visual"><img src="assets/projects/lazienka-w-ruchu/cover.webp" alt="" loading="lazy" decoding="async"><span class="real-project-format" aria-hidden="true">▷ WIDEO</span><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Animacja wnętrza</p><h3>Łazienka w ruchu</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew 360"><a href="projekt-the-whitetail.html#spacer-whitetail"><div class="project-visual"><img src="assets/projects/the-whitetail/exterior.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt i spacer 360° <span>⟶</span></span></div><div class="card-copy"><p class="label">Projekt zewnętrzny</p><h3>The Whitetail</h3><span class="card-link">Zobacz projekt i spacer 360°</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-kuchnia-w-cieplych-tonach.html"><div class="project-visual"><img src="assets/projects/kuchnia-w-cieplych-tonach/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Kuchnia w ciepłych tonach</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew"><a href="projekt-zielony-rytm.html"><div class="project-visual"><img src="assets/projects/zielony-rytm/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja zabudowy i zieleni</p><h3>Zielony Rytm</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn rzut"><a href="projekt-kamien-i-zielen.html"><div class="project-visual"><img src="assets/projects/kamien-i-zielen/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza i układ 3D</p><h3>Kamień i zieleń</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew rzut"><a href="projekt-the-kingston.html"><div class="project-visual"><img src="assets/projects/the-kingston/exterior.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Projekt zewnętrzny</p><h3>The Kingston</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v61" data-cat="wn"><a href="projekt-pokoj-dzieciecy-szachownica.html"><div class="project-visual"><img src="assets/projects/pokoj-dzieciecy-szachownica/kadr-03.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · wnętrza</p><h3>Książki i kolor</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-inkluzywny-hub-spoleczny.html"><div class="project-visual"><img src="assets/projects/inkluzywny-hub-spoleczny/hub-main.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne</p><h3>Inkluzywny hub społeczny</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-sypialnia-w-poltonach.html"><div class="project-visual"><img src="assets/projects/sypialnia-w-poltonach/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Sypialnia w półtonach</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew"><a href="projekt-szkola-z-boiskiem-na-dachu.html"><div class="project-visual"><img src="assets/projects/szkola-z-boiskiem-na-dachu/wejscie-swieta-v80.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Architektura użyteczności publicznej</p><h3>Szkoła z boiskiem na dachu</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn zew"><a href="projekt-dolina-siedmiu-mlynow.html"><div class="project-visual"><img src="assets/projects/dolina-siedmiu-mlynow/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wnętrza, taras i postprodukcja</p><h3>Dolina Siedmiu Młynów</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-prywatny-dom-studium.html"><div class="project-visual"><img src="assets/projects/prywatny-dom-studium/private-0.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne</p><h3>Dom prywatny</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-linia-satynowa.html"><div class="project-visual"><img src="assets/projects/linia-satynowa/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja produktu</p><h3>Linia satynowa</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59" data-cat="zew"><a href="projekt-dom-jednorodzinny-studium.html"><div class="project-visual"><img src="assets/projects/dom-jednorodzinny-studium/hero-v73.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne</p><h3>Dom jednorodzinny</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-wieczor-z-widokiem.html"><div class="project-visual"><img src="assets/projects/wieczor-z-widokiem/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Wieczór z widokiem</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew"><a href="projekt-historyczny-pawilon-drewniany.html"><div class="project-visual"><img src="assets/projects/historyczny-pawilon-drewniany/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Rekonstrukcja cyfrowa</p><h3>Historyczny pawilon drewniany</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-cieplo-w-malej-skali.html"><div class="project-visual"><img src="assets/projects/cieplo-w-malej-skali/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Ciepło w małej skali</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="zew"><a href="projekt-dom-w-jasnej-ramie.html"><div class="project-visual"><img src="assets/projects/dom-w-jasnej-ramie/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium elewacji i materiałów</p><h3>Dom w jasnej ramie</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-cieply-refleks.html"><div class="project-visual"><img src="assets/projects/cieply-refleks/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Ciepły refleks</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn rzut"><a href="projekt-spokojny-gabinet.html"><div class="project-visual"><img src="assets/projects/spokojny-gabinet/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza i układ 3D</p><h3>Spokojny gabinet</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn rzut"><a href="projekt-otwarta-strefa-dzienna.html"><div class="project-visual"><img src="assets/projects/otwarta-strefa-dzienna/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza i układ 3D</p><h3>Otwarta strefa dzienna</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v71" data-cat="zew"><a href="projekt-dom-150-m2.html"><div class="project-visual"><img src="assets/projects/dom-150-m2/kadr-03-v72.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · Dom jednorodzinny</p><h3>Dom 150 m²: światło i proporcje</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v71" data-cat="zew"><a href="projekt-dom-z-bali.html"><div class="project-visual"><img src="assets/projects/dom-z-bali/swieta-v80.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · Dom gościnny</p><h3>Dom z bali po zmroku</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 bungalow-card-v69" data-cat="zew"><a href="projekt-swiatlo-pod-okapem.html"><div class="project-visual"><img src="assets/projects/swiatlo-pod-okapem/perspective-v73.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · detal i materiał</p><h3>Światło pod okapem</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project reference-card-v59 reference-card-v70" data-cat="zew"><a href="projekt-dom-miedzy-dniem-a-noca.html"><div class="project-visual"><img src="assets/projects/dom-miedzy-dniem-a-noca/kadr-02-v73.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Studium wizualne · elewacja i ogród</p><h3>Dom między dniem a nocą</h3><span class="card-link">Zobacz projekt</span></div></a></article><article hidden class="card project" data-cat="wn"><a href="projekt-sypialnia-z-miekkim-swiatlem.html"><div class="project-visual"><img src="assets/projects/sypialnia-z-miekkim-swiatlem/cover.webp" alt="" loading="lazy" decoding="async"><span class="project-hover" aria-hidden="true">Zobacz projekt <span>⟶</span></span></div><div class="card-copy"><p class="label">Wizualizacja wnętrza</p><h3>Sypialnia z miękkim światłem</h3><span class="card-link">Zobacz projekt</span></div></a></article></div><div class="more-projects"><a class="btn" href="portfolio.html">Pokaż więcej projektów <span aria-hidden="true">⟶</span></a></div></div></section><section class="section process-stage" id="proces"><canvas class="living-lines process-lines" aria-hidden="true"></canvas><div class="wrap"><p class="eyebrow">Jak pracujemy</p><h2>Proces współpracy</h2><p class="process-intro">Od pierwszej rozmowy do gotowych materiałów.</p><div class="process-flow"><div class="process-track" aria-hidden="true"><div class="process-trace"></div><span class="trace-arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span></div><ol class="process-grid"><li class="process-step" tabindex="0"><span class="step-pin" aria-hidden="true"></span><span class="step-number" aria-hidden="true">01</span><div class="process-media" style="--crop-ratio:296/275"><img src="assets/proces-01-brief-v56.webp" width="1254" height="1254" decoding="async" alt="Dokumentacja i próbki materiałów na biurku" loading="lazy"></div><div class="step-copy"><h3>Brief i materiały</h3><p>Ustalamy zakres, cele i zbieramy dokumentację.</p></div></li><li class="process-step" tabindex="0"><span class="step-pin" aria-hidden="true"></span><span class="step-number" aria-hidden="true">02</span><div class="process-media" style="--crop-ratio:282/275"><img src="assets/proces-02-bryla-v56.webp" width="1254" height="1254" decoding="async" alt="Próbny render bryły bez nałożonych materiałów" loading="lazy"></div><div class="step-copy"><h3>Kadry i bryła</h3><p>Wybieramy ujęcia i zatwierdzamy model.</p></div></li><li class="process-step" tabindex="0"><span class="step-pin" aria-hidden="true"></span><span class="step-number" aria-hidden="true">03</span><div class="process-media" style="--crop-ratio:282/275"><img src="assets/proces-03-materialy-v56.webp" width="1254" height="1254" decoding="async" alt="Wizualizacja z dopracowanymi materiałami" loading="lazy"></div><div class="step-copy"><h3>Materiały i światło</h3><p>Dopracowujemy tekstury, oświetlenie i otoczenie.</p></div></li><li class="process-step" tabindex="0"><span class="step-pin" aria-hidden="true"></span><span class="step-number" aria-hidden="true">04</span><div class="process-media" style="--crop-ratio:281/275"><img src="assets/proces-04-poprawki-v56.webp" width="1254" height="1254" decoding="async" alt="Podgląd na ekranie z zaznaczonymi uwagami" loading="lazy"></div><div class="step-copy"><h3>Podgląd i poprawki</h3><p>Przeglądasz ujęcia, a my nanosimy Twoje uwagi.</p></div></li><li class="process-step" tabindex="0"><span class="step-pin" aria-hidden="true"></span><span class="step-number" aria-hidden="true">05</span><div class="process-media" style="--crop-ratio:289/275"><img src="assets/proces-05-final-v56.webp" width="1480" height="794" decoding="async" alt="Finalna wizualizacja bliźniaków wśród sosen" loading="lazy"></div><div class="step-copy"><h3>Gotowe materiały</h3><p>Otrzymujesz finalne wizualizacje, filmy lub pliki.</p></div></li></ol></div><div class="process-cta"><p>Masz projekt? Zróbmy kolejny krok.</p><div class="actions"><a class="btn primary" href="kontakt.html#zespol">Porozmawiajmy o projekcie <span aria-hidden="true">⟶</span></a><a class="btn" href="kontakt.html#zapytanie">Zapytaj o ofertę</a></div></div></div></section>
+<section id="efekt-biznesowy" class="section business-stage" aria-labelledby="biz-title">
+  <canvas class="living-lines business-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/holo-business.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+  <div class="wrap business-inner">
+    <p class="eyebrow">Dlaczego warto</p>
+    <h2 id="biz-title">Efekt biznesowy</h2>
+    <p class="business-intro">Wizualizacje, które pomagają zobaczyć, zrozumieć i zaprezentować inwestycję.</p>
+    <div class="business-grid">
+      <article class="business-feature">
+        <p class="business-num business-feature-label">01 / Zobacz przed budową</p>
+        <div class="business-collage">
+          <div class="biz-image biz-house" role="img" aria-label="Wizualizacja domu wśród sosen z basenem"></div>
+          <div class="biz-image biz-interior" role="img" aria-label="Wnętrze leśnej willi z przeszklonym szczytem"></div>
+          <div class="biz-image biz-model" role="img" aria-label="Monochromatyczny model 3D leśnej willi z basenem"></div>
         </div>
-    </header>
-
-    <section class="hero-section">
-        <div class="hero-container">
-            
-            <div class="hero-content">
-                <div class="hero-subtitle">PORTFOLIO</div>
-                <h1 class="hero-title">
-                    WIZUALIZACJA <br>
-                    <span class="accent-text">ARCHITEKTONICZNA</span>
-                </h1>
-                <p class="hero-description">
-                    Tworzę fotorealistyczne wizualizacje 3D, które pomagają architektom i deweloperom w prezentacji projektów oraz pomysłów.
-                </p>
-
-                <div id="header" class="hero-stats">
-                    <div class="stat-box">
-                        <div class="stat-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-                        </div>
-                        <div class="stat-number">25+</div>
-                        <div class="stat-label">Zrealizowanych projektów</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="stat-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-                        </div>
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Lat doświadczenia</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="stat-icon">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                        </div>
-                        <div class="stat-number">98%</div>
-                        <div class="stat-label">Zadowolonych klientów</div>
-                    </div>
-                </div>
-
-                <div class="hero-actions">
-                    <a href="#portfolio" class="btn-primary">
-                        Zobacz projekty 
-                        <span class="btn-icon">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </span>
-                    </a>
-                    <a href="#cta" class="btn-secondary">
-                        Kontakt
-                        <span class="btn-icon">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </span>
-                    </a>
-                </div>
-            </div>
-
-            <div class="hero-image-wrap">
-                <div class="hero-image-clip">
-                    <img src="img/pngwing.com (2).png" alt="Architecture Visualization" class="parallax-img">
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <div id="portfolio" class="portfolio-section-wrap">
-        <div class="portfolio-container">
-
-            <div class="portfolio-header">
-                <div>
-                    <span class="portfolio-mini-text">PORTFOLIO</span>
-                    <h2 class="portfolio-section-title">WYBRANE PROJEKTY</h2>
-                </div>
-                <a href="#" class="view-all-link">
-                    Zobacz wszystkie
-                    <span class="link-arrow">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                    </span>
-                </a>
-            </div>
-
-            <input type="radio" name="portfolio-filter" id="all" checked>
-            <input type="radio" name="portfolio-filter" id="exteriors">
-            <input type="radio" name="portfolio-filter" id="interiors">
-            <input type="radio" name="portfolio-filter" id="video">
-
-            <div class="filter-controls">
-                <label for="all" class="filter-btn btn-all">Wszystkie</label>
-                <label for="exteriors" class="filter-btn btn-exteriors">Zewnętrzne</label>
-                <label for="interiors" class="filter-btn btn-interiors">Wnętrza</label>
-                <label for="video" class="filter-btn btn-video">Wideo / Animacja</label>
-            </div>
-
-            <div class="portfolio-grid">
-
-                <div class="portfolio-item cat-interiors">
-                    <div class="card-content">
-                        <img src="img/interer2.jpg" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Warm Minimal Room</h3>
-                            <p class="project-type">Wnętrza</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item cat-video">
-                    <div class="card-content">
-                        <video src="img/ArchiViz2.mp4" autoplay muted loop playsinline width="100%"></video>
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>ArchFlow</h3>
-                            <p class="project-type">Wideo / Animacja</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item cat-exteriors">
-                    <div class="card-content">
-                        <img src="img/eksterer2.jpg" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Viskitki</h3>
-                            <p class="project-type">Zewnętrzne</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item cat-exteriors">
-                    <div class="card-content">
-                        <img src="img/eksterer3.jpg" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Veridian Eco-Skyscraper</h3>
-                            <p class="project-type">Zewnętrzne</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item cat-interiors">
-                    <div class="card-content">
-                        <img src="img/interer1.jpg" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Wood Wire Office</h3>
-                            <p class="project-type">Wnętrza</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="portfolio-item cat-video">
-                    <div class="card-content">
-                        <img src="img/videoiter.png" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Modern House Design</h3>
-                            <p class="project-type">Wideo / Animacja</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                                <div class="portfolio-item cat-exteriors">
-                    <div class="card-content">
-                        <img src="img/eksterer1.jpg" alt="Project">
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Werbitskiego</h3>
-                            <p class="project-type">Zewnętrzne</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-
-                  <div class="portfolio-item cat-video">
-                    <div class="card-content">
-                        <video src="img/ArchiViz.mp4" autoplay muted loop playsinline width="100%"></video>
-                        <div class="card-overlay"></div>
-                        <div class="card-info">
-                            <h3>Modern House Design</h3>
-                            <p class="project-type">Wideo / Animacja</p>
-                        </div>
-                        <div class="card-arrow">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-                        </div>
-                    </div>
-                </div>
-                
-            </div>
-        </div>
+        <h3>Zobacz, zanim powstanie.</h3>
+        <p>Poznaj realistyczny wygląd mieszkania lub domu jeszcze przed rozpoczęciem budowy.</p>
+        <p class="business-note">Sprawdź przestrzeń, materiały i światło na etapie projektu.</p>
+      </article>
+      <div class="business-benefits">
+        <article class="business-benefit">
+          <span class="biz-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 17 6-7 4 4 8-8m-5 0h5v5"/></svg></span>
+          <div class="business-copy"><p class="business-num">02</p><h3>Wsparcie sprzedaży</h3><p>Pokaż potencjał inwestycji i ułatw klientom wyobrażenie sobie przyszłego miejsca do życia.</p></div>
+          <div class="biz-image biz-sales" role="img" aria-label="Wizualizacja leśnej willi od strony basenu"></div>
+        </article>
+        <article class="business-benefit">
+          <span class="biz-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 19 6v5c0 4.4-2.8 7.5-7 10-4.2-2.5-7-5.6-7-10V6l7-3Z"/><path d="m9.5 12 1.8 1.8 3.3-3.3"/></svg></span>
+          <div class="business-copy"><p class="business-num">03</p><h3>Zaufanie do projektu</h3><p>Czytelnie przedstaw architekturę, układ i otoczenie, aby ułatwić rozmowę z klientem lub inwestorem.</p></div>
+          <div class="biz-image biz-trust" role="img" aria-label="Wizualizacja domu na tablecie"></div>
+        </article>
+        <article class="business-benefit">
+          <span class="biz-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.5 19v-1a4 4 0 0 1 4-4h5a4 4 0 0 1 4 4v1M18.5 8v7M15 11.5h7"/></svg></span>
+          <div class="business-copy"><p class="business-num">04</p><h3>Nowi klienci</h3><p>Wyróżnij ofertę dzięki spójnym materiałom na stronę internetową, do ogłoszeń i kampanii.</p></div>
+          <div class="biz-image biz-clients" role="img" aria-label="Broszura i materiały marketingowe z wizualizacją inwestycji"></div>
+        </article>
+      </div>
     </div>
-
-    <section id="process" class="process-section">
-        <div class="container">
-            <h2 class="portfolio-section-title">Proces współpracy</h2>
-            
-            <div class="process-flow-container">
-                <div class="flow-item">
-                    <div class="flow-card">
-                        <span class="flow-num">01</span>
-                        <h3>Briefing</h3>
-                        <p>Omówienie wytycznych projektowych i modeli.</p>
-                    </div>
-                </div>
-
-                <div class="flow-arrow">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
-
-                <div class="flow-item">
-                    <div class="flow-card">
-                        <span class="flow-num">02</span>
-                        <h3>Clay Render</h3>
-                        <p>Zatwierdzenie kadrów oraz bryły budynku.</p>
-                    </div>
-                </div>
-
-                <div class="flow-arrow">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
-
-                <div class="flow-item">
-                    <div class="flow-card">
-                        <span class="flow-num">03</span>
-                        <h3>Light & Materials</h3>
-                        <p>Ustawienie sceny, oświetlenia i tekstur.</p>
-                    </div>
-                </div>
-
-                <div class="flow-arrow">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
-
-                <div class="flow-item">
-                    <div class="flow-card">
-                        <span class="flow-num">04</span>
-                        <h3>Preview</h3>
-                        <p>Próbne rendery robocze do naniesienia poprawek.</p>
-                    </div>
-                </div>
-
-                <div class="flow-arrow">
-                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </div>
-
-                <div class="flow-item">
-                    <div class="flow-card">
-                        <span class="flow-num">05</span>
-                        <h3>Final HQ</h3>
-                        <p>Render końcowy i postprodukcja.</p>
-                    </div>
-                </div>
-            </div>
+    <div class="business-footer"><p>Pokaż swoją inwestycję, zanim powstanie.</p><a class="btn primary" href="portfolio.html">Zobacz realizacje <span aria-hidden="true">⟶</span></a></div>
+  </div>
+</section>
+<section id="wizualizacje-zewnetrzne" class="section exterior-stage" aria-labelledby="out-title">
+  <canvas class="living-lines exterior-lines" aria-hidden="true"></canvas>
+  <div class="exterior-holo" aria-hidden="true"><img src="assets/hologram-plan.svg" alt="" width="650" height="420"><span></span></div>
+  <div class="wrap exterior-inner">
+    <p class="eyebrow">Oferta / 01</p>
+    <h2 id="out-title">Wizualizacje zewnętrzne</h2>
+    <p class="exterior-intro">Od pojedynczego budynku po całe osiedle. Wybierz zakres dla swojej inwestycji.</p>
+    <div class="exterior-grid">
+<article class="exterior-card">
+<header class="exterior-card-head"><p class="exterior-index"><span>01</span></p><h3>Wizualizacja budynku</h3></header>
+<div class="exterior-shots">
+<div class="ext-shot ext-01-1 ext-wide portfolio-shot"><img src="assets/projects/dupleks-dom-dla-dwojga/duplex-5.webp" alt="Dupleks: narożnik i zieleń przy wejściu" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-01-2 portfolio-shot"><img src="assets/projects/dupleks-dom-dla-dwojga/duplex-3.webp" alt="Dupleks: szeroki widok elewacji od strony ogrodu" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-01-3 portfolio-shot"><img src="assets/projects/dupleks-dom-dla-dwojga/duplex-1.webp" alt="Dupleks: widok od ulicy" loading="lazy" decoding="async"></div>
+</div><div class="exterior-price"><p>od 350 zł</p><a class="btn" href="kontakt.html?oferta=outside-building#zapytanie" aria-label="Zapytaj o wycenę: Wizualizacja budynku">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+<article class="exterior-card">
+<header class="exterior-card-head"><p class="exterior-index"><span>02</span></p><h3>Wizualizacja całego osiedla</h3></header>
+<div class="exterior-shots">
+<div class="ext-shot ext-02-1 ext-wide portfolio-shot"><img src="assets/projects/tarasy-dnipra/lato.webp" alt="Zielone Kaskady: cała inwestycja i tarasy z lotu ptaka" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-02-2 portfolio-shot"><img src="assets/projects/nowy-horyzont/a049.webp" alt="Nowy Horyzont: całe osiedle w panoramie z lotu ptaka" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-02-3 portfolio-shot"><img src="assets/projects/wiskitki/a003.webp" alt="Wiskitki: widok inwestycji z góry" loading="lazy" decoding="async"></div>
+</div><div class="exterior-price"><p>od 900 zł</p><a class="btn" href="kontakt.html?oferta=outside-estate#zapytanie" aria-label="Zapytaj o wycenę: Wizualizacja całego osiedla">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+<article class="exterior-card exterior-package">
+<header class="exterior-card-head"><p class="exterior-index"><span>03</span><strong>Pakiet 5 + 1</strong></p><h3>Pakiet dla dewelopera</h3><p class="exterior-desc">5 wizualizacji zewnętrznych + 1 wizualizacja całego osiedla</p></header>
+<div class="exterior-shots">
+<div class="ext-shot ext-03-1 portfolio-shot"><img src="assets/projects/dom-w-jasnej-ramie/a001.webp" alt="Dom w jasnej ramie: front i strefa wjazdu" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-03-2 portfolio-shot"><img src="assets/projects/the-kingston/exterior.webp" alt="The Kingston: dom w otoczeniu lasu" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-03-3 portfolio-shot"><img src="assets/projects/horyzont-stoku/kadr-01.webp" alt="Nad Skarpą: widok elewacji od ulicy" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-03-4 portfolio-shot"><img src="assets/projects/nowy-horyzont/a039.webp" alt="Nowy Horyzont: elewacja i zielony dziedziniec" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-03-5 portfolio-shot"><img src="assets/projects/zielony-rytm/a005.webp" alt="Zielony rytm: wieczorna elewacja od ogrodu" loading="lazy" decoding="async"></div>
+<div class="ext-shot ext-03-6 portfolio-shot"><img src="assets/projects/tarasy-dnipra/lato.webp" alt="Zielone Kaskady: cała inwestycja i tarasy z lotu ptaka" loading="lazy" decoding="async"></div>
+</div><div class="exterior-price"><p>od 2 400 zł</p><a class="btn primary" href="kontakt.html?oferta=outside-package#zapytanie" aria-label="Zapytaj o wycenę: Pakiet dla dewelopera">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+    </div>
+    
+  </div>
+</section>
+<section id="wizualizacje-wnetrz" class="section exterior-stage interior-stage" aria-labelledby="inside-title">
+  <canvas class="living-lines exterior-lines interior-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/hologram-plan.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+  <div class="interior-ambient" aria-hidden="true"></div>
+  <div class="wrap exterior-inner">
+    <p class="eyebrow">Oferta / 02</p>
+    <h2 id="inside-title">Wizualizacje wnętrz</h2>
+    <p class="exterior-intro">Od pojedynczego ujęcia po kompletny projekt wnętrza.</p>
+    <div class="exterior-grid">
+<article class="exterior-card">
+<header class="exterior-card-head"><p class="exterior-index"><span>01</span><i aria-hidden="true"></i></p><h3>Wizualizacja wnętrza</h3><p class="exterior-desc">1 fotorealistyczna wizualizacja</p></header>
+<div class="exterior-shots">
+<div class="ext-shot int-01-1 ext-wide portfolio-shot"><img src="assets/projects/nowy-horyzont/a013.webp" alt="Nowy Horyzont: salon i jadalnia" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-01-2 portfolio-shot"><img src="assets/projects/sypialnia-w-poltonach/a003.webp" alt="Sypialnia w półtonach: łóżko i drewniane wezgłowie" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-01-3 portfolio-shot"><img src="assets/projects/kuchnia-w-cieplych-tonach/a001.webp" alt="Kuchnia w ciepłych tonach: jadalnia i zabudowa" loading="lazy" decoding="async"></div>
+</div><div class="exterior-price"><p>od 350 zł</p><a class="btn" href="kontakt.html?oferta=inside-render#zapytanie" aria-label="Zapytaj o wycenę: Wizualizacja wnętrza (wnętrza)">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+<article class="exterior-card">
+<header class="exterior-card-head"><p class="exterior-index"><span>02</span><i aria-hidden="true"></i></p><h3>Kompletny projekt wnętrza</h3><p class="exterior-desc">Wizualizacja + rysunki techniczne + lista zakupów</p></header>
+<div class="exterior-shots">
+<div class="ext-shot int-02-1 ext-wide portfolio-shot"><img src="assets/projects/otwarta-strefa-dzienna/a002-v58.webp" alt="Otwarta strefa dzienna: salon i jadalnia" loading="lazy" decoding="async"></div>
+<button type="button" class="ext-shot int-02-2 portfolio-shot inside-spec inside-plan" data-offer-dialog="plan" aria-haspopup="dialog" aria-controls="offer-dialog-plan"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-k04-rozwiniecie.svg" alt="" loading="lazy" decoding="async"><span>Rysunki techniczne <span aria-hidden="true">＋</span></span></button>
+<button type="button" class="ext-shot int-02-3 portfolio-shot inside-spec inside-list" data-offer-dialog="shop" aria-haspopup="dialog" aria-controls="offer-dialog-shop"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s01.webp" alt="" loading="lazy" decoding="async"><span>Lista zakupów i modele 3D <span aria-hidden="true">＋</span></span></button>
+</div><div class="exterior-price"><p>od 1 200 zł</p><a class="btn" href="kontakt.html?oferta=inside-design#zapytanie" aria-label="Zapytaj o wycenę: Kompletny projekt wnętrza (wnętrza)">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+<article class="exterior-card exterior-package">
+<header class="exterior-card-head"><p class="exterior-index"><span>03</span><strong>Pakiet 6 wizualizacji</strong></p><h3>Pakiet dla dewelopera</h3><p class="exterior-desc">6 wizualizacji wnętrz</p></header>
+<div class="exterior-shots">
+<div class="ext-shot int-03-1 portfolio-shot"><img src="assets/projects/mieszkanie-dla-mlodej-pary/kadr-05.webp" alt="Szmaragdowe 52 m²: salon z zieloną sofą" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-03-2 portfolio-shot"><img src="assets/projects/kuchnia-w-cieplych-tonach/a003-v58.webp" alt="Kuchnia w ciepłych tonach: widok od jadalni" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-03-3 portfolio-shot"><img src="assets/projects/sypialnia-z-miekkim-swiatlem/a001-v58.webp" alt="Sypialnia z miękkim światłem: łóżko i podświetlana ściana" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-03-4 portfolio-shot"><img src="assets/projects/nyvky-park-czerwony-akcent/kadr-17.webp" alt="Czerwony akcent: jasna łazienka z wanną i drewnianą zabudową" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-03-5 portfolio-shot"><img src="assets/projects/nyvky-park-czerwony-akcent/kadr-03.webp" alt="Czerwony akcent: jadalnia w jasnej strefie dziennej" loading="lazy" decoding="async"></div>
+<div class="ext-shot int-03-6 portfolio-shot"><img src="assets/projects/spokojny-gabinet/a001.webp" alt="Spokojny gabinet: biurko i drewniane wykończenie" loading="lazy" decoding="async"></div>
+</div><div class="exterior-price"><p>od 1 800 zł</p><a class="btn primary" href="kontakt.html?oferta=inside-package#zapytanie" aria-label="Zapytaj o wycenę: Pakiet dla dewelopera (wnętrza)">Zapytaj o wycenę <span aria-hidden="true">⟶</span></a></div></article>
+    </div>
+    
+  </div>
+</section>
+<section id="rzuty-3d" class="section exterior-stage plans-stage" aria-labelledby="plans-title">
+  <canvas class="living-lines exterior-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/hologram-plan.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+  <div class="wrap exterior-inner">
+  <p class="eyebrow">Oferta / 03</p>
+  <h2 id="plans-title">Rzuty 3D mieszkań</h2>
+  <p class="exterior-intro">Pokaż układ mieszkania w czytelnej, przestrzennej formie.</p>
+  <div class="plans-grid">
+    <article class="plan-single">
+      <p class="exterior-index">01</p><h3>Rzut 3D mieszkania</h3>
+      <p>Przestrzenny widok całego mieszkania z umeblowaniem.</p>
+      <div class="plan-art plan-single-art plan-lumux" role="img" aria-label="Przykładowy umeblowany rzut 3D mieszkania z tarasem">
+<img class="plan-furnished" src="assets/projects/od-ukladu-do-wnetrza/gotowe.webp" alt="" loading="lazy" decoding="async" width="736" height="1318">
+<img class="plan-unfurnished" src="assets/projects/od-ukladu-do-wnetrza/bez-mebli.webp" alt="" loading="lazy" decoding="async" width="736" height="1318" hidden>
+<div class="plan-labels" aria-hidden="true" hidden>
+<span style="--x:68%;--y:43%">Kuchnia</span><span style="--x:75%;--y:57%">Jadalnia</span><span style="--x:38%;--y:54%">Salon</span>
+<span style="--x:61%;--y:81%">Sypialnia</span><span style="--x:59%;--y:18%">Łazienka</span><span style="--x:18%;--y:69%">Taras</span><span style="--x:81%;--y:29%">Gabinet</span>
+</div></div>
+<p class="plan-lumux-credit">Wizualizacja źródłowa z oznaczeniem LUMUX. <a href="projekt-od-ukladu-do-wnetrza.html">Zobacz etapy aranżacji ↗</a></p>
+<fieldset class="plan-options">
+        <legend>Opcje prezentacji</legend>
+        <label><input id="plan-furniture" type="checkbox" checked> Umeblowanie</label>
+        <label><input id="plan-room-labels" type="checkbox"> Nazwy pomieszczeń</label>
+      </fieldset>
+      <div class="plan-single-price"><p><strong>250 zł</strong> <span>/ mieszkanie</span></p><a class="btn" id="plan-single-mail" href="kontakt.html?oferta=plan-single#zapytanie">Zamów rzut 3D</a></div>
+    </article>
+    <article class="plan-package" aria-labelledby="plan-package-title">
+      <p class="exterior-index">02</p><h3 id="plan-package-title">Pakiet dla dewelopera</h3>
+      <p>Więcej mieszkań, niższa cena za sztukę.</p>
+      <div class="plan-art plan-package-art" role="img" aria-label="Trzy przykładowe rzuty 3D mieszkań"></div>
+      <div class="plan-tiers" role="group" aria-label="Progi cenowe pakietu">
+        <button type="button" class="plan-tier" data-plan-tier="20" aria-pressed="false"><span>20–29</span><small>mieszkań</small><strong>225 zł <small>/ szt.</small></strong></button>
+        <button type="button" class="plan-tier" data-plan-tier="30" aria-pressed="true"><span>30–49</span><small>mieszkań</small><strong>200 zł <small>/ szt.</small></strong></button>
+        <button type="button" class="plan-tier" data-plan-tier="50" aria-pressed="false"><span>50+</span><small>mieszkań</small><strong>175 zł <small>/ szt.</small></strong></button>
+      </div>
+      <div class="plan-controls">
+        <label for="plan-qty">Liczba mieszkań</label>
+        <div class="plan-stepper">
+          <button type="button" id="plan-minus" aria-label="Odejmij jedno mieszkanie">−</button>
+          <input id="plan-qty" type="number" min="20" max="999" step="1" value="30" inputmode="numeric">
+          <button type="button" id="plan-plus" aria-label="Dodaj jedno mieszkanie">+</button>
         </div>
-    </section>
+      </div>
+      <label class="sr" for="plan-range">Liczba mieszkań, suwak</label>
+      <input id="plan-range" type="range" min="20" max="100" step="1" value="30" aria-describedby="plan-range-note">
+      <div id="plan-range-note" class="plan-ticks" aria-hidden="true"><span>20</span><span>30</span><span>50</span><span data-range-max>100</span></div>
+      <dl class="plan-totals" aria-live="polite">
+        <div><dt>Cena za mieszkanie</dt><dd id="plan-unit">200 zł</dd></div>
+        <div><dt>Razem za <span id="plan-total-label">30 mieszkań</span></dt><dd id="plan-total">6 000 zł</dd></div>
+      </dl>
+      <details class="plan-details"><summary>Dostosuj zakres</summary><label for="plan-remarks">Dodatkowe wymagania</label><textarea id="plan-remarks" rows="2" placeholder="Np. kilka wariantów lub konkretne formaty plików"></textarea></details>
+      <a class="btn primary plan-mail" id="plan-package-mail" href="kontakt.html?oferta=plan-package#zapytanie">Zapytaj o pakiet</a>
+    </article>
+  </div>
+  
+  </div>
+</section>
+<section id="spacery-360" class="section exterior-stage spacery-360-stage" aria-labelledby="spacery-360-title">
+ <canvas class="living-lines exterior-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/holo-tour.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+ <div class="wrap exterior-inner"><p class="eyebrow">Oferta / 04</p>
+ <h2 id="spacery-360-title">Spacery wirtualne 360°</h2><p class="exterior-intro">Poznaj mieszkanie i całe osiedle z każdej perspektywy.</p><div class="offer-pair"><article class="offer-panel">
+ <header class="tour-card-head"><p class="exterior-index">01</p><h3>Spacer 360° po wnętrzach</h3><p class="offer-desc">Pogodny Zakątek · zobacz wnętrza w interaktywnym spacerze 360°.</p></header>
+ <div class="tour-scene tour-live"><iframe src="https://kuula.co/share/LgTlQ/collection/7dkyn?logo=0&amp;info=0&amp;fs=1&amp;vr=0&amp;initload=1&amp;autorotate=0&amp;thumbs=1" title="Pogodny Zakątek – interaktywny spacer 360°, parter" loading="lazy" allow="fullscreen; gyroscope; accelerometer; xr-spatial-tracking" allowfullscreen></iframe></div>
+ <div class="tour-caption tour-live-links"><a class="tour-real" href="projekt-nowy-horyzont.html#spacery-kuula">Zobacz parter i piętro w portfolio →</a><a href="https://kuula.co/share/LgTlQ/collection/7dkyn?logo=0&amp;info=0&amp;fs=1&amp;vr=0&amp;initload=1&amp;autorotate=0&amp;thumbs=1" target="_blank" rel="noopener">Otwórz w Kuula ↗</a></div>
+ <div class="offer-actions"><p>Wycena indywidualna</p><a class="btn"  href="kontakt.html?oferta=tour-home#zapytanie">Zapytaj o spacer 360° <span aria-hidden="true">⟶</span></a></div></article><article class="offer-panel offer-emphasis" id="spacer-dziedziniec">
+ <header class="tour-card-head"><p class="exterior-index">02</p><h3>Spacer 360° po osiedlu</h3><p class="offer-desc">Zima na dziedzińcu · zobacz przestrzenie wspólne z sześciu punktów widokowych.</p></header>
+ <div class="tour-scene tour-live"><iframe src="https://kuula.co/share/collection/7KKVd?logo=1&amp;info=1&amp;fs=1&amp;vr=0&amp;sd=1&amp;thumbs=1" title="Zima na dziedzińcu – interaktywny spacer 360° po Dziedzińcu Artystycznym" loading="lazy" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe></div>
+ <div class="tour-caption tour-live-links"><a class="tour-real" href="projekt-zima-na-dziedzincu.html#panorama">Zobacz projekt w portfolio →</a></div>
+ <div class="offer-actions"><p>Wycena indywidualna</p><a class="btn primary"  href="kontakt.html?oferta=tour-estate#zapytanie">Zapytaj o spacer 360° <span aria-hidden="true">⟶</span></a></div></article></div></div></section><section id="animacja-architektoniczna" class="section exterior-stage animacja-architektoniczna-stage" aria-labelledby="animacja-architektoniczna-title">
+ <canvas class="living-lines exterior-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/holo-film.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+ <div class="wrap exterior-inner"><p class="eyebrow">Oferta / 05</p>
+ <h2 id="animacja-architektoniczna-title">Animacja architektoniczna</h2><p class="exterior-intro">Pokaż inwestycję w ruchu: od prezentacji przestrzeni po film z historią.</p><div class="offer-trio"><article class="offer-panel film-card">
+ <header><p class="exterior-index">01 </p><h3>Film prezentujący dom</h3><p class="offer-desc">Od strefy wjazdu po dziedziniec z basenem i zadaszonym tarasem.</p></header>
+ <div class="film-player film-real"><video controls playsinline preload="none" poster="assets/projects/dom-wokol-wody/poster-poziom.webp" aria-label="Dom wokół wody"><source src="assets/projects/dom-wokol-wody/film-poziom.mp4" type="video/mp4"></video></div><button type="button" class="film-real-trigger" aria-label="Odtwórz: Dom wokół wody">Odtwórz film <span aria-hidden="true">▶</span></button>
+ <div class="film-thumbs film-real-thumbs"><img src="assets/projects/dom-wokol-wody/kadr-od-basenu.webp" alt="Dom wokół wody: elewacja od strony basenu" loading="lazy" decoding="async"><img src="assets/projects/dom-wokol-wody/kadr-z-ludzmi.webp" alt="Dom wokół wody: zadaszony taras z ludźmi" loading="lazy" decoding="async"></div>
+ <p class="film-subtitle"><a href="projekt-dom-wokol-wody.html#film">Dom wokół wody · zobacz projekt →</a><span>Film architektoniczny · 12 s</span></p>
 
-    <section id="business" class="business-section">
-        <div class="business-container">
-            <h2 class="portfolio-section-title">Efekt biznesowy</h2>
-            
-            <div class="business-grid">
-                <div class="business-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M23 6l-9.5 9.5-5-5L1 18"></path>
-                            <path d="M17 6h6v6"></path>
-                        </svg>
-                    </div>
-                    <h3 class="card-title">Wzrost sprzedaży</h3>
-                    <p class="card-desc">Zwiększenie konwersji na etapie pre-sale. Klienci kupują oczami, widząc klimat i atmosferę miejsca.</p>
-                </div>
+ <div class="offer-actions"><p>Wycena indywidualna</p><a class="btn"  href="kontakt.html?oferta=film-estate#zapytanie">Zapytaj o film <span aria-hidden="true">⟶</span></a></div>
+ </article><article class="offer-panel film-card">
+ <header><p class="exterior-index">02 </p><h3>Film prezentujący mieszkanie</h3><p class="offer-desc">Płynne przejścia przez wnętrza i prezentacja układu mieszkania.</p></header>
+ <div class="film-player film-real" style="--film-poster:url('assets/offer-films/2-0.webp')"><video controls playsinline preload="none" poster="assets/offer-films/2-0.webp" aria-label="Miasto za szybą"><source src="assets/projects/miasto-za-szyba/film.mp4" type="video/mp4"></video></div><button type="button" class="film-real-trigger" aria-label="Odtwórz: Miasto za szybą">Odtwórz film <span aria-hidden="true">▶</span></button>
+ <div class="film-thumbs film-real-thumbs"><img src="assets/offer-films/2-1.webp" alt="Miasto za szybą: kadr z filmu" loading="lazy" decoding="async"><img src="assets/offer-films/2-2.webp" alt="Miasto za szybą: drugi kadr z filmu" loading="lazy" decoding="async"></div>
+ <p class="film-subtitle"><a href="projekt-miasto-za-szyba.html#film">Miasto za szybą · zobacz projekt →</a><span>Referencja zewnętrzna · purely-inspired~</span></p>
 
-                <div class="business-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                        </svg>
-                    </div>
-                    <h3 class="card-title">Zaufanie inwestora</h3>
-                    <p class="card-desc">Przejrzystość projektu eliminuje ryzyko finansowe. Każda złotówka inwestycji jest poparta wizualnym rezultatem.</p>
-                </div>
+ <div class="offer-actions"><p>Wycena indywidualna</p><a class="btn"  href="kontakt.html?oferta=film-home#zapytanie">Zapytaj o film <span aria-hidden="true">⟶</span></a></div>
+ </article><article class="offer-panel film-card offer-emphasis">
+ <header><p class="exterior-index">03 <strong>Wideo AI</strong></p><h3>Film AI z historią</h3><p class="offer-desc">Autorski scenariusz lub reklama Twojej inwestycji.</p></header>
+ <div class="film-player film-real" style="--film-poster:url('assets/offer-films/3-0.webp')"><video controls playsinline preload="none" poster="assets/offer-films/3-0.webp" aria-label="Apartamenty Załęska 15–17"><source src="assets/projects/zaleska-lv/film-poziom.mp4" type="video/mp4"></video></div><button type="button" class="film-real-trigger" aria-label="Odtwórz: Apartamenty Załęska 15–17">Odtwórz film <span aria-hidden="true">▶</span></button>
+ <div class="film-thumbs film-real-thumbs"><img src="assets/offer-films/3-1.webp" alt="Apartamenty Załęska 15–17: kadr z filmu" loading="lazy" decoding="async"><img src="assets/offer-films/3-2.webp" alt="Apartamenty Załęska 15–17: drugi kadr z filmu" loading="lazy" decoding="async"></div>
+ <p class="film-subtitle"><a href="projekt-apartamenty-zaleska.html#filmy">Apartamenty Załęska 15–17 · zobacz projekt →</a><span>Realizacja ARCHIVIZ dla LV Development</span></p>
 
-                <div class="business-card">
-                    <div class="card-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                            <circle cx="8.5" cy="7" r="4"></circle>
-                            <line x1="20" y1="8" x2="20" y2="14"></line>
-                            <line x1="23" y1="11" x2="17" y2="11"></line>
-                        </svg>
-                    </div>
-                    <h3 class="card-title">Nowi klienci</h3>
-                    <p class="card-desc">Profesjonalne materiały przyciągają dużych deweloperów, wyróżniając Twoje biuro na tle konkurencji.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+ <div class="offer-actions"><p>Wycena indywidualna</p><a class="btn primary"  href="kontakt.html?oferta=film-ai#zapytanie">Zapytaj o wideo AI <span aria-hidden="true">⟶</span></a></div>
+ </article></div></div></section>
+<section id="karty-mieszkan" class="section exterior-stage cards-stage" aria-labelledby="aptcards-title">
+<canvas class="living-lines exterior-lines" aria-hidden="true"></canvas>
+  <div class="themed-holo" aria-hidden="true"><img src="assets/holo-cards.svg" alt="" loading="lazy" decoding="async" width="650" height="420"></div>
+<div class="wrap exterior-inner"><p class="eyebrow">Oferta / 06</p><h2 id="aptcards-title">Karty mieszkań</h2><p class="exterior-intro">Spójna prezentacja każdego lokalu. Od projektu szablonu po gotowe karty.</p>
+<div class="offer-trio">
+ <article class="offer-panel">
+ <header><p class="exterior-index">01</p><h3>Projekt szablonu karty</h3><p class="offer-desc">Indywidualny projekt dopasowany do Twojej inwestycji.</p></header>
+ <div class="ref-crop cards-reference" role="img" aria-label="Trzy przykładowe projekty kart mieszkań" style="--source:url(assets/ref-cards.webp);--shape:380/522;--scale:381.0526316% 208.0459770%;--pos:5.4307116% 60.9929078%"></div>
+ <p class="offer-desc">Układ · typografia · identyfikacja wizualna</p>
+ <div class="card-calc-price"><strong>400 zł</strong> <span>/ jednorazowo</span></div>
+ <p class="offer-desc">Jeden szablon dla całej inwestycji.</p>
+ <a class="btn card-cta" href="kontakt.html?oferta=card-template#zapytanie">Zamów projekt <span aria-hidden="true">⟶</span></a>
+ </article>
+ <article class="offer-panel" data-card-calc="standard">
+ <header><p class="exterior-index">02</p><h3>Przygotowanie kart mieszkań</h3><p class="offer-desc">Opracowanie kart na podstawie zatwierdzonego szablonu.</p></header>
+ <div class="ref-crop cards-reference" role="img" aria-label="Przykładowy zestaw trzech kart mieszkań" style="--source:url(assets/ref-cards.webp);--shape:427/276;--scale:339.1100703% 393.4782609%;--pos:46.3271303% 42.4691358%"></div>
+ <div class="card-calc-price"><strong>35 zł</strong> <span>/ karta</span></div><div class="plan-controls"><label for="apt-cards-qty">Liczba kart</label><div class="plan-stepper"><button type="button" data-card-adjust="-1" aria-label="Zmniejsz: liczba kart">−</button><input id="apt-cards-qty" type="number" min="1" max="999" step="1" inputmode="numeric" value="30"><button type="button" data-card-adjust="1" aria-label="Zwiększ: liczba kart">+</button></div></div>
+ <div class="card-presets" role="group" aria-label="Szybki wybór liczby kart"><button type="button" data-card-preset="20" aria-pressed="false">20 kart</button><button type="button" data-card-preset="30" aria-pressed="true">30 kart</button><button type="button" data-card-preset="50" aria-pressed="false">50 kart</button></div>
+ <label class="cards-check"><input type="checkbox" id="card-with-template" checked> Dodaj nowy szablon (+400 zł)</label>
+ <dl class="plan-totals" aria-live="polite">
+  <div><dt><span id="card-count-total">30 kart</span> × 35 zł</dt><dd id="card-subtotal">1 050 zł</dd></div>
+  <div><dt>Projekt szablonu</dt><dd id="card-template-price">400 zł</dd></div>
+  <div><dt>Razem</dt><dd id="card-grand-total">1 450 zł</dd></div>
+ </dl>
+ <a class="btn card-cta" data-card-mail href="kontakt.html?oferta=cards#zapytanie">Zamów karty <span aria-hidden="true">⟶</span></a>
+ </article>
+ <article class="offer-panel offer-emphasis" data-card-calc="bundle">
+ <header><p class="exterior-index">03 <strong>Pakiet dla dewelopera</strong></p><h3>Rzut 3D + karta mieszkania</h3><p class="offer-desc">Komplet materiałów do prezentacji i sprzedaży lokalu.</p></header>
+ <div class="ref-crop cards-reference" role="img" aria-label="Rzut 3D i przykładowa karta mieszkania" style="--source:url(assets/ref-cards.webp);--shape:460/288;--scale:314.7826087% 377.0833333%;--pos:95.1417004% 43.1077694%"></div>
+ <fieldset class="bundle-options"><legend class="sr">Zakres pakietu</legend>
+ <label><input type="checkbox" value="Przygotowanie rzutu 3D" checked> Przygotowanie rzutu 3D</label>
+ <label><input type="checkbox" value="Projekt szablonu karty" checked> Projekt szablonu karty</label>
+ <label><input type="checkbox" value="Opracowanie kart mieszkań" checked> Opracowanie kart mieszkań</label></fieldset>
+ <div class="plan-controls"><label for="apt-bundle-qty">Liczba mieszkań</label><div class="plan-stepper"><button type="button" data-card-adjust="-1" aria-label="Zmniejsz: liczba mieszkań">−</button><input id="apt-bundle-qty" type="number" min="1" max="999" step="1" inputmode="numeric" value="30"><button type="button" data-card-adjust="1" aria-label="Zwiększ: liczba mieszkań">+</button></div></div>
+ <div class="card-calc-price"><strong>Wycena indywidualna</strong></div><p class="offer-desc">Dopasujemy zakres do liczby mieszkań.</p>
+ <a class="btn primary card-cta" data-card-mail href="kontakt.html?oferta=cards-package#zapytanie">Zapytaj o pakiet <span aria-hidden="true">⟶</span></a>
+ </article>
+</div></div></section>
+<section class="section exterior-stage pelny-marketing-stage" id="pelny-marketing" aria-labelledby="pelny-marketing-title"><canvas class="living-lines exterior-lines" aria-hidden="true"></canvas><div class="wrap exterior-inner"><p class="eyebrow">Oferta / 07</p><h2 id="pelny-marketing-title">Pełny marketing projektu</h2><p class="exterior-intro">Kompleksowe pakiety dla deweloperów: od wizualizacji po narzędzia sprzedaży.</p><div class="exterior-grid marketing-grid"><article class="exterior-card marketing-card"><header><p class="exterior-index">01 / START </p><h3>Pakiet Start</h3><p class="exterior-desc">Materiały na start sprzedaży.</p></header><div class="marketing-art mkp-portfolio" role="group" aria-label="Materiały wizualne: Pakiet Start"><figure class="mkp-tile"><img src="assets/projects/wiskitki/a002.webp" alt="Wiskitki: wizualizacja osiedla od ulicy" loading="lazy" decoding="async"></figure><div class="mkp-rail"><figure class="mkp-tile"><img src="assets/projects/wiskitki/pakiet-kadr.webp" alt="Wiskitki: koncepcyjny kadr promocyjny" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/wiskitki/pakiet-www.webp" alt="Wiskitki: koncepcja strony internetowej inwestycji" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/wiskitki/balcony-v57.webp" alt="Wiskitki: detal balkonu i elewacji" loading="lazy" decoding="async"></figure></div></div><ul class="marketing-scope"><li>5 wizualizacji zewnętrznych</li><li>Film promocyjny inwestycji · 15 s</li><li>Strona internetowa inwestycji</li></ul><div class="marketing-cta"><p>Wycena indywidualna</p><a class="btn" href="kontakt.html?oferta=marketing-start#zapytanie">Zapytaj o Pakiet Start</a></div></article><article class="exterior-card marketing-card"><header><p class="exterior-index">02 / PLUS </p><h3>Pakiet Plus</h3><p class="exterior-desc">Rozbudowana prezentacja inwestycji.</p></header><div class="marketing-art mkp-portfolio" role="group" aria-label="Materiały wizualne: Pakiet Plus"><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/a047.webp" alt="Nowy Horyzont: kuchnia i salon" loading="lazy" decoding="async"></figure><div class="mkp-rail"><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/a049.webp" alt="Nowy Horyzont: widok całego osiedla z góry" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/pakiet-kadr.webp" alt="Nowy Horyzont: koncepcyjny kadr promocyjny" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/pakiet-karta.webp" alt="Nowy Horyzont: koncepcja karty mieszkania z rzutem 3D" loading="lazy" decoding="async"></figure></div><div class="mkp-rail mkp-rail-extra"><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/a039.webp" alt="Nowy Horyzont: wizualizacja zagospodarowania ogrodów" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/nowy-horyzont/pakiet-www.webp" alt="Nowy Horyzont: koncepcja strony inwestycji" loading="lazy" decoding="async"></figure></div></div><ul class="marketing-scope"><li>6 wizualizacji zewnętrznych</li><li>Film promocyjny inwestycji · 30 s</li><li>Rolka w formacie pionowym</li><li>6 wizualizacji wnętrz</li><li>1 wizualizacja całego osiedla</li><li>Strona internetowa inwestycji</li><li>Karty mieszkań dla całej inwestycji</li></ul><div class="marketing-cta"><p>Wycena indywidualna</p><a class="btn" href="kontakt.html?oferta=marketing-plus#zapytanie">Zapytaj o Pakiet Plus</a></div></article><article class="exterior-card marketing-card exterior-package"><header><p class="exterior-index">03 / PREMIUM <strong>Pełny zakres</strong></p><h3>Pakiet Premium</h3><p class="exterior-desc">Prezentacja i narzędzia sprzedaży w jednym.</p></header><div class="marketing-art mkp-portfolio" role="group" aria-label="Materiały wizualne: Pakiet Premium"><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/inwestycja-zima.webp" alt="Apartamenty Załęska 15–17: widok w zimowej scenerii" loading="lazy" decoding="async"></figure><div class="mkp-rail"><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/lot-nad-osiedlem.webp" alt="Apartamenty Załęska 15–17: widok inwestycji z góry" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/pakiet-www.webp" alt="Apartamenty Załęska 15–17: koncepcja strony z wyborem mieszkań" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/pakiet-karta.webp" alt="Apartamenty Załęska 15–17: koncepcja rzutu 3D mieszkania" loading="lazy" decoding="async"></figure></div><div class="mkp-rail mkp-rail-extra"><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/pakiet-wnetrze.webp" alt="Apartamenty Załęska 15–17: koncepcyjna wizualizacja wnętrza" loading="lazy" decoding="async"></figure><figure class="mkp-tile"><img src="assets/projects/zaleska-lv/pakiet-kadr.webp" alt="Apartamenty Załęska 15–17: koncepcyjny kadr promocyjny" loading="lazy" decoding="async"></figure></div></div><ul class="marketing-scope"><li>6 wizualizacji zewnętrznych</li><li>6 wizualizacji wnętrz</li><li>Spacer 360° po domu lub mieszkaniu</li><li>Strona internetowa inwestycji</li><li>Interaktywny wybór budynków i mieszkań</li><li>Integracja CRM i formularze kontaktowe</li><li>Film promocyjny inwestycji · 60 s</li><li>Rolka pionowa z prezenterką AI</li><li>Karty mieszkań z rzutami 3D dla całej inwestycji</li></ul><div class="marketing-cta"><p>Wycena indywidualna</p><a class="btn primary" href="kontakt.html?oferta=marketing-premium#zapytanie">Zapytaj o Pakiet Premium</a></div></article></div><p class="marketing-note">Zakres i wycenę dopasujemy do Twojej inwestycji.</p></div></section><section class="section exterior-stage uslugi-dodatkowe-stage" id="uslugi-dodatkowe" aria-labelledby="uslugi-dodatkowe-title"><canvas class="living-lines exterior-lines" aria-hidden="true"></canvas><div class="wrap exterior-inner"><p class="eyebrow">Oferta / 08</p><h2 id="uslugi-dodatkowe-title">Usługi dodatkowe</h2><p class="exterior-intro">Dopracuj prezentację swojej inwestycji.</p><div class="extra-grid"><article class="extra-card"><h3><span aria-hidden="true">01 / </span>Przygotowanie obrazu do druku</h3><p>Wersja w rozdzielczości 10 000 px.</p><div class="extra-art extra-print-portfolio print-proof"><svg viewBox="0 0 1000 444" role="img" aria-labelledby="print-proof-title">
+<title id="print-proof-title">Zielone Kaskady: makieta wydruku i okrągłe powiększenie zielonego tarasu z tego samego kadru.</title>
+<defs><clipPath id="print-proof-lens"><circle cx="839" cy="228" r="115"/></clipPath></defs>
+<g transform="rotate(-5 386 223)">
+<rect x="53" y="46" width="692" height="357" rx="3" fill="#26211b" opacity=".53"/>
+<rect x="45" y="37" width="692" height="357" rx="3" fill="#fffdf3"/>
+<image href="assets/projects/tarasy-dnipra/lato.webp" x="59" y="50" width="664" height="331" preserveAspectRatio="xMidYMid slice"/>
+</g>
+<path d="M452 136L732 187" stroke="#26211b" stroke-opacity=".5" stroke-width="5.5" fill="none"/>
+<path d="M452 136L732 187" stroke="#fffdf5" stroke-width="3" fill="none"/>
+<circle cx="443" cy="134" r="18" stroke="#312d27" stroke-opacity=".6" stroke-width="6" fill="none"/>
+<circle cx="443" cy="134" r="18" stroke="#fffdf5" stroke-width="3.2" fill="none"/>
+<circle cx="845" cy="236" r="119" fill="#241f1a" opacity=".55"/>
+<g clip-path="url(#print-proof-lens)"><svg x="724" y="113" width="230" height="230" viewBox="765 152 310 310"><image href="assets/projects/tarasy-dnipra/lato.webp" width="1586" height="992"/></svg></g>
+<circle cx="839" cy="228" r="115" stroke="#fffdf5" stroke-width="6" fill="none"/>
+<rect x="37" y="365" width="156" height="49" rx="8" fill="#0c2026" stroke="#66e5db" stroke-width="2.5"/><text x="115" y="398" fill="#fff" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" font-weight="550">10 000 px</text>
+</svg></div><div class="extra-cta"><strong>100 zł</strong><button class="btn" type="button" aria-label="Dodaj do wyceny: Przygotowanie obrazu do druku" aria-pressed="false" data-extra-price="100" data-extra-id="print" data-extra-name="Przygotowanie obrazu do druku">Dodaj do wyceny</button></div></article><article class="extra-card"><h3><span aria-hidden="true">02 / </span>Logo inwestycji</h3><p>Indywidualny znak dla Twojej inwestycji.</p><div class="extra-art extra-print-portfolio extra-logo-real"><img src="assets/osiedle-parkowe-mockup-v110.webp" alt="Osiedle Parkowe: tłoczone logo na ciemnej teczce i na drukowanej broszurze inwestycji" width="1881" height="836" loading="lazy" decoding="async"></div><div class="extra-cta"><strong>160 zł</strong><button class="btn" type="button" aria-label="Dodaj do wyceny: Logo inwestycji" aria-pressed="false" data-extra-price="160" data-extra-id="logo" data-extra-name="Logo inwestycji">Dodaj do wyceny</button></div></article><article class="extra-card"><h3><span aria-hidden="true">03 / </span>Poprawa jakości wideo do 4K</h3><p>Większa rozdzielczość i lepsza czytelność detali.</p><figure class="quality-compare video-quality" data-quality-video>
+ <div class="compare-stage compare-motion" role="group" aria-label="Ogród pod pergolą: porównanie wideo 240p i 4K po skalowaniu">
+  <video class="compare-shot compare-after video-quality-high" playsinline muted loop preload="none" poster="assets/offer-quality/ogrod-pod-pergola-poster-4k.webp" aria-hidden="true"><source src="assets/offer-quality/ogrod-pod-pergola-4k.mp4" type="video/mp4"></video>
+  <div class="compare-before" aria-hidden="true"><video class="compare-shot video-quality-low" playsinline muted loop preload="none" poster="assets/offer-quality/ogrod-pod-pergola-poster-240.webp"><source src="assets/offer-quality/ogrod-pod-pergola-240.mp4" type="video/mp4"></video></div>
+  <span class="compare-badge compare-badge-before" aria-hidden="true">240p</span><span class="compare-badge compare-badge-after" aria-hidden="true">4K</span>
+  <span class="compare-divider" aria-hidden="true"><span>‹ ›</span></span>
+  <input class="compare-range" type="range" min="0" max="100" step="1" value="50" aria-label="Granica porównania wideo: 240p i 4K">
+ </div>
+ <div class="video-quality-controls"><button type="button" class="video-quality-play" aria-label="Odtwórz porównanie wideo"><span aria-hidden="true">▶</span></button><input class="video-quality-seek" type="range" min="0" max="8" step="0.05" value="0" aria-label="Przewiń porównanie wideo"></div>
+</figure>
+<div class="extra-cta"><strong>200 zł</strong><button class="btn" type="button" aria-label="Dodaj do wyceny: Poprawa jakości wideo do 4K" aria-pressed="false" data-extra-price="200" data-extra-id="video-4k" data-extra-name="Poprawa jakości wideo do 4K">Dodaj do wyceny</button></div></article><article class="extra-card"><h3><span aria-hidden="true">04 / </span>Ulepszenie wizualizacji do 4K</h3><p>Realistyczne tekstury i ludzie.</p><figure class="quality-compare">
+ <div class="compare-stage compare-rooftop" role="group" aria-label="Zielony taras: przeciągnij, aby porównać obie wersje wizualizacji">
+   <img class="compare-shot compare-after" src="assets/projects/detal-do-druku/taras-po.jpg" alt="" loading="lazy" decoding="async">
+   <div class="compare-before" aria-hidden="true"><img class="compare-shot" src="assets/offer-quality/taras-przed-480-soft.webp" alt="" loading="lazy" decoding="async"></div>
+   <span class="compare-badge compare-badge-before" aria-hidden="true">Przed</span><span class="compare-badge compare-badge-after" aria-hidden="true">Po</span>
+   <span class="compare-divider" aria-hidden="true"><span>‹ ›</span></span>
+   <input type="range" min="0" max="100" step="1" value="50" aria-label="Granica porównania: przed i po" class="compare-range">
+ </div>
+</figure><div class="extra-cta"><strong>99 zł</strong><button class="btn" type="button" aria-label="Dodaj do wyceny: Ulepszenie wizualizacji do 4K" aria-pressed="false" data-extra-price="99" data-extra-id="render-4k" data-extra-name="Ulepszenie wizualizacji do 4K">Dodaj do wyceny</button></div></article></div><div class="extras-quote" hidden><div aria-live="polite"><strong>Wybrane usługi do wyceny</strong><ul data-extras-list></ul><p>Szacunkowa suma: <b data-extras-total></b></p></div><a class="btn primary" data-extras-mail href="kontakt.html?oferta=extras#zapytanie">Przejdź do formularza</a></div></div></section></div></main>
+<footer id="kontakt" class="site-footer"><div class="footer-layout">
+  <div class="footer-identity"><a class="brand footer-brand" href="#start" aria-label="ARCHIVIZ, wróć do góry"><span>ARCHIVIZ</span><i></i></a><p>Wizualizacje, filmy<br> i materiały dla inwestycji.</p></div>
+  <nav aria-label="Nawigacja stopki"><h2>Nawigacja</h2><a href="#start">O nas</a><a href="portfolio.html">Portfolio</a><a href="#wizualizacje-zewnetrzne">Oferta</a><a href="#proces">Proces</a><span>FAQ</span></nav>
+  <nav aria-label="Usługi w stopce"><h2>Usługi</h2><a href="#wizualizacje-zewnetrzne">Wizualizacje zewnętrzne</a><a href="#wizualizacje-wnetrz">Wizualizacje wnętrz</a><a href="#rzuty-3d">Rzuty 3D mieszkań</a><a href="#spacery-360">Spacery 360°</a><a href="#animacja-architektoniczna">Animacje</a></nav>
+  <div class="footer-contact"><h2>Kontakt</h2><a href="mailto:archiviz.pl@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>archiviz.pl@gmail.com</a><a href="tel:+48734152755"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3 4 4c-4 3 1 11 4 14s9 5 12 3l2-4-5-3-2 2c-2-1-5-4-6-6l2-2-3-5Z"/></svg>+48 734 152 755</a><a class="footer-accent" href="kontakt.html#o-studiu">Poznaj studio →</a></div>
+ </div><div class="footer-bottom"><span>© 2026 ARCHIVIZ</span><span>Polityka prywatności</span><a href="#start">Wróć do góry ↑</a></div></footer>
 
-    <section id="price" class="price-section">
-        <div class="price-center-container">
-            <h2 class="portfolio-section-title">Cennik</h2>
-            
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Wizualizacja zewnętrzna</h3>
-                            <p class="service-detail">2–3 ujęcia budynku, rozdzielczość 4K/8K</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag">2–3 dni</div>
-                    <div class="p-col text-right price-tag">od <span>350 zł</span></div>
-                </div>
-            </div>
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Wizualizacja wnętrz</h3>
-                            <p class="service-detail">2–3 fotorealistyczne ujęcia pomieszczenia (4K/8K)</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag">2–3 dni</div>
-                    <div class="p-col text-right price-tag">od <span>350 zł</span></div>
-                </div>
-            </div>
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Plan 3D (Aksonometria)</h3>
-                            <p class="service-detail">Widok pomieszczenia z góry (układ funkcjonalny i aranżacja mebli)</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag">1–2 dni</div>
-                    <div class="p-col text-right price-tag">od <span>250 zł</span></div>
-                </div>
-            </div>
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Animacja architektoniczna (Reels / Shorts)</h3>
-                            <p class="service-detail">Dynamiczne wideo z przejścia przez budynek lub wnętrze (15 sek)</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag">3–5 dni</div>
-                    <div class="p-col text-right price-tag">od <span>600 zł</span></div>
-                </div>
-            </div>
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Animacja architektoniczna (Full Promo)</h3>
-                            <p class="service-detail">Pełny film prezentacyjny dla projektu (30–60 sek)</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag italic-tag">do uzgodnienia</div>
-                    <div class="p-col text-right price-tag">od <span>1800 zł</span></div>
-                </div>
-            </div>
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Wirtualny spacer VR (Panoramy 360°)</h3>
-                            <p class="service-detail">Interaktywna panorama wnętrza dająca efekt pełnej obecności</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag">indywidualnie</div>
-                    <div class="p-col text-right price-tag">od<span>3200zł</span></div>
-                </div>
-            </div>
-
-
-            <div class="panel-row">
-                <div class="panel-row-content">
-                    <div class="p-col service-info">
-                        <div class="service-glow-dot"></div>
-                        <div class="service-text-block">
-                            <h3>Pełny marketing projektu</h3>
-                            <p class="service-detail">Landing Page + komplet wizualizacji zewnętrznych i wewnętrznych</p>
-                        </div>
-                    </div>
-                    <div class="p-col text-center duration-tag italic-tag">indywidualnie</div>
-                    <div class="p-col text-right price-tag">od <span>4900 zł</span></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="faq" class="faq-section">
-        <div class="faq-center-container">
-            <header class="faq-header">
-                <span class="header-decor-line"></span>
-                <h1>NAJCZĘŚCIEJ Zadawane PYTANIA (FAQ)</h1>
-            </header>
-
-            <main class="faq-grid">
-                <article class="faq-card">
-                    <h3>W jakich formatach przyjmujesz modele 3D do pracy?</h3>
-                    <p>Pracuję na większości formatów branżowych. Najlepiej sprawdzają się pliki wyeksportowane z oprogramowania architektonicznego: <span class="accent-glow">.max</span>, <span class="accent-glow">.fbx</span>, <span class="accent-glow">.obj</span>, <span class="accent-glow">.rvt</span> lub <span class="accent-glow">.pln</span>.</p>
-                </article>
-
-                <article class="faq-card">
-                    <h3>Ile poprawek jest wliczonych w stałą cenę projektu?</h3>
-                    <p>Każdy pakiet standardowo zawiera <span class="accent-glow">2 pełne ronda</span> darmowych poprawek na etapie renderów próbnych (preview). Poprawki, które kardynalnie zmieniają architekturę bryły po zatwierdzeniu kadrów, są płatne dodatkowo.</p>
-                </article>
-
-                <article class="faq-card">
-                    <h3>Jaka forma współpracy prawnej jest możliwa?</h3>
-                    <p>W przypadku zleceń jednorazowych lub projektowych podpisujemy <span class="accent-glow">Umowę o dzieło</span> wraz z przekazaniem praw autorskich. Dla dużych biur oraz stałych partnerów możliwa jest forma stałego kontraktu miesięcznego.</p>
-                </article>
-
-                <article class="faq-card">
-                    <h3>Czy wykonujesz darmowe rendery próbne?</h3>
-                    <p>Nie, ale na pierwszym etapie współpracy mogę przygotować dla Twojego biura <span class="accent-glow">testowy fragment fasady</span>, abyś mógł upewnić się co do fotorealizmu finalnego produktu.</p>
-                </article>
-            </main>
-        </div>
-    </section>
-
-    <section id="cta" class="cta-section">
-        <div class="cta-center-container">
-            <div class="premium-cta-panel">
-                <h2 class="cta-title">GOTOWY WZMOCNIĆ <span class="cyan-text">TWÓJ</span> PROJEKT?</h2>
-                <p class="cta-subtitle">Zamów render testowy lub omów szczegóły współpracy już dziś.</p>
-
-                <div class="contact-grid">
-                    <a href="mailto:stepan12volosianko@gmail.com" class="contact-card">
-                        <div class="icon-wrapper">
-                            <svg viewBox="0 0 24 24" class="contact-icon">
-                                <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-                            </svg>
-                        </div>
-                        <div class="card-meta">
-                            <span class="card-label">Napisz e-mail</span>
-                            <span class="contact-link">archiviz.pl@gmail.com</span>
-                        </div>
-                    </a>
-
-                    <a href="https://t.me/archviz_pro" target="_blank" class="contact-card">
-                        <div class="icon-wrapper">
-                            <svg viewBox="0 0 24 24" class="contact-icon">
-                                <path d="M9.78 18.65l.28-4.28 7.68-6.94c.34-.31-.07-.48-.52-.19L7.62 13.5 3.5 12.17c-.9-.28-.92-.9.19-1.33L19.8 4.25c.74-.28 1.38.16 1.14 1.25l-2.74 12.94c-.2 1-.8 1.25-1.63.78l-4.17-3.07-2.01 1.94c-.22.22-.4.4-.82.4z"/>
-                            </svg>
-                        </div>
-                        <div class="card-meta">
-                            <span class="card-label">Szybki kontakt</span>
-                            <span class="contact-link">+48 734 152 755</span>
-                        </div>
-                    </a>
-
-                    <a href="https://linkedin.com/in/neoncheck/" target="_blank" class="contact-card">
-                        <div class="icon-wrapper">
-                            <svg viewBox="0 0 24 24" class="contact-icon">
-                                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-                            </svg>
-                        </div>
-                        <div class="card-meta">
-                            <span class="card-label">Profil biznesowy</span>
-                            <span class="contact-link">linkedin.com/in/neoncheck/</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <script src="JavaScript/main.js"></script>
-</body>
-</html>
+<dialog id="offer-dialog-plan" class="offer-material-dialog" aria-label="Rysunki techniczne"><form method="dialog" class="offer-dialog-top"><button class="btn small" autofocus type="submit">Zamknij <span aria-hidden="true">×</span></button></form><template><section class="open-life-docs room-technical" id="oferta-otwarta-dokumentacja" aria-labelledby="oferta-otwarta-dokumentacja-title">
+<p class="otw-tag">01 / DOKUMENTACJA POGLĄDOWA</p><h2 id="oferta-otwarta-dokumentacja-title">Zabudowa kuchni · szczegółowy rysunek techniczny</h2>
+<p>Układ odtworzony na podstawie wizualizacji. Podane wymiary są orientacyjne i nie pochodzą z pomiaru. Przed zamówieniem wyposażenia lub pracami trzeba je potwierdzić na miejscu.</p>
+<figure class="technical-feature"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-k04-rozwiniecie.svg" width="1240" height="1000" loading="eager" alt="Elewacja kuchni z zamkniętymi frontami i drugi widok z otwartymi modułami, linie wymiarowe i próbki materiałów"><figcaption><strong>K–04 · Rozwinięcie zabudowy kuchennej</strong><span>Fronty zamknięte, wnętrza szafek, strefa zlewu, listwa LED i próbki materiałów.</span><a href="assets/projects/otwarta-strefa-dzienna/arkusz-k04-rozwiniecie.svg" download>Pobierz arkusz SVG ↓</a></figcaption></figure><details class="technical-context"><summary>Rzuty uzupełniające i wymiary ogólne</summary><div class="doc-pair"><figure><a class="sheet-zoom" href="assets/projects/otwarta-strefa-dzienna/arkusz-a01-rzut.svg" target="_blank" rel="noopener" aria-label="Powiększ arkusz A-01"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-a01-rzut.svg" alt="Rzut strefy dziennej" width="1200" height="800" loading="lazy"></a><figcaption><strong>A-01 · Rzut strefy dziennej</strong><br>Rozmieszczenie mebli i stref oraz wymiary ogólne. <a href="assets/projects/otwarta-strefa-dzienna/arkusz-a01-rzut.svg" download>Pobierz SVG ↓</a></figcaption></figure><figure><a class="sheet-zoom" href="assets/projects/otwarta-strefa-dzienna/arkusz-k00-rzut-kuchni.svg" target="_blank" rel="noopener" aria-label="Powiększ arkusz K-00"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-k00-rzut-kuchni.svg" alt="Rzut zabudowy kuchni" width="1200" height="800" loading="lazy"></a><figcaption><strong>K-00 · Rzut zabudowy kuchni</strong><br>Półwysep, zlew, hokery i przejście między strefami. <a href="assets/projects/otwarta-strefa-dzienna/arkusz-k00-rzut-kuchni.svg" download>Pobierz SVG ↓</a></figcaption></figure></div>
+<dl class="room-dims"><div><dt>Strefa dzienna</dt><dd>ok. 630 × 535 cm</dd></div><div><dt>Półwysep</dt><dd>ok. 166 × 74 × 92 cm</dd></div><div><dt>Przejście przy półwyspie</dt><dd>ok. 90 cm</dd></div><div><dt>Zabudowa kuchni</dt><dd>ok. 260 × 65 × 230 cm</dd></div></dl>
+<p>Numery S, J i K na rzucie odpowiadają kartom wyposażenia poniżej. O i D oznaczają oświetlenie i dodatki.</p></details><section class="kitchen-bundle">
+<p class="otw-tag">03 / ARKUSZ K–01</p><h3>Zabudowa kuchni: rysunek i wizualizacja</h3>
+<p>Rysunek frontów i przykładowego układu wewnętrznego szafek. Na arkuszu oznaczono położenie blatu, panelu i oświetlenia LED oraz przybliżony podział zabudowy.</p>
+<div class="kitchen-case-grid"><figure><a href="assets/projects/otwarta-strefa-dzienna/kuchnia-arkusz-k01.svg" download aria-label="Pobierz arkusz techniczny K–01"><img src="assets/projects/otwarta-strefa-dzienna/kuchnia-arkusz-k01.svg" alt="Arkusz K–01: elewacja frontowa, układ szafek i wymiary orientacyjne" width="1240" height="944" loading="lazy"></a><figcaption>Arkusz K–01 · elewacja, podział modułów i paleta materiałów. <a href="assets/projects/otwarta-strefa-dzienna/kuchnia-arkusz-k01.svg" download>Pobierz rysunek SVG ↓</a></figcaption></figure><figure><img src="assets/projects/otwarta-strefa-dzienna/kuchnia-k01-fotoreal.webp" alt="Fotorealistyczna wizualizacja dębowej zabudowy kuchennej z ciemnym panelem" width="1536" height="1024" loading="lazy"><figcaption>Fotorealistyczne ujęcie zabudowy na podstawie wizualizacji projektu.</figcaption></figure></div></section><section class="kitchen-bundle">
+<p class="otw-tag">04 / DETALE KUCHNI</p><h3>Półwysep i przekrój zabudowy</h3>
+<div class="kitchen-case-grid"><figure><a class="sheet-zoom" href="assets/projects/otwarta-strefa-dzienna/arkusz-k02-polwysep.svg" target="_blank" rel="noopener" aria-label="Powiększ arkusz K-02"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-k02-polwysep.svg" alt="Półwysep" width="1200" height="800" loading="lazy"></a><figcaption><strong>K-02 · Półwysep</strong><br>Widok od salonu i przekrój relacji blatu do siedzisk. <a href="assets/projects/otwarta-strefa-dzienna/arkusz-k02-polwysep.svg" download>Pobierz SVG ↓</a></figcaption></figure><figure><a class="sheet-zoom" href="assets/projects/otwarta-strefa-dzienna/arkusz-k03-przekroj.svg" target="_blank" rel="noopener" aria-label="Powiększ arkusz K-03"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-k03-przekroj.svg" alt="Zabudowa przyścienna" width="1200" height="800" loading="lazy"></a><figcaption><strong>K-03 · Zabudowa przyścienna</strong><br>Przekrój przez szafki, panel, blat i oświetlenie LED. <a href="assets/projects/otwarta-strefa-dzienna/arkusz-k03-przekroj.svg" download>Pobierz SVG ↓</a></figcaption></figure></div></section>
+<section class="kitchen-bundle"><p class="otw-tag">05 / POSADZKA</p><h3>Parkiet w jodełkę</h3><div class="kitchen-case-grid"><figure><a class="sheet-zoom" href="assets/projects/otwarta-strefa-dzienna/arkusz-p01-parkiet.svg" target="_blank" rel="noopener" aria-label="Powiększ arkusz P-01"><img src="assets/projects/otwarta-strefa-dzienna/arkusz-p01-parkiet.svg" alt="Rzut posadzki" width="1200" height="800" loading="lazy"></a><figcaption><strong>P-01 · Rzut posadzki</strong><br>Oś układania, obwód i schemat styku posadzek. <a href="assets/projects/otwarta-strefa-dzienna/arkusz-p01-parkiet.svg" download>Pobierz SVG ↓</a></figcaption></figure><figure><img src="assets/projects/otwarta-strefa-dzienna/a004-v58.webp" alt="Fragment parkietu i zabudowa kuchni na wizualizacji wnętrza" loading="lazy"><figcaption>Materiał w kontekście wnętrza. Kadr referencyjny z tego samego projektu.</figcaption></figure></div></section>
+<p class="sheet-set-download"><a class="btn" href="assets/projects/otwarta-strefa-dzienna/komplet-rysunkow-archiviz.pdf" download>Pobierz komplet 7 arkuszy PDF ↓</a></p></section>
+</template></dialog><dialog id="offer-dialog-shop" class="offer-material-dialog" aria-label="Lista zakupów i modele 3D"><form method="dialog" class="offer-dialog-top"><button class="btn small" autofocus type="submit">Zamknij <span aria-hidden="true">×</span></button></form><template><section class="open-life-docs" id="oferta-otwarta-zakupy" aria-labelledby="oferta-otwarta-zakupy-title">
+<p class="otw-tag">02 / WYPOSAŻENIE</p><h2 id="oferta-otwarta-zakupy-title">Lista zakupów i modele 3D</h2>
+<p>Zdjęcia i linki do 24 produktów z polskich sklepów. To podobne propozycje, nie dokładne modele z wizualizacji. Podane wymiary dotyczą koncepcji; wymiary i dostępność produktów sprawdzisz u sprzedawcy.</p>
+<h3 class="model-group-title">Salon</h3><div class="room-models"><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/vimle-sofa-3-osobowa-kelinge-granatowy-s19631447/" target="_blank" rel="noopener" aria-label="Zobacz VIMLE · Kelinge granatowy w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s01.webp" alt="VIMLE · Kelinge granatowy · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">S01 · 236 × 96 × 83 cm</p><h4>Granatowa sofa</h4><p>Salon · po lewej stronie kadru.</p><p class="room-product-title"><strong>VIMLE · Kelinge granatowy</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/vimle-sofa-3-osobowa-kelinge-granatowy-s19631447/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/sofa.glb" download aria-label="Pobierz model GLB: Granatowa sofa">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.brw.pl/fotel-tapicerowany-patchwork-wielokolorowy%2C158600" target="_blank" rel="noopener" aria-label="Zobacz Fotel tapicerowany patchwork w sklepie BRW"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s02.webp" alt="Fotel tapicerowany patchwork · zdjęcie produktu: BRW" width="400" height="500" loading="lazy" decoding="async"></a><div><p class="otw-tag">S02 · 88 × 89 × 85 cm</p><h4>Fotel we wzorzystej tkaninie</h4><p>Salon · środek, przy stoliku.</p><p class="room-product-title"><strong>Fotel tapicerowany patchwork</strong> <span>· BRW</span></p><a class="room-store-link" href="https://www.brw.pl/fotel-tapicerowany-patchwork-wielokolorowy%2C158600" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/fotel-wzor.glb" download aria-label="Pobierz model GLB: Fotel we wzorzystej tkaninie">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.sweeek.pl/product/okragly-przytulny-fotel-obrotowy-boucle-w-kremowym-kolorze" target="_blank" rel="noopener" aria-label="Zobacz Okrągły fotel obrotowy boucle, kremowy w sklepie sweeek"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s03.webp" alt="Okrągły fotel obrotowy boucle, kremowy · zdjęcie produktu: sweeek" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">S03 · 90 × 90 × 78 cm</p><h4>Jasny fotel obły</h4><p>Salon · prawa strona, przy strefie TV.</p><p class="room-product-title"><strong>Okrągły fotel obrotowy boucle, kremowy</strong> <span>· sweeek</span></p><a class="room-store-link" href="https://www.sweeek.pl/product/okragly-przytulny-fotel-obrotowy-boucle-w-kremowym-kolorze" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/fotel-jasny.glb" download aria-label="Pobierz model GLB: Jasny fotel obły">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://jysk.pl/salon/stoliki-kawowe-i-boczne/stolik-kawowy-lyngvig-60x110-1-polka-ciemny-dab" target="_blank" rel="noopener" aria-label="Zobacz LYNGVIG · ciemny dąb w sklepie JYSK"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s04.webp" alt="LYNGVIG · ciemny dąb · zdjęcie produktu: JYSK" width="760" height="381" loading="lazy" decoding="async"></a><div><p class="otw-tag">S04 · 110 × 62 × 39 cm</p><h4>Stolik kawowy</h4><p>Salon · pomiędzy sofą i fotelami.</p><p class="room-product-title"><strong>LYNGVIG · ciemny dąb</strong> <span>· JYSK</span></p><a class="room-store-link" href="https://jysk.pl/salon/stoliki-kawowe-i-boczne/stolik-kawowy-lyngvig-60x110-1-polka-ciemny-dab" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/stolik.glb" download aria-label="Pobierz model GLB: Stolik kawowy">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/besta-szafka-pod-tv-ciemnoszary-50538611/" target="_blank" rel="noopener" aria-label="Zobacz BESTÅ · ciemnoszara szafka pod TV w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/s05.webp" alt="BESTÅ · ciemnoszara szafka pod TV · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">S05 · 190 × 44 × 47 cm</p><h4>Niska szafka RTV</h4><p>Prawa ściana salonu, pod ekranem.</p><p class="room-product-title"><strong>BESTÅ · ciemnoszara szafka pod TV</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/besta-szafka-pod-tv-ciemnoszary-50538611/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/szafka-rtv.glb" download aria-label="Pobierz model GLB: Niska szafka RTV">Pobierz model GLB ↓</a></div></article><article class="room-model"><img src="assets/projects/otwarta-strefa-dzienna/katalog-3d/telewizor.webp" alt="Podgląd modelu 3D: Ekran TV" loading="lazy" width="420" height="273"><div><p class="room-model-missing">Model koncepcyjny · bez zweryfikowanej oferty</p><p class="otw-tag">S06 · 128 × 5 × 73 cm</p><h4>Ekran TV</h4><p>Prawa ściana, nad szafką RTV.</p><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/telewizor.glb" download aria-label="Pobierz model GLB: Ekran TV">Pobierz model GLB ↓</a></div></article></div><h3 class="model-group-title">Jadalnia</h3><div class="room-models"><article class="room-model"><a class="room-product-photo" href="https://selsey.pl/products/stol-do-jadalni-oventle-170x90-cm-orzech" target="_blank" rel="noopener" aria-label="Zobacz Oventle · stół orzechowy 170 × 90 cm w sklepie Selsey"><img src="assets/projects/otwarta-strefa-dzienna/produkty/j01.webp" alt="Oventle · stół orzechowy 170 × 90 cm · zdjęcie produktu: Selsey" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">J01 · 170 × 90 × 75 cm</p><h4>Drewniany stół jadalniany</h4><p>Jadalnia · po lewej stronie, przy wejściu.</p><p class="room-product-title"><strong>Oventle · stół orzechowy 170 × 90 cm</strong> <span>· Selsey</span></p><a class="room-store-link" href="https://selsey.pl/products/stol-do-jadalni-oventle-170x90-cm-orzech" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/stol.glb" download aria-label="Pobierz model GLB: Drewniany stół jadalniany">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/tonstad-krzeslo-imit-debu-fridtuna-jasnobezowy-00593884/" target="_blank" rel="noopener" aria-label="Zobacz TONSTAD · Fridtuna jasnobeżowy w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/j02.webp" alt="TONSTAD · Fridtuna jasnobeżowy · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">J02 · 50 × 55 × 80 cm</p><h4>Krzesło drewniane z jasnym siedziskiem</h4><p>Wokół stołu. Model jednej sztuki.</p><p class="room-product-title"><strong>TONSTAD · Fridtuna jasnobeżowy</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/tonstad-krzeslo-imit-debu-fridtuna-jasnobezowy-00593884/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/krzeslo.glb" download aria-label="Pobierz model GLB: Krzesło drewniane z jasnym siedziskiem">Pobierz model GLB ↓</a></div></article></div><h3 class="model-group-title">Kuchnia</h3><div class="room-models"><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/tornviken-wyspa-kuchenna-kremowy-dab-40391657/" target="_blank" rel="noopener" aria-label="Zobacz TORNVIKEN · kremowa wyspa z blatem w kolorze dębu w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k01.webp" alt="TORNVIKEN · kremowa wyspa z blatem w kolorze dębu · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K01 · 166 × 74 × 92 cm</p><h4>Półwysep z drewnianym blatem</h4><p>Kuchnia · od salonu, przed oknem.</p><p class="room-product-title"><strong>TORNVIKEN · kremowa wyspa z blatem w kolorze dębu</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/tornviken-wyspa-kuchenna-kremowy-dab-40391657/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/polwysep.glb" download aria-label="Pobierz model GLB: Półwysep z drewnianym blatem">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://homla.com.pl/hoker-hana-bezowy-54x46x100-cm.html" target="_blank" rel="noopener" aria-label="Zobacz HANA · beżowy hoker w sklepie Homla"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k02.webp" alt="HANA · beżowy hoker · zdjęcie produktu: Homla" width="450" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K02 · 46 × 49 × 94 cm</p><h4>Hoker z drewnianą ramą</h4><p>Przy półwyspie od strony salonu. Dwie widoczne sztuki.</p><p class="room-product-title"><strong>HANA · beżowy hoker</strong> <span>· Homla</span></p><a class="room-store-link" href="https://homla.com.pl/hoker-hana-bezowy-54x46x100-cm.html" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/hoker.glb" download aria-label="Pobierz model GLB: Hoker z drewnianą ramą">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/metod-szafka-wysoka-polki-bialy-veddinge-bialy-s59465097/" target="_blank" rel="noopener" aria-label="Zobacz METOD / VEDDINGE · biała szafka wysoka w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k03.webp" alt="METOD / VEDDINGE · biała szafka wysoka · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K03 · 64 × 63 × 246 cm</p><h4>Wysoka jasna zabudowa</h4><p>Lewa krawędź wejścia do kuchni.</p><p class="room-product-title"><strong>METOD / VEDDINGE · biała szafka wysoka</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/metod-szafka-wysoka-polki-bialy-veddinge-bialy-s59465097/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/slupek.glb" download aria-label="Pobierz model GLB: Wysoka jasna zabudowa">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/knoxhult-kuchnia-bialy-s19581428/" target="_blank" rel="noopener" aria-label="Zobacz KNOXHULT · biała kuchnia modułowa w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k04.webp" alt="KNOXHULT · biała kuchnia modułowa · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K04 · 260 × 65 × 230 cm</p><h4>Zabudowa dolna i górna z panelem nad blatem</h4><p>Prawa ściana kuchni · fronty jasne i drewniane, szary panel.</p><p class="room-product-title"><strong>KNOXHULT · biała kuchnia modułowa</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/knoxhult-kuchnia-bialy-s19581428/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/zabudowa.glb" download aria-label="Pobierz model GLB: Zabudowa dolna i górna z panelem nad blatem">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/lack-polka-scienna-imitacja-debu-bejcowanego-na-bialo-60431073/" target="_blank" rel="noopener" aria-label="Zobacz LACK · półka w jasnym kolorze dębu w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k05.webp" alt="LACK · półka w jasnym kolorze dębu · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K05 · 55 × 31 × 96 cm</p><h4>Drewniane półki otwarte</h4><p>Prawy skraj górnej zabudowy.</p><p class="room-product-title"><strong>LACK · półka w jasnym kolorze dębu</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/lack-polka-scienna-imitacja-debu-bejcowanego-na-bialo-60431073/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/polki.glb" download aria-label="Pobierz model GLB: Drewniane półki otwarte">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/sallsjoen-bateria-kuchenna-z-uchwytem-z-boku-czarny-10604556/" target="_blank" rel="noopener" aria-label="Zobacz SALLSJÖN · czarna bateria kuchenna w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/k06.webp" alt="SALLSJÖN · czarna bateria kuchenna · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">K06 · 19 × 25 × 37 cm</p><h4>Czarna bateria kuchenna</h4><p>Przy blacie na prawej ścianie.</p><p class="room-product-title"><strong>SALLSJÖN · czarna bateria kuchenna</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/sallsjoen-bateria-kuchenna-z-uchwytem-z-boku-czarny-10604556/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/bateria.glb" download aria-label="Pobierz model GLB: Czarna bateria kuchenna">Pobierz model GLB ↓</a></div></article></div><h3 class="model-group-title">Oświetlenie</h3><div class="room-models"><article class="room-model"><a class="room-product-photo" href="https://igameble.pl/sklep-meblowy/oswietlenie/lampy/lampy-wiszace/lampy-wiszace-wielopunktowe/lampa-wiszaca-allora-5-punktowa-105-cm/" target="_blank" rel="noopener" aria-label="Zobacz Allora · złota lampa z pięcioma kloszami w sklepie IGA Meble"><img src="assets/projects/otwarta-strefa-dzienna/produkty/o01.webp" alt="Allora · złota lampa z pięcioma kloszami · zdjęcie produktu: IGA Meble" width="760" height="570" loading="lazy" decoding="async"></a><div><p class="otw-tag">O01 · 107 × 68 × 61 cm</p><h4>Mosiężna lampa z mlecznymi kulami</h4><p>Sufit · nad salonem.</p><p class="room-product-title"><strong>Allora · złota lampa z pięcioma kloszami</strong> <span>· IGA Meble</span></p><a class="room-store-link" href="https://igameble.pl/sklep-meblowy/oswietlenie/lampy/lampy-wiszace/lampy-wiszace-wielopunktowe/lampa-wiszaca-allora-5-punktowa-105-cm/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/zyrandol.glb" download aria-label="Pobierz model GLB: Mosiężna lampa z mlecznymi kulami">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/blasverk-lampa-wiszaca-bezowy-60520903/" target="_blank" rel="noopener" aria-label="Zobacz BLÅSVERK · beżowa lampa wisząca w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/o02.webp" alt="BLÅSVERK · beżowa lampa wisząca · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">O02 · 50 × 50 × 45 cm</p><h4>Okrągła oprawa wisząca</h4><p>Dalszy plan · przy oknie.</p><p class="room-product-title"><strong>BLÅSVERK · beżowa lampa wisząca</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/blasverk-lampa-wiszaca-bezowy-60520903/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/lampa-okragla.glb" download aria-label="Pobierz model GLB: Okrągła oprawa wisząca">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://lumigo.pl/produkt/czarna-tuba-lampa-wiszaca-eye-waska-i-nowoczesna/" target="_blank" rel="noopener" aria-label="Zobacz Nowodvorski Eye · czarny zwis cylindryczny w sklepie Lumigo"><img src="assets/projects/otwarta-strefa-dzienna/produkty/o03.webp" alt="Nowodvorski Eye · czarny zwis cylindryczny · zdjęcie produktu: Lumigo" width="480" height="479" loading="lazy" decoding="async"></a><div><p class="otw-tag">O03 · 6 × 6 × 66 cm</p><h4>Czarny zwis cylindryczny</h4><p>Dwie oprawy nad półwyspem.</p><p class="room-product-title"><strong>Nowodvorski Eye · czarny zwis cylindryczny</strong> <span>· Lumigo</span></p><a class="room-store-link" href="https://lumigo.pl/produkt/czarna-tuba-lampa-wiszaca-eye-waska-i-nowoczesna/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/zwis.glb" download aria-label="Pobierz model GLB: Czarny zwis cylindryczny">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/nymane-lampa-sufitowa-3-reflektory-bialy-00336267/" target="_blank" rel="noopener" aria-label="Zobacz NYMÅNE · białe reflektory sufitowe w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/o04.webp" alt="NYMÅNE · białe reflektory sufitowe · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">O04 · 11 × 10 × 14 cm</p><h4>Regulowany reflektor sufitowy</h4><p>Pomocnicze światło punktowe.</p><p class="room-product-title"><strong>NYMÅNE · białe reflektory sufitowe</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/nymane-lampa-sufitowa-3-reflektory-bialy-00336267/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/reflektor.glb" download aria-label="Pobierz model GLB: Regulowany reflektor sufitowy">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/mittled-listwa-oswietleniowa-led-do-bl-kuch-mozna-przyciemniac-bialy-60528584/" target="_blank" rel="noopener" aria-label="Zobacz MITTLED · listwa oświetleniowa LED w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/o05.webp" alt="MITTLED · listwa oświetleniowa LED · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">O05 · 140 × 2 × 2 cm</p><h4>Listwa LED pod szafkami</h4><p>Ciepłe światło na ścianie nad blatem.</p><p class="room-product-title"><strong>MITTLED · listwa oświetleniowa LED</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/mittled-listwa-oswietleniowa-led-do-bl-kuch-mozna-przyciemniac-bialy-60528584/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/led.glb" download aria-label="Pobierz model GLB: Listwa LED pod szafkami">Pobierz model GLB ↓</a></div></article></div><h3 class="model-group-title">Tekstylia i dodatki</h3><div class="room-models"><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/matilda-firanki-2-szt-bialy-na-tasmie-90614231/" target="_blank" rel="noopener" aria-label="Zobacz MATILDA · lekkie białe firanki w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d01.webp" alt="MATILDA · lekkie białe firanki · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D01 · 280 × 12 × 245 cm</p><h4>Firany i zasłony na szynie</h4><p>Przeszklenie na końcu kuchni.</p><p class="room-product-title"><strong>MATILDA · lekkie białe firanki</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/matilda-firanki-2-szt-bialy-na-tasmie-90614231/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/zaslona.glb" download aria-label="Pobierz model GLB: Firany i zasłony na szynie">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/gurli-poszewka-naturalny-80598731/" target="_blank" rel="noopener" aria-label="Zobacz GURLI · poszewka w kolorze naturalnym w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d02.webp" alt="GURLI · poszewka w kolorze naturalnym · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D02 · 78 × 25 × 43 cm</p><h4>Poduszki dekoracyjne</h4><p>Jasna i szara poduszka na sofie.</p><p class="room-product-title"><strong>GURLI · poszewka w kolorze naturalnym</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/gurli-poszewka-naturalny-80598731/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/poduszki.glb" download aria-label="Pobierz model GLB: Poduszki dekoracyjne">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://homla.com.pl/pled-sparre-zygzak-karmelowy-130x170-cm.html" target="_blank" rel="noopener" aria-label="Zobacz SPARRE · karmelowy pled w sklepie Homla"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d03.webp" alt="SPARRE · karmelowy pled · zdjęcie produktu: Homla" width="450" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D03 · 54 × 49 × 60 cm</p><h4>Brązowy pled</h4><p>Narzuta przewieszona przez jasny fotel.</p><p class="room-product-title"><strong>SPARRE · karmelowy pled</strong> <span>· Homla</span></p><a class="room-store-link" href="https://homla.com.pl/pled-sparre-zygzak-karmelowy-130x170-cm.html" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/pled.glb" download aria-label="Pobierz model GLB: Brązowy pled">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/stilren-wazon-bialy-10442045/" target="_blank" rel="noopener" aria-label="Zobacz STILREN · biały wazon w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d04.webp" alt="STILREN · biały wazon · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D04 · 48 × 22 × 32 cm</p><h4>Jasne rzeźbiarskie naczynia</h4><p>Dekoracje na szafce RTV.</p><p class="room-product-title"><strong>STILREN · biały wazon</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/stilren-wazon-bialy-10442045/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/ceramika.glb" download aria-label="Pobierz model GLB: Jasne rzeźbiarskie naczynia">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://www.ikea.com/pl/pl/p/fejka-sztuczna-roslina-doniczkowa-do-wewnatrz-na-zewnatrz-pilea-30600859/" target="_blank" rel="noopener" aria-label="Zobacz FEJKA · zielona roślina w doniczce w sklepie IKEA"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d05.webp" alt="FEJKA · zielona roślina w doniczce · zdjęcie produktu: IKEA" width="600" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D05 · 42 × 36 × 41 cm</p><h4>Zieleń w doniczce</h4><p>Zieleń przy półkach i blacie.</p><p class="room-product-title"><strong>FEJKA · zielona roślina w doniczce</strong> <span>· IKEA</span></p><a class="room-store-link" href="https://www.ikea.com/pl/pl/p/fejka-sztuczna-roslina-doniczkowa-do-wewnatrz-na-zewnatrz-pilea-30600859/" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/roslina.glb" download aria-label="Pobierz model GLB: Zieleń w doniczce">Pobierz model GLB ↓</a></div></article><article class="room-model"><a class="room-product-photo" href="https://momastudio.pl/album-kinfolk-home" target="_blank" rel="noopener" aria-label="Zobacz The Kinfolk Home · album wnętrzarski w sklepie Moma Studio"><img src="assets/projects/otwarta-strefa-dzienna/produkty/d06.webp" alt="The Kinfolk Home · album wnętrzarski · zdjęcie produktu: Moma Studio" width="439" height="600" loading="lazy" decoding="async"></a><div><p class="otw-tag">D06 · 29 × 22 × 9 cm</p><h4>Stos książek dekoracyjnych</h4><p>Na stoliku kawowym.</p><p class="room-product-title"><strong>The Kinfolk Home · album wnętrzarski</strong> <span>· Moma Studio</span></p><a class="room-store-link" href="https://momastudio.pl/album-kinfolk-home" target="_blank" rel="noopener">Zobacz produkt u sprzedawcy ↗</a><a href="assets/projects/otwarta-strefa-dzienna/katalog-3d/ksiazki.glb" download aria-label="Pobierz model GLB: Stos książek dekoracyjnych">Pobierz model GLB ↓</a></div></article></div></section></template></dialog><script src="oferta-materialy-v112.js" defer></script><script>
+(()=>{for(const root of document.querySelectorAll('[data-quality-video]')){
+ const hi=root.querySelector('.video-quality-high'), lo=root.querySelector('.video-quality-low'), play=root.querySelector('.video-quality-play'), seek=root.querySelector('.video-quality-seek'), split=root.querySelector('.compare-range');
+ let desired=false,target=0,frame=0;
+ const paint=()=>root.style.setProperty('--split',split.value+'%');
+ split.addEventListener('input',paint);paint();
+ const state=()=>{play.firstElementChild.textContent=desired?'Ⅱ':'▶';play.setAttribute('aria-label',desired?'Wstrzymaj porównanie wideo':'Odtwórz porównanie wideo');};
+ const assign=(v,t)=>{if(v.readyState>=1&&Math.abs(v.currentTime-t)>.014)v.currentTime=Math.max(0,Math.min(t,v.duration||15));};
+ const zoom=()=>{const p=Math.min(1,hi.currentTime/(hi.duration||15));root.style.setProperty('--quality-zoom',(1+.042*(.5-.5*Math.cos(2*Math.PI*p))).toFixed(5));};
+ const animate=()=>{zoom();if(desired)frame=requestAnimationFrame(animate);};
+ const pause=()=>{desired=false;cancelAnimationFrame(frame);hi.pause();lo.pause();zoom();state();};
+ for (const v of [hi,lo]) v.addEventListener('loadedmetadata',()=>{if(v===hi&&Number.isFinite(hi.duration))seek.max=hi.duration;assign(v,target);});
+ const start=()=>{if(desired)return;desired=true;state();cancelAnimationFrame(frame);frame=requestAnimationFrame(animate);Promise.all([hi.play(),lo.play()]).catch(()=>{if(desired)pause();});};
+ let touched=false;
+ play.addEventListener('click',()=>{touched=true;if(desired)pause();else start();});
+ if('IntersectionObserver' in window){const vis=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){vis.disconnect();if(!touched)start();}},{threshold:.30});vis.observe(root.querySelector('.compare-motion'));}else start();
+ seek.addEventListener('input',()=>{target=Number(seek.value);assign(hi,target);assign(lo,target);if(hi.readyState<1){hi.preload='metadata';lo.preload='metadata';}});
+ hi.addEventListener('ended',pause);hi.addEventListener('seeked',zoom);
+ const sync=()=>{if(desired&&hi.readyState>=2&&lo.readyState>=2&&!hi.seeking&&!lo.seeking){const d=hi.currentTime-lo.currentTime;if(Math.abs(d)>.14)assign(lo,hi.currentTime);else lo.playbackRate=Math.max(.94,Math.min(1.06,1+d*.65));}if(!hi.seeking&&hi.readyState>=1){seek.value=hi.currentTime;target=hi.currentTime;}};
+ hi.addEventListener('timeupdate',sync);hi.addEventListener('playing',()=>{if(desired&&lo.paused){assign(lo,hi.currentTime);lo.play().catch(()=>{});}});
+ state();
+}})();
+</script></body></html>

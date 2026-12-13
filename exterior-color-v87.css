@@ -1,0 +1,7 @@
+/* Targeted gallery color grading; preserve geometry, lighting, and the original files. */
+img[src$="/the-whitetail/exterior.webp"]{filter:saturate(.85)}
+img[src$="/the-kingston/exterior.webp"]{filter:saturate(.86)}
+img[src$="/dom-z-bali/swieta-v80.webp"],img[src*="/dom-z-bali/kadr-"]{filter:saturate(.89)}
+img[src$="/swiatlo-pod-okapem/front-v73.webp"],img[src$="/swiatlo-pod-okapem/perspective-v73.webp"]{filter:saturate(.91)}
+img[src$="/dom-z-biurem/cover-v73.webp"],img[src*="/dom-z-biurem/kadr-"]{filter:saturate(.89)}
+img[src*="/dom-miedzy-dniem-a-noca/kadr-"],img[src*="/dom-miedzy-dniem-a-noca/cover"]{filter:saturate(.88)}

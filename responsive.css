@@ -1,0 +1,50 @@
+/* Shared device adaptations: readable controls, gallery and form at every width. */
+:root{--screen-gutter:clamp(1rem,3vw,4rem)}
+:where(main,section,article,figure){min-width:0}
+:where(main,footer) :is(h1,h2,h3){overflow-wrap:break-word}
+:where(.case-content,.contact-wrap) :is(input,textarea,select,iframe,video){max-width:100%}
+:is(a,button,input,select,textarea,summary):focus-visible{outline:2px solid #78f7ee;outline-offset:3px}
+@media(max-width:760px){
+ .header .header-inner{padding-block:.3rem;row-gap:.3rem}
+ .header .header-inner .header-cta{display:inline-flex;min-height:44px;align-items:center;font-size:.8rem;margin-left:0;white-space:nowrap;padding-inline:.6rem;order:2}
+ .header .header-inner .menu{order:1;margin-left:auto;min-width:44px;min-height:44px}
+ .header .header-inner nav{order:3;max-width:100%}
+ .header .header-inner nav a,.header .offer-nav summary{min-height:44px;display:flex;align-items:center}
+ .header .offer-nav-list{max-height:calc(100vh - 9rem);max-height:calc(100dvh - 9rem)}
+ .portfolio-tools,.portfolio-controls{width:100%;min-width:0}
+ .portfolio-controls>*{min-width:0}
+ .portfolio-tools .filters button,.contact-form :is(input,textarea,select),.btn{min-height:44px}
+ .contact-form :is(input,textarea,select){font-size:1rem}
+ .case-viewer .btn{min-width:44px;min-height:44px}
+ .aptcards-stage :is(input,button),.plans-stage :is(input,button){scroll-margin-top:5rem}
+}
+@media(max-width:480px){
+ .header .header-inner .brand{font-size:.87rem;letter-spacing:.18em}
+ .header .header-inner .header-cta{font-size:.72rem;padding-inline:.43rem}
+ .portfolio-stage .portfolio-controls,.portfolio-page .portfolio-controls{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.82fr);width:100%}
+ .portfolio-stage .portfolio-controls label,.portfolio-page .portfolio-controls label{width:auto;min-width:0}
+ .contact-page .contact-studio .studio-grid{grid-template-columns:minmax(0,1fr)}
+ .case-pagination>*{overflow-wrap:anywhere}
+}
+@media(min-width:1760px){
+ html{font-size:clamp(18px,1vw,36px)}
+ :root{--width:95rem}
+ .wrap,.cover-header .header-inner,.dusk-hero .wrap,.gallery-header .wrap,.portfolio-page .full-portfolio .wrap,.portfolio-stage .portfolio-inner,.section-journey .process-stage .wrap,.contact-wrap,.contact-page .gallery-header .wrap,.business-inner,.exterior-inner,.case-content{width:min(95rem,calc(100% - 2 * var(--screen-gutter)))}
+ .case-page .case-frames:not(.editorial-grid):not(.case-frame-single){grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+ .case-page .case-frames img{max-height:28rem}
+ .case-page .case-frame-single img,.case-page .editorial-lead img{max-height:none}
+ .case-page .case-hero-media img{max-height:min(65vh,44rem)}
+ .header-inner{min-height:4rem}
+ .btn,.header .menu,.header .offer-nav summary{min-height:2.75rem}
+}
+/* Clip decorative/gallery overspill without making a new scrolling container. */
+.case-page{overflow-x:clip}
+@media(max-width:350px){
+ html{scroll-padding-top:7rem}
+ .header.cover-header .header-inner,.header.gallery-header .header-inner{column-gap:.38rem}
+ .header .header-inner .menu{padding-inline:.43rem}
+ .header .header-inner .header-cta{justify-content:center}
+}
+.portfolio-grid .project>a.card-tour-link{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;margin-top:.25rem;padding:.25rem .6rem;border:1px solid #65eee879;color:#8cfaf2;font-size:.92rem}
+.card-tour-link:is(:hover,:focus-visible){background:#173745}
+.case-tour-jump{margin:.5rem 0 .5rem .55rem}

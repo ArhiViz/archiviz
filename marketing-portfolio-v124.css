@@ -1,0 +1,25 @@
+/* Offer / 07: project images and deep links. */
+#pelny-marketing .mkp-portfolio{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem;min-width:0}
+#pelny-marketing .mkp-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;min-width:0}
+#pelny-marketing .mkp-tile{position:relative;display:grid;grid-template-rows:auto 1fr;min-width:0;overflow:hidden;border:1px solid #416777;border-radius:.42rem;background:#0b1c28;text-decoration:none;color:#f1f8fb;transition:border-color .2s,background-color .2s;isolation:isolate}
+#pelny-marketing .mkp-tile img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+#pelny-marketing .mkp-portfolio>.mkp-tile img{aspect-ratio:18/9}
+#pelny-marketing .mkp-copy{display:grid;align-content:start;gap:.22rem;min-width:0;padding:.48rem .45rem .55rem;line-height:1.16;overflow-wrap:anywhere}
+#pelny-marketing .mkp-copy strong{font-weight:620;font-size:.81rem}
+#pelny-marketing .mkp-copy small{color:#b4d0dc;font-size:.69rem}
+#pelny-marketing .mkp-portfolio>.mkp-tile .mkp-copy{padding:.52rem .7rem}
+#pelny-marketing .mkp-portfolio>.mkp-tile .mkp-copy strong{font-size:.92rem}
+#pelny-marketing .mkp-arrow{position:absolute;z-index:1;right:.3rem;top:.3rem;display:grid;place-items:center;width:1.45rem;height:1.45rem;border:1px solid #90bdc8aa;border-radius:999px;background:#06151ce0;color:#e3fcff;font-size:.72rem;line-height:1}
+#pelny-marketing .mkp-tile:hover,#pelny-marketing .mkp-tile:focus-visible{border-color:#67f1eb;background:#153443}
+#pelny-marketing .mkp-tile:focus-visible{outline:2px solid #67f1eb;outline-offset:2px}
+@media(min-width:1200px){
+  #pelny-marketing .mkp-rail .mkp-copy{padding:.51rem .5rem .62rem}
+  #pelny-marketing .mkp-copy small{font-size:.72rem}
+}
+@media(max-width:375px){
+  #pelny-marketing .mkp-portfolio,#pelny-marketing .mkp-rail{gap:.3rem}
+  #pelny-marketing .mkp-rail .mkp-copy{padding:.4rem .3rem}
+  #pelny-marketing .mkp-rail .mkp-copy strong{font-size:.73rem}
+  #pelny-marketing .mkp-rail .mkp-copy small{font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){#pelny-marketing .mkp-tile{transition:none}}

@@ -1,0 +1,22 @@
+.kingston-detail .eyebrow,.kingston-process .eyebrow{margin:0 0 .45rem}
+.kingston-lead{max-width:70ch;margin:0 0 1.25rem;color:#c5d6e0;line-height:1.55}
+.kingston-detail-grid,.kingston-process-grid{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr);gap:clamp(.85rem,2.3vw,1.8rem);align-items:start}
+.kingston-detail figure,.kingston-process figure{margin:0;min-width:0}
+.kingston-detail img,.kingston-process video{display:block;width:100%;height:auto;border:1px solid #6f9cab55}
+.kingston-detail .kingston-main-plan img{aspect-ratio:1673/940;object-fit:contain;background:#fff}
+.kingston-detail .kingston-car-rail img{aspect-ratio:16/9;object-fit:cover}
+.kingston-detail a:focus-visible{outline:2px solid #81faf0;outline-offset:3px}
+.kingston-car-rail{display:grid;gap:clamp(.65rem,1.5vw,1.1rem);min-width:0}
+.kingston-detail figcaption,.kingston-process figcaption{line-height:1.45;margin-top:.38rem;color:#c5d6e0}
+.kingston-detail figcaption span{display:block;font-size:.92em}
+.kingston-detail figcaption strong{display:block;color:#f1fbff}
+.kingston-source-note{font-size:.77rem;line-height:1.35;color:#a6bbc9;margin:0}
+.kingston-process video{aspect-ratio:16/9;background:#071923;object-fit:contain}
+.kingston-step-list{list-style:none;padding:0;margin:0;counter-reset:kingston-step}
+.kingston-step-list li{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:.5rem;border-top:1px solid #6f9cab55;padding:.65rem 0;counter-increment:kingston-step}
+.kingston-step-list li::before{content:counter(kingston-step,decimal-leading-zero);color:#84d5d2;font-size:.75rem;letter-spacing:.13em;padding-top:.12rem}
+.kingston-step-list .kingston-time{font-size:.75rem;color:#84d5d2}
+.kingston-step-list h3{margin:.12rem 0 .25rem;font-size:clamp(1rem,1.65vw,1.25rem);line-height:1.3}
+.kingston-step-list p{margin:0;color:#c5d6e0;line-height:1.45;font-size:.93rem}
+@media(max-width:850px){.kingston-detail-grid,.kingston-process-grid{grid-template-columns:minmax(0,1fr)}.kingston-car-rail{grid-template-columns:repeat(2,minmax(0,1fr))}.kingston-source-note{grid-column:1/-1}}
+@media(max-width:480px){.kingston-car-rail{grid-template-columns:minmax(0,1fr)}}

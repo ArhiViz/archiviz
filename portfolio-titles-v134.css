@@ -1,0 +1,4 @@
+.pf-miasto-za-szyba .pf-hero>div{min-width:0;container-type:inline-size}
+.pf-swiatlo-i-skala .pf-hero h1,.pf-miasto-za-szyba .pf-hero h1,.pf-willa .pf-hero h1{max-width:none;width:100%;white-space:nowrap;line-height:1.04}
+.pf-miasto-za-szyba .pf-hero h1{font-size:clamp(1.05rem,3.8vw,4.35rem);font-size:min(11cqi,4.35rem);letter-spacing:-.05em}
+.pf-willa .pf-hero h1{font-size:min(7.85cqi,3.55rem)}

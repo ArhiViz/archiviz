@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="620" viewBox="0 0 1150 620">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6f3eb"/><stop offset="1" stop-color="#eae6d9"/></linearGradient>
+<linearGradient id="plaster" x2=".2" y2="1"><stop stop-color="#eae4d7"/><stop offset=".46" stop-color="#e2dbcc"/><stop offset="1" stop-color="#c5beaf"/></linearGradient>
+<linearGradient id="glass" x2=".31" y2="1"><stop stop-color="#334244"/><stop offset=".49" stop-color="#536462"/><stop offset="1" stop-color="#252f2c"/></linearGradient>
+<linearGradient id="steel" x2="0" y2="1"><stop stop-color="#565e62"/><stop offset=".9" stop-color="#33383c"/><stop offset="1" stop-color="#282e30"/></linearGradient>
+<linearGradient id="occlusion" x2="0" y2="1"><stop stop-color="#202328" stop-opacity=".66"/><stop offset="1" stop-color="#202328" stop-opacity="0"/></linearGradient>
+<pattern id="ribs" width="32" height="180" patternUnits="userSpaceOnUse"><path d="M1 0V180" stroke="#1b2227" opacity=".8"/><path d="M2 0V180" stroke="#7d8385" opacity=".64"/></pattern>
+<pattern id="oak" width="26" height="143" patternUnits="userSpaceOnUse"><rect width="26" height="143" fill="#aa7149"/><rect width="8" height="143" fill="#b17c51"/><path d="M0 0V143M8 0V143M17 0V143" stroke="#593823" opacity=".64"/><path d="M4 0Q2 51 5 87T4 143M21 0Q24 29 21 54T21 143" stroke="#6b4c37" fill="none" opacity=".46"/></pattern>
+<pattern id="detail-lines" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 0H40M0 0V40" stroke="#797568" opacity=".12" stroke-width="1"/></pattern>
+<filter id="grain"><feTurbulence baseFrequency=".62" numOctaves="3" seed="12" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".19"/></feComponentTransfer><feBlend in2="SourceGraphic" mode="multiply"/></filter>
+<clipPath id="crop"><rect x="0" y="0" width="100%" height="100%"/></clipPath>
+</defs>
+<rect width="1150" height="620" fill="url(#sky)"/>
+<rect x="31" y="31" width="1088" height="558" fill="url(#detail-lines)"/>
+<path d="M42 133H1108M42 289H1108" stroke="#938e80" opacity=".48" stroke-dasharray="4 7"/>
+<ellipse cx="575" cy="485" rx="482" ry="15" fill="#726c5e" opacity=".13"/>
+<path d="M65 483H1085" stroke="#8a8275" stroke-width="1.25"/>
+<path d="M320 480V289L575 133L830 289V480Z" fill="url(#plaster)" stroke="#867e70" stroke-width="1" filter="url(#grain)"/><path d="M317 290L575 130L832 290" stroke="#343a3d" stroke-width="7" stroke-linejoin="round" fill="none"/><path d="M320 295L575 140L830 295" stroke="#a49e8f" stroke-opacity=".6" fill="none"/><rect x="541" y="342" width="21" height="91" fill="#252929" /><rect x="545" y="346" width="13" height="83" fill="url(#glass)" /><path d="M546 346h13.02l-9.450000000000001 83h-3.5700000000000003Z" fill="#b0bfbc" opacity=".14"/><path d="M540 434h23" stroke="#72746d" stroke-width="2"/><rect x="580" y="342" width="21" height="91" fill="#252929" /><rect x="584" y="346" width="13" height="83" fill="url(#glass)" /><path d="M585 346h13.02l-9.450000000000001 83h-3.5700000000000003Z" fill="#b0bfbc" opacity=".14"/><path d="M579 434h23" stroke="#72746d" stroke-width="2"/><rect x="317" y="476" width="516" height="6" fill="#a8a195" /><text x="54" y="73" font-family="Arial, sans-serif" fill="#394848" font-weight="700" font-size="16" letter-spacing="3.1">03 / ZACHÓD</text><text x="1096" y="73" text-anchor="end" font-family="Arial, sans-serif" fill="#4a5955" font-size="13" letter-spacing="2">ELEWACJA POGLĄDOWA</text><text x="52" y="552" font-family="Arial, sans-serif" fill="#495853" font-size="13" letter-spacing="2">DOM NA SKRAJU ŁĄKI</text><path d="M967 548h128m-128-7v14m64-14v14m64-14v14" stroke="#597068" opacity=".62"/></svg>

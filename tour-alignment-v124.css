@@ -1,0 +1,9 @@
+.spacery-360-stage .offer-pair>.offer-panel:not(.offer-emphasis){border:1px solid transparent;border-top-width:3px;border-right-color:#8bbbd35c}
+.spacery-360-stage .tour-live{width:100%;height:auto;min-width:0;align-self:start;flex-shrink:0}
+.spacery-360-stage .tour-card-head{min-width:0}
+@media(min-width:701px){
+ .spacery-360-stage .offer-pair{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);row-gap:0}
+ .spacery-360-stage .offer-pair>.offer-panel{grid-row:span 4;display:grid;grid-template-rows:subgrid;row-gap:0}
+ .spacery-360-stage .offer-pair .offer-actions{margin-top:0}
+}
+@media(max-width:700px){.spacery-360-stage .offer-pair>.offer-panel:not(.offer-emphasis){border-right-color:transparent;border-bottom-color:#8bbbd35c}}

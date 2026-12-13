@@ -1,0 +1,28 @@
+.forest-study .forest-head{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(1rem,5vw,5rem);align-items:end;margin:clamp(1.7rem,5vw,4.7rem) 0}
+.forest-study h1{font-size:clamp(2.65rem,7vw,6.35rem);line-height:.98;letter-spacing:-.06em;margin:.2em 0;max-width:14ch}
+.forest-study p{color:#bfd2db;max-width:61ch}
+.forest-study h2{font-size:clamp(1.95rem,4vw,3.8rem);line-height:1.03;letter-spacing:-.046em}
+.forest-study .forest-nav{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;margin:0 0 1.2rem;padding:.45rem 0;border-top:1px solid #6fa7bd44}
+.forest-study .forest-nav a{color:#93e5e3;padding:.45rem 0;text-decoration:none}
+.forest-study .forest-nav a:hover{text-decoration:underline}
+.forest-study .forest-frame{margin:0;min-width:0}
+.forest-study .forest-frame a{display:block}
+.forest-study .forest-frame img{display:block;width:100%;height:auto;border-radius:4px}
+.forest-study .forest-frame figcaption{color:#bfd4df;padding:.7rem 0;font-size:.88rem}
+.forest-study .forest-site{border:1px solid #4d849966;background:#162f3d;padding:clamp(.65rem,2vw,1.35rem)}
+.forest-study section[id]{scroll-margin-top:6rem}
+.forest-study .forest-section{border-top:1px solid #6fa7bd44;margin:clamp(2rem,7vw,6rem) 0;padding-top:1.2rem}
+.forest-study .forest-details{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(1rem,4vw,3.5rem);align-items:center}
+.forest-study .forest-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:1.35rem 0}
+.forest-study .forest-stats div{padding:1rem .75rem;border-top:1px solid #7ec6ca66;background:#122d4066}
+.forest-study .forest-stats dt{color:#aacee0;font-size:.78rem}
+.forest-study .forest-stats dd{margin:.25rem 0 0;color:#e3fcfa;font-size:clamp(1.05rem,3vw,2rem);line-height:1.12}
+.forest-study details{border-bottom:1px solid #6ba1b755;padding:.7rem 0}
+.forest-study summary{font-weight:600;cursor:pointer;color:#d9eeef}
+@media(max-width:700px){.forest-study .forest-head,.forest-study .forest-details{grid-template-columns:1fr;gap:.7rem}.forest-study .forest-stats{gap:.38rem}.forest-study .forest-stats div{padding:.75rem .4rem}}
+.forest-study .forest-exterior-grid,.forest-study .forest-floor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.65rem,2vw,1.5rem);margin-top:1rem}
+.forest-study .forest-floor-grid figure{padding:.75rem;border:1px solid #6fa7bd44;background:#122d4066}
+.forest-study .forest-hero img{width:100%;height:auto;max-height:none}
+@media(max-width:700px){.forest-study .forest-exterior-grid,.forest-study .forest-floor-grid{grid-template-columns:1fr}}
+.forest-study .forest-night-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,2vw,1.3rem);margin-top:1rem}
+@media(max-width:700px){.forest-study .forest-night-grid{grid-template-columns:1fr}}

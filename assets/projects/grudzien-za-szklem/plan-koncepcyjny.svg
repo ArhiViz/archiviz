@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="876" viewBox="0 0 1280 876" role="img" aria-labelledby="tit des">
+<title id="tit">A–01 — Jadalnia przy szklanym narożniku</title><desc id="des">Poglądowy rzut jadalni i tarasu oraz przekrój pokazujący przeszklenie, linię LED i lampę nad stołem. Bez skali i wymiarów.</desc>
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="#dce4e2" stroke-width=".45"/></pattern><pattern id="deck" width="15" height="12" patternUnits="userSpaceOnUse"><path d="M0 12h15" stroke="#91aaa7" stroke-width="1"/></pattern><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V8" stroke="#7c8e8d" stroke-width="1"/></pattern><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0L8 4 0 8" fill="#ad4a41"/></marker><g id="chair"><path d="M0 6Q0 0 7 0H25Q32 0 32 6V21H0Z" fill="#e2d6c6" stroke="#706658" stroke-width="1.5"/><path d="M3 5h26" stroke="#706658" fill="none"/></g><style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#172f39}.title{font-size:34px;font-weight:700}.head{font-size:19px;font-weight:700;letter-spacing:1.6px}.normal{font-size:14px}.mini{font-size:12px;letter-spacing:.5px}.muted{fill:#4b6065}.red{fill:#9d3932}.line{fill:none;stroke:#ad4a41;stroke-width:1.6;marker-end:url(#arrow)}.badge{fill:#ad4a41}.badge-text{fill:#fff;font-size:12px;font-weight:700;text-anchor:middle;dominant-baseline:middle}.glass{stroke:#17889b;fill:none;stroke-width:3}.ink{stroke:#233d44;fill:none;stroke-width:3}</style></defs>
+<path d="M0 0H1280V876H0Z" fill="#f8f6ef"/><rect x="22" y="22" width="1236" height="832" fill="none" stroke="#8fa3a1"/><path d="M42 133H1238M42 683H1238M42 782H1238" stroke="#96a7a5"/>
+<text x="44" y="58" class="mini muted">ARCHIVIZ / GRUDZIEŃ ZA SZKŁEM / STUDIUM WNĘTRZA</text>
+<text x="44" y="101" class="title">Jadalnia przy szklanym narożniku</text><text x="1236" y="99" text-anchor="end" class="head">A–01</text>
+<text x="44" y="121" class="mini red">SCHEMAT KONCEPCYJNY · BEZ SKALI I WYMIARÓW · NIE DO REALIZACJI</text>
+<text x="44" y="171" class="head">01 / RZUT STREFY DZIENNEJ</text><text x="735" y="171" class="head">02 / PRZEKRÓJ A–A</text>
+<rect x="45" y="198" width="641" height="448" fill="url(#grid)" stroke="#d5ddda"/><rect x="735" y="198" width="502" height="448" fill="url(#grid)" stroke="#d5ddda"/>
+<path d="M106 336H510V586H106Z" fill="#eee7da"/><path d="M106 250H598V586H523V336H106Z" fill="#e1ece8"/><path d="M106 250H598V586H523V336H106Z" fill="url(#deck)" opacity=".55"/>
+<path d="M107 336H510V580M107 343H503V580" class="glass"/><path d="M107 343V586H503" stroke="#607878" stroke-width="2" stroke-dasharray="8 8" fill="none"/>
+<path d="M210 336v7m102-7v7m102-7v7M503 413h7m-7 81h7" stroke="#233d44" stroke-width="3"/><path d="M444 357h43v55" fill="none" stroke="#817167" stroke-width="8" stroke-dasharray="1 3"/>
+<rect x="184" y="430" width="240" height="80" rx="8" fill="#3c4848" stroke="#20393d" stroke-width="2"/>
+<use href="#chair" x="202" y="402"/><use href="#chair" x="287" y="402"/><use href="#chair" x="372" y="402"/><use href="#chair" transform="translate(234 538) rotate(180)"/><use href="#chair" transform="translate(319 538) rotate(180)"/><use href="#chair" transform="translate(404 538) rotate(180)"/>
+<path d="M208 469H398" stroke="#d59e49" stroke-width="4" stroke-dasharray="5 4"/>
+<path d="M306 314V569" stroke="#707882" stroke-dasharray="6 4" stroke-width="1.4"/><text x="310" y="311" class="mini">A</text><text x="310" y="569" class="mini">A</text>
+<text x="132" y="277" class="normal">TARAS / OGRÓD</text><text x="135" y="575" class="mini muted">KIERUNEK DALSZEJ CZĘŚCI WNĘTRZA — NIEUSTALONY</text>
+<path d="M616 302H484L478 340" class="line"/><circle cx="630" cy="302" r="13" class="badge"/><text x="630" y="303" class="badge-text">01</text>
+<path d="M620 473H570L488 392" class="line"/><circle cx="634" cy="473" r="13" class="badge"/><text x="634" y="474" class="badge-text">02</text>
+<path d="M566 611H465L416 501" class="line"/><circle cx="579" cy="611" r="13" class="badge"/><text x="579" y="612" class="badge-text">03</text>
+<rect x="778" y="584" width="369" height="20" fill="url(#hatch)" stroke="#233d44"/><path d="M784 256h270v328" class="ink"/>
+<path d="M1005 266h45v145h-45zM1005 445h45v139h-45z" fill="#c6e7ea" stroke="#17889b" stroke-width="3"/>
+<path d="M1005 411h52v34h-52z" fill="#e1ddd2" stroke="#233d44" stroke-width="2"/>
+<path d="M995 428h-35" stroke="#e0a544" stroke-width="6"/><path d="M994 422h-36" stroke="#ad4a41" stroke-dasharray="3 3" fill="none" stroke-width="1.5"/>
+<path d="M888 258V464m94-206V464" fill="none" stroke="#706658" stroke-width="1.2"/><path d="M875 464h119" stroke="#b48b55" stroke-width="5"/>
+<path d="M858 533h145m-130 1v50m114-50v50" fill="none" stroke="#233d44" stroke-width="5"/>
+<path d="M1061 580h86" stroke="#57868a" stroke-dasharray="5 4" stroke-width="1.7"/><text x="1082" y="565" class="mini muted">TARAS</text>
+<path d="M1159 299h-43l-76 29" class="line"/><circle cx="1173" cy="299" r="13" class="badge"/><text x="1173" y="300" class="badge-text">01</text>
+<path d="M787 408h37l141 19" class="line"/><circle cx="774" cy="408" r="13" class="badge"/><text x="774" y="409" class="badge-text">04</text>
+<path d="M789 472h43l50-8" class="line"/><circle cx="776" cy="472" r="13" class="badge"/><text x="776" y="473" class="badge-text">05</text>
+<g class="normal"><text x="45" y="720"><tspan class="red">01</tspan>  Przeszklenie narożne w dwóch płaszczyznach</text><text x="45" y="747"><tspan class="red">02</tspan>  Zasłona pełnej wysokości przy narożniku</text><text x="45" y="772"><tspan class="red">03</tspan>  Stół i ustawienie krzeseł</text><text x="736" y="720"><tspan class="red">04</tspan>  Linia LED przy poziomym podziale okna</text><text x="736" y="748"><tspan class="red">05</tspan>  Lampa liniowa równolegle do blatu</text></g>
+<text x="44" y="810" class="mini muted">Zakres: wyłącznie fragment widoczny w materiale wideo. Lokalizacja ścian poza kadrem, konstrukcja i wymiary pozostają nieustalone.</text>
+<text x="44" y="832" class="mini muted">Schemat służy analizie relacji wnętrze–taras oraz pokazaniu położenia światła. Nie zastępuje inwentaryzacji ani projektu wykonawczego.</text>
+</svg>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Zielone Kaskady: demonstracyjna prezentacja budynku i wybór mieszkań."><title>Zielone Kaskady · Demo inwestycji</title><link rel="icon" href="assets/znak.svg"><link rel="stylesheet" href="tarasy-dnipra.css?v=81"><script defer src="tarasy-dnipra.js?v=89"></script><link rel="alternate" hreflang="pl" href="tarasy-dnipra.html"><link rel="alternate" hreflang="en" href="tarasy-dnipra.en.html"><link rel="stylesheet" href="language-v144.css"><script src="language.js"></script></head>
+<body><div class="archive-language" role="group" aria-label="Język strony" data-language-nav><a href="tarasy-dnipra.html" lang="pl" hreflang="pl" aria-label="Polski" aria-current="true">PL</a><a href="tarasy-dnipra.en.html" lang="en" hreflang="en" aria-label="English">EN</a></div>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header><div class="shell head"><a class="brand" href="#tresc" aria-label="Zielone Kaskady, strona główna"><span class="mark" aria-hidden="true">▰</span><span>ZIELONE<strong>KASKADY</strong></span></a><nav aria-label="Nawigacja inwestycji"><a href="#inwestycja">Inwestycja</a><a href="#mieszkania">Mieszkania</a><a href="#galeria">Galeria</a><a href="#kontakt">Kontakt</a></nav><a class="back" href="portfolio.html#portfolio">↖ Portfolio</a></div></header>
+<main id="tresc">
+<section class="hero" aria-labelledby="main-title">
+ <img src="assets/projects/tarasy-dnipra/lato.webp" alt="Schodkowy budynek mieszkalny z balkonami i ogrodami na tarasach" fetchpriority="high">
+ <div class="hero-body shell"><div class="hero-panel"><p class="eyebrow">DNIPRO / KONCEPCJA</p><h1 id="main-title">Zielone<br><em>Kaskady.</em></h1><p>Jasna fasada, głębokie balkony i ogrody na kolejnych poziomach.</p><a class="button gold" href="#mieszkania">Wybierz mieszkanie <span aria-hidden="true">↗</span></a></div><p class="hero-index">01 / ARCHITEKTURA MIESZKANIOWA</p></div>
+</section>
+<section class="shell intro" id="inwestycja" aria-labelledby="intro-title">
+ <div><p class="eyebrow">01 / INWESTYCJA</p><h2 id="intro-title">Tarasy zmieniają<br><em>skalę budynku.</em></h2></div>
+ <div><p>Stopniowane tarasy rozbijają bryłę na mniejsze części. Od ulicy powtarzalne balkony i poziome linie stropów nadają elewacji rytm. Zieleń na wyższych poziomach i drzewa przy chodniku łączą budynek z otoczeniem.</p><p class="note">Prywatne studium prezentacji inwestycji. Nie jest to aktywna oferta. Dane lokali, ceny i statusy poniżej są fikcyjne.</p></div>
+</section>
+<section class="catalog" id="mieszkania" aria-labelledby="units-title"><div class="shell">
+ <div class="section-title"><p class="eyebrow">02 / KATALOG</p><h2 id="units-title">Znajdź <em>mieszkanie.</em></h2><p>Wybierz kondygnację na modelu budynku albo porównaj wszystkie lokale w tabeli.</p></div>
+ <div class="switch" aria-label="Widok katalogu"><button type="button" aria-pressed="true" data-mode="elevation">Wybór na modelu</button><button type="button" aria-pressed="false" data-mode="table">Tabela mieszkań</button></div>
+ <form class="filters" id="filters" aria-label="Filtry mieszkań">
+  <label>Piętro<select id="floor" name="floor"><option value="">Wszystkie piętra</option></select></label>
+  <label>Pokoje<select id="rooms" name="rooms"><option value="">Wszystkie</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+  <label>Metraż<select id="area" name="area"><option value="">Dowolny</option><option value="small">Do 45 m²</option><option value="mid">45–65 m²</option><option value="large">Od 65 m²</option></select></label>
+  <label>Status<select id="status" name="status"><option value="">Wszystkie statusy</option><option value="free">Dostępne</option><option value="hold">Rezerwacja</option><option value="sold">Sprzedane</option></select></label>
+  <label>Przestrzeń zewnętrzna<select id="outside" name="outside"><option value="">Dowolna</option><option value="Balkon">Balkon</option><option value="Taras">Taras</option></select></label>
+  <button type="reset" class="button outline">Wyczyść filtry</button>
+ </form>
+ <div class="catalog-layout" data-layout="elevation">
+  <div class="building">
+   <div class="building-caption"><span>MODEL ARCHITEKTONICZNY</span><span>WYBIERZ KONDYGNACJĘ</span></div>
+   <div class="building-preview"><svg id="elevation" viewBox="0 0 720 545" role="group" aria-label="Model aksonometryczny Zielonych Kaskad z wyborem dziewięciu kondygnacji"></svg></div>
+   <div id="floor-pills" class="pills" aria-label="Piętra budynku"></div>
+   <p class="note">Schemat bryły na podstawie publicznej okładki. Nie przedstawia rzeczywistego podziału lokali.</p>
+  </div>
+  <div class="result-box"><div class="result-head"><strong id="result-count" aria-live="polite"></strong><label>Sortuj<select id="sort"><option value="floor">Piętro</option><option value="area">Metraż rosnąco</option><option value="price">Cena rosnąco</option></select></label></div>
+   <div class="table-wrap" aria-label="Lista mieszkań"><table><thead><tr><th>Lokal</th><th>Piętro</th><th>Pokoje</th><th>Metraż</th><th>Status</th><th><span class="sr">Szczegóły</span></th></tr></thead><tbody id="results"></tbody></table></div><p id="no-results" hidden>Brak lokali przy tych filtrach. Wyczyść filtry lub wybierz inne piętro.</p>
+  </div>
+ </div>
+ <noscript>Katalog mieszkań wymaga włączonego JavaScriptu.</noscript>
+</div></section>
+<section class="shell gallery" id="galeria" aria-labelledby="gallery-title">
+ <div class="section-title"><p class="eyebrow">03 / GALERIA</p><h2 id="gallery-title">Dnipro <em>zimą.</em></h2><p>Dwa koncepcyjne kadry: z góry i z niższej perspektywy od strony ulicy.</p></div>
+ <div class="gallery-grid"><figure><a href="assets/projects/tarasy-dnipra/zima-01.webp" data-gallery><img src="assets/projects/tarasy-dnipra/zima-01.webp" alt="Tarasowy budynek zimą z perspektywy lotniczej" loading="lazy"></a><figcaption><span>01</span> Zimowy poranek nad tarasami</figcaption></figure><figure><a href="assets/projects/tarasy-dnipra/zima-02.webp" data-gallery><img src="assets/projects/tarasy-dnipra/zima-02.webp" alt="Budynek zimą od strony ulicy w wieczornym świetle" loading="lazy"></a><figcaption><span>02</span> Zimowy widok od ulicy</figcaption></figure></div>
+ <p class="note">Wizualizacje opracowano z AI na podstawie publicznej okładki projektu. Dodatkowy kąt i detale elewacji są interpretacją, nie dokumentacją.</p>
+</section>
+<section class="location" id="lokalizacja"><div class="shell intro"><div><p class="eyebrow">04 / OTOCZENIE</p><h2>W mieście.<br><em>Blisko zieleni.</em></h2></div><div><p>Kadr źródłowy pokazuje front od strony ulicy, dojścia piesze oraz boisko w sąsiedztwie. Prezentacja nie podaje dokładnego adresu, odległości ani czasu dojazdu.</p><ul class="checks"><li>Zieleń od strony tarasów</li><li>Chodnik i wejście od ulicy</li><li>Przestrzeń sportowa w otoczeniu</li></ul></div></div></section>
+<section class="shell intro contact" id="kontakt"><div><p class="eyebrow">05 / KONTAKT</p><h2>Biuro<br><em>prezentacji.</em></h2></div><div><p>To demo katalogu. Nie przyjmuje rezerwacji, płatności ani danych osobowych. W karcie mieszkania można pobrać zestawienie lub zachować numer lokalu.</p><a class="button outline" href="#mieszkania">Wróć do mieszkań ↑</a></div></section>
+</main>
+<footer><div class="shell footer"><p>Projekt źródłowy: <a href="https://www.behance.net/gallery/88326319/bagatokvartirnij-zhitlovij-budinok-v-mdnpro" rel="noopener" target="_blank">Maksym Veretko · Behance</a>. Prywatne studium ARCHIVIZ, bez związku z Homepeak.</p><a href="#tresc">Na górę ↑</a></div></footer>
+<dialog id="unit" aria-labelledby="unit-title"><div class="dialog-shell"><form method="dialog"><button class="close" aria-label="Zamknij kartę mieszkania">×</button></form><p class="eyebrow">KARTA LOKALU / DANE FIKCYJNE</p><h2 id="unit-title"></h2><div id="unit-details"></div><div class="dialog-actions"><button type="button" class="button gold" id="download-card">Pobierz kartę lokalu</button><button type="button" class="button outline" id="save-unit">Zapisz w tej przeglądarce</button></div><p class="note" id="save-note" role="status">To nie jest rezerwacja.</p></div></dialog>
+<dialog id="viewer" aria-label="Powiększenie wizualizacji"><form method="dialog"><button class="close" aria-label="Zamknij wizualizację">×</button></form><img alt=""></dialog>
+</body></html>

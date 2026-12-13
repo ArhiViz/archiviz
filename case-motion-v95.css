@@ -1,0 +1,26 @@
+.motion-case{--warm:#ebcdb3;--copy:#c3d7e4;--line:#7ba3b361}
+.motion-head{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(1rem,6vw,5rem);margin:clamp(2rem,7vw,6rem) 0;align-items:end}
+.motion-head h1,.motion-story h2{line-height:.98;font-weight:450;letter-spacing:-.06em;margin:.2rem 0}
+.motion-head h1{font-size:clamp(3rem,8vw,8.5rem)}
+.motion-head h1 span,.motion-kicker,.motion-credit a{color:var(--warm)}
+.motion-kicker{font-size:.77rem;letter-spacing:.14em;font-weight:680}
+.motion-lead{font-size:clamp(1rem,1.35vw,1.3rem);color:var(--copy);line-height:1.55}
+.motion-credit{font-size:.86rem;color:var(--copy);line-height:1.55}
+.motion-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1rem,6vw,6rem);padding-top:1.2rem;border-top:1px solid var(--line);align-items:start}
+.motion-story h2{font-size:clamp(1.95rem,4vw,4rem)}
+.motion-steps{counter-reset:motion;list-style:none;padding:0;margin:1.5rem 0}
+.motion-steps li{counter-increment:motion;display:grid;grid-template-columns:2.5rem 1fr;gap:.7rem;border-top:1px solid var(--line);padding:.9rem 0;color:var(--copy)}
+.motion-steps li::before{content:counter(motion,decimal-leading-zero);color:var(--warm);font-size:.82rem;padding:.13rem 0}
+.motion-steps h3{margin:0;color:#f5fbfc}
+.motion-steps p{margin:.25rem 0}
+.motion-player{margin:0;justify-self:center;width:min(100%,405px)}
+.motion-player video{width:100%;height:auto;max-height:76vh;aspect-ratio:9/16;object-fit:contain;display:block;background:#101926;border-radius:.6rem}
+.motion-player figcaption{font-size:.86rem;color:var(--copy);padding:.6rem 0}
+@media(max-width:680px){.motion-head,.motion-layout{grid-template-columns:1fr}.motion-player{grid-row:1;width:min(100%,340px)}}
+.motion-timeline{border-top:1px solid var(--line);margin:clamp(2rem,6vw,5rem) 0;padding-top:1.2rem}
+.motion-timeline h2{font-size:clamp(1.95rem,4vw,4rem);font-weight:450;letter-spacing:-.05em}
+.motion-timeline ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.motion-timeline li{border-top:1px solid var(--line);padding:.6rem 0;color:var(--copy)}
+.motion-timeline b,.motion-timeline span{display:block}
+.motion-timeline b{color:var(--warm)}
+@media(max-width:700px){.motion-timeline ol{grid-template-columns:repeat(2,minmax(0,1fr))}}

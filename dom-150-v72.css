@@ -1,0 +1,21 @@
+.v72-technical{border-top:1px solid #6abec66b;margin:clamp(36px,6vw,80px) 0;padding-top:clamp(18px,3vw,36px);scroll-margin-top:100px}
+.v72-tech-heading,.v72-tech-layout{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);gap:clamp(16px,3vw,44px)}
+.v72-tech-heading{align-items:end;margin-bottom:clamp(16px,2.4vw,27px)}
+.v72-tech-heading h2{margin:0;font-size:clamp(1.6rem,3vw,2.8rem);line-height:1.04}
+.v72-tech-heading p{margin:0;color:#d0dce5}.v72-tech-heading .eyebrow{margin-bottom:.55rem;color:#79e0dc}
+.v72-board{margin:0;min-width:0}.v72-board a{position:relative;display:block;cursor:zoom-in}
+.v72-board img{display:block;width:100%;height:auto;border-radius:4px}
+.v72-board figcaption{color:#c0d0db;font-size:.86rem;padding:.5rem 0 0}
+.v72-pin{position:absolute;display:grid;place-items:center;min-width:1.8rem;min-height:1.72rem;padding:0 .25rem;background:#0e2836ef;border:1px solid #8ce2de;color:#e1ffff;box-shadow:0 2px 6px #0006;font-size:.7rem;font-variant-numeric:tabular-nums;transform:translate(-50%,-50%);pointer-events:none}
+.v72-pin-a{top:43%;left:58%}.v72-pin-b{top:58%;left:75%}.v72-pin-c{top:89%;left:45%}
+.v72-detail-list{list-style:none;padding:0;margin:0}
+.v72-detail-list li{display:grid;grid-template-columns:2em minmax(0,1fr);gap:.6rem;padding:.58rem 0 .72rem;border-bottom:1px solid #6abec640}
+.v72-detail-list li:first-child{padding-top:0}.v72-detail-list span{color:#79e0dc;font-size:.82rem}.v72-detail-list h3{margin:0;font-size:1.05rem}.v72-detail-list p{margin:.13rem 0 0;color:#d0dce5;font-size:.92rem;line-height:1.5}
+@media(max-width:760px){.v72-tech-heading,.v72-tech-layout{grid-template-columns:minmax(0,1fr)}}
+.v72-tech-jump{display:inline-block;margin-top:.7rem;color:#79e0dc;text-underline-offset:.2em;text-decoration:underline}
+.v72-concepts{margin-top:clamp(28px,5vw,57px)}
+.v72-concepts header{border-top:1px solid #6abec66b;padding-top:1rem;margin-bottom:1.04rem}
+.v72-concepts h3{margin:.25rem 0 .35rem;font-size:clamp(1.3rem,2.4vw,2rem)}
+.v72-concepts header p{margin:0}.v72-concept-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.6vw,32px)}
+.v72-concept-grid figcaption{font-size:.92rem;line-height:1.5}.v72-concept-grid strong{color:#eff9ff}
+@media(max-width:620px){.v72-concept-grid{grid-template-columns:minmax(0,1fr)}}

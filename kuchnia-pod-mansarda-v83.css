@@ -1,0 +1,15 @@
+.v83-kitchen .km-intro{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:clamp(1rem,4vw,4rem);margin-block:clamp(1.7rem,5vw,4rem) 2rem}
+.v83-kitchen .km-intro h1{max-width:16ch;margin:.2rem 0 0}
+.v83-kitchen .km-intro p{max-width:54ch}
+.v83-kitchen .km-hero,.v83-kitchen .km-plate{margin:0;min-width:0}
+.v83-kitchen .km-hero img,.v83-kitchen .km-plate img{display:block;width:100%;height:auto}
+.v83-kitchen .km-hero figcaption,.v83-kitchen .km-plate figcaption{padding:.75rem 0}
+.v83-kitchen .km-gallery{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:clamp(.8rem,2vw,2rem)}
+.v83-kitchen .km-gallery .km-plate{grid-column:span 6}
+.v83-kitchen .km-gallery .km-plate:first-child:last-child{grid-column:1/-1}
+.v83-kitchen .km-gallery .km-plate:last-child:nth-child(odd):not(:first-child){grid-column:2/-2}
+.v83-kitchen .km-story{display:grid;grid-template-columns:.75fr 1.25fr;align-items:start;gap:clamp(1rem,4vw,4rem);margin-block:clamp(1.8rem,4vw,4rem);padding:1.2rem 0;border-block:1px solid rgba(115,210,217,.3)}
+.v83-kitchen .km-story h2,.v83-kitchen .km-story p{margin:0}
+.v83-kitchen .km-story p{max-width:62ch}
+.v83-kitchen :is(.km-hero,.km-gallery) a{display:block}
+@media (max-width:720px){.v83-kitchen .km-intro,.v83-kitchen .km-story{grid-template-columns:1fr;gap:.8rem}.v83-kitchen .km-gallery{grid-template-columns:minmax(0,1fr)}.v83-kitchen .km-gallery .km-plate:nth-child(n){grid-column:1/-1}}

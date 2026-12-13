@@ -1,0 +1,1 @@
+document.addEventListener('click',event=>{const b=event.target.closest('[data-offer-dialog]');if(!b)return;const d=document.getElementById(b.getAttribute('aria-controls'));if(!d||d.open)return;const t=d.querySelector('template');if(t){d.append(t.content.cloneNode(true));t.remove();}d.showModal();});

@@ -1,0 +1,26 @@
+.duplex-hero .case-hero-media img{width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:auto;background:none}
+.duplex-content{width:min(100%,1080px);margin-inline:auto;scroll-margin-top:6rem}
+.duplex-content h2{margin-bottom:1.04rem}
+.duplex-gallery-grid,.duplex-gallery-side,.duplex-more,.duplex-board,.duplex-palette{display:grid;min-width:0;gap:clamp(.65rem,1.3vw,1.2rem)}
+.duplex-gallery-grid{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);align-items:start}
+.duplex-gallery-side{grid-template-columns:1fr}
+.duplex-content figure{margin:0;min-width:0}
+.duplex-content a[data-case-image]{display:block;cursor:zoom-in}
+.duplex-content img{width:100%;height:auto;display:block;border-radius:4px}
+.duplex-content figcaption{font-size:.87rem;line-height:1.4;margin-top:.4rem;color:#c5dbe5}
+.duplex-gallery-side img{aspect-ratio:16/9;object-fit:cover;object-position:center 55%}
+.duplex-gallery-grid .duplex-main-view img{aspect-ratio:1.64;object-fit:cover}
+.duplex-more{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:1.1rem}
+.duplex-more img{aspect-ratio:16/9;object-fit:cover;object-position:center 56%}
+.duplex-board{grid-template-columns:repeat(3,minmax(0,1fr))}
+.duplex-board figure{padding:.75rem;background:#173448;border:1px solid #6bacc14d}
+.duplex-board img{aspect-ratio:1.78;object-fit:contain;background:#f6f5ee}
+.duplex-board figcaption strong,.duplex-board figcaption span{display:block}
+.duplex-board figcaption strong{color:#ebf9fc;margin:.45rem 0 .25rem}
+.duplex-intro,.duplex-note{color:#c5dbe5;max-width:62ch}
+.duplex-note{font-size:.84rem;margin-top:1rem}
+.duplex-palette-title{margin:1.45rem 0 .65rem}
+.duplex-palette{grid-template-columns:repeat(5,minmax(0,1fr))}
+.duplex-palette img{aspect-ratio:1.12;object-fit:cover}
+@media(max-width:740px){.duplex-gallery-grid,.duplex-board{grid-template-columns:1fr}.duplex-gallery-side,.duplex-more{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.duplex-palette{grid-template-columns:repeat(3,minmax(0,1fr))}}

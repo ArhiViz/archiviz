@@ -1,0 +1,9 @@
+/* One frame for all project covers, including filtered 360° cards. */
+body.portfolio-page .portfolio-grid .project .project-visual{
+ display:block;position:relative;width:100%;height:auto;min-height:0;
+ aspect-ratio:16 / 9;overflow:hidden;
+}
+body.portfolio-page .portfolio-grid .project .project-visual > img{
+ display:block;width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:cover;
+}
+body.portfolio-page .portfolio-grid .project .project-hover{inset:0;height:100%;aspect-ratio:auto}

@@ -1,0 +1,13 @@
+.archive-language{display:inline-flex;flex:none;align-items:center;gap:2px;box-sizing:border-box;padding:2px;border:1px solid #5b879a99;border-radius:4px;background:#0b1c28;white-space:nowrap;line-height:1;font-size:.73rem;font-weight:650;letter-spacing:.045em}
+.archive-language a{display:grid;place-items:center;min-width:2.05rem;min-height:1.75rem;color:#c7e4ea;text-decoration:none;padding:.15rem .3rem;border-radius:2px}
+.archive-language a[aria-current]{background:#76e9e2;color:#0b242c}
+.archive-language a:focus-visible{outline:2px solid #a6fffa;outline-offset:2px}
+body>.archive-language{position:fixed;z-index:18;right:max(.65rem,env(safe-area-inset-right));bottom:max(.65rem,env(safe-area-inset-bottom))}
+.currency-quote-note{color:#c3d6e0;font-size:.9rem;line-height:1.45}
+.currency-quote-note a{color:#83eee7}
+@media(min-width:761px) and (max-width:1220px){.header .header-inner{gap:clamp(.3rem,.8vw,.9rem)}.header .brand-caption{display:none}.header-inner .archive-language{margin-right:.15rem}}
+@media(max-width:760px){.header .header-inner .archive-language{order:0}.header .header-inner .archive-language a{min-width:1.85rem;min-height:2.15rem}.header .header-inner .menu{margin-left:auto}}
+@media(max-width:410px){.header .header-inner .archive-language a{min-width:1.72rem;padding-inline:.15rem}.header .header-inner .archive-language{padding:1px;gap:1px}.header .header-inner .header-cta{font-size:.68rem}.header .header-inner .brand-caption{display:none}}
+html[lang="en"] .cv:not(.cv-portrait) .cv-hero h1{font-size:min(7.5cqi,4.8rem)}
+html[lang="en"] .cv-portrait .cv-hero h1{font-size:min(9cqi,4.8rem)}
+html[lang="en"] .pf-miasto-za-szyba .pf-hero h1{font-size:min(8.7cqi,4.35rem)}

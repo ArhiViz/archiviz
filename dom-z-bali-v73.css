@@ -1,0 +1,6 @@
+.v73-log-jump{display:inline-block;margin-top:.85rem;color:#79e0dc;text-decoration:underline;text-underline-offset:.2em}
+.v73-log-details{scroll-margin-top:100px}
+.v73-log-note{max-width:70ch;margin:0 0 1.15rem;color:#cedbe3}
+.v73-log-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,34px)}
+.v73-log-grid figcaption{font-size:.92rem;line-height:1.55}.v73-log-grid strong{color:#eff9ff}
+@media(max-width:620px){.v73-log-grid{grid-template-columns:minmax(0,1fr)}}
