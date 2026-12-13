@@ -48,3 +48,77 @@
 .portfolio-grid .project>a.card-tour-link{display:inline-flex;align-items:center;gap:.45rem;min-height:44px;margin-top:.25rem;padding:.25rem .6rem;border:1px solid #65eee879;color:#8cfaf2;font-size:.92rem}
 .card-tour-link:is(:hover,:focus-visible){background:#173745}
 .case-tour-jump{margin:.5rem 0 .5rem .55rem}
+
+
+/* Give aspect-ratio tiles a definite width in WebKit grids. */
+.exterior-stage .exterior-shots .portfolio-shot{width:100%;min-width:0}
+:is(#wizualizacje-zewnetrzne,#wizualizacje-wnetrz) .exterior-shots .portfolio-shot:not(button)>img{
+ position:static;display:block;width:100%;height:auto;aspect-ratio:var(--ext-ratio,8/5);object-fit:cover
+}
+.interior-stage .exterior-shots button.inside-spec::before{
+ content:"";display:block;position:static;padding-top:var(--spec-pad,72.3%);background:none
+}
+.interior-stage .exterior-shots button.inside-list{--spec-pad:73.7%}
+
+/* Phone-sized offer cards and navigation. */
+@media(max-width:760px){
+ html{scroll-padding-top:4.25rem}
+ .header:is(.cover-header,.gallery-header) .header-inner{
+  width:calc(100% - max(12px,env(safe-area-inset-left)) - max(12px,env(safe-area-inset-right)));
+  min-height:3.5rem;justify-content:flex-start;column-gap:clamp(.24rem,1.3vw,.65rem)
+ }
+ .header:is(.cover-header,.gallery-header) .header-inner .brand{
+  flex:0 0 auto;font-size:clamp(.82rem,3.35vw,1.02rem);letter-spacing:.15em;gap:.32rem;min-height:44px
+ }
+ .header:is(.cover-header,.gallery-header) .header-inner .archive-language a{
+  min-width:1.75rem;min-height:2.35rem;padding-inline:.15rem
+ }
+ .header:is(.cover-header,.gallery-header) .header-inner .menu{
+  flex:none;order:1;padding-inline:.4rem;font-size:.81rem
+ }
+ .header:is(.cover-header,.gallery-header) .header-inner .header-cta{
+  flex:none;order:2;padding-inline:.44rem;gap:.26rem;font-size:clamp(.68rem,2.95vw,.82rem);justify-content:center
+ }
+ .header:is(.cover-header,.gallery-header) .header-inner nav{order:3;flex:0 0 100%;min-width:0}
+ .has-menu .header:is(.cover-header,.gallery-header) .header-inner nav.open{
+  max-height:calc(100vh - 8rem);max-height:calc(100dvh - 8rem);overflow-y:auto;overscroll-behavior:contain
+ }
+ .has-menu .header:is(.cover-header,.gallery-header) .offer-nav-list{position:static;min-width:0;max-height:none;overflow:visible}
+ .header:is(.cover-header,.gallery-header) .offer-nav{max-width:100%}
+ .header:is(.cover-header,.gallery-header) .offer-nav-list a{white-space:normal}
+ body:has(.dusk-hero) .cover-header.is-scrolled,body:has(.dusk-hero) .cover-header:focus-within{background:#0b1823}
+ .section-journey .dusk-hero .hero-copy{padding-top:4.5rem;padding-bottom:1.05rem}
+ .section-journey .dusk-hero h1{font-size:clamp(2.15rem,8vw,3.8rem);max-width:18ch;overflow-wrap:normal}
+ .section-journey .dusk-hero .lead{font-size:clamp(.97rem,3.65vw,1.1rem);line-height:1.45}
+ .section-journey .dusk-hero .actions{gap:.5rem}
+ .section-journey .dusk-hero .actions .btn{min-height:44px}
+ .section-journey .dusk-hero .hero-badges{margin-top:1.2rem;gap:.45rem .65rem}
+ .section-journey .dusk-hero .hero-badges li{padding-right:0;border-right:0}
+ .section-journey .dusk-hero .dusk-scene{aspect-ratio:auto}
+ .section-journey .dusk-hero .dusk-scene .hero-img{position:relative;display:block;width:100%;height:auto;object-fit:contain}
+ .section-journey .dusk-hero .dusk-scene .dusk-motion{position:absolute;inset:0;width:100%;height:100%}
+ .section-journey>.section[id]{scroll-margin-top:.25rem}
+ .exterior-stage .exterior-shots{gap:.42rem}
+ .exterior-stage .exterior-shots .portfolio-shot{
+  aspect-ratio:auto;min-width:0;width:100%;border-radius:.32rem
+ }
+ :is(#wizualizacje-zewnetrzne,#wizualizacje-wnetrz) .exterior-shots .portfolio-shot:not(button)>img{
+  position:static;display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover
+ }
+ :is(#wizualizacje-zewnetrzne,#wizualizacje-wnetrz) .exterior-shots .ext-wide.portfolio-shot:not(button)>img{aspect-ratio:16/9}
+ .interior-stage .exterior-shots button.inside-spec{min-height:5rem}
+ .interior-stage .exterior-shots button.inside-spec::before{
+  content:"";display:block;position:static;padding-top:62.5%;background:none
+ }
+ .exterior-stage .exterior-card h3{margin-bottom:.55rem}
+ .exterior-stage .exterior-price .btn{min-height:44px}
+}
+@media(min-width:590px) and (max-width:760px){
+ .header:is(.cover-header,.gallery-header) .header-inner{width:calc(100% - 2rem)}
+}
+@media(max-width:374px){
+ .has-menu .header:is(.cover-header,.gallery-header) .header-inner .header-cta{display:none}
+ .has-menu .header:is(.cover-header,.gallery-header) .header-inner nav.open~.header-cta{
+  display:inline-flex;order:4;justify-self:start;margin-bottom:.3rem;font-size:.78rem
+ }
+}
