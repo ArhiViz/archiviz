@@ -14,7 +14,7 @@ function archivizQuoteDetails(get,service){
   const key=get('oferta');
   const fixed=Object.prototype.hasOwnProperty.call(base,key)?base[key]:null;
   if(fixed&&service===fixed[0]){
-    const lines=["Indicative price: "+fixed[2]+money(fixed[1])+(fixed[3]||'')+'.'];
+    const lines=["Indicative price: "+fixed[2]+(key==='plan-single'?window.archivizUSDFormat(50):money(fixed[1]))+(fixed[3]||'')+'.'];
     if(key==='plan-single'){
       if(/^[01]$/.test(get('meble')))lines.push("Furniture: "+(get('meble')==='1'?'yes.':'no.'));
       if(/^[01]$/.test(get('nazwy')))lines.push("Room labels: "+(get('nazwy')==='1'?'yes.':'no.'));
