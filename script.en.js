@@ -401,7 +401,7 @@ if (plans) {
     minus.disabled=count===20; plus.disabled=count===999;
     tiers.forEach((b,i)=>b.setAttribute('aria-pressed',String((count>=50?2:count>=30?1:0)===i)));
     pick('#plan-total-label').textContent=count+' '+plural(count);
-    unitNode.textContent=money(unit(count)); totalNode.textContent=money(count*unit(count));
+    unitNode.textContent=money(unit(count)); totalNode.textContent=window.archivizUSDFormat(count*window.archivizUSDPrice(unit(count)));
     if(animate&&prev!==count&&!reduce.matches&&typeof totalNode.animate==='function'){
       totalNode.getAnimations().forEach(x=>x.cancel());
       totalNode.animate([{opacity:.63,transform:'translateY(3px)'},{opacity:1,transform:'translateY(0)'}],{duration:270,easing:'ease-out'});
@@ -463,12 +463,12 @@ for(const card of document.querySelectorAll('[data-card-calc]')){
     if(isBundle){
       mail.href=inquiryLink('cards-package',{liczba:count,zakres:options.map(x=>x.checked?'1':'0').join('')});
     }else{
-      const addition=template.checked?400:0,total=count*35+addition;
+      const addition=template.checked?400:0,subtotal=count*window.archivizUSDPrice(35),total=subtotal+window.archivizUSDPrice(addition);
       const small=card.querySelector('#card-count-total'),sum=card.querySelector('#card-grand-total');
       small.textContent=count+' '+(count===1?"sheet":count%10>=2&&count%10<=4&&!(count%100>=12&&count%100<=14)?"sheets":"sheets");
-      card.querySelector('#card-subtotal').textContent=money(count*35);
+      card.querySelector('#card-subtotal').textContent=window.archivizUSDFormat(subtotal);
       card.querySelector('#card-template-price').textContent=addition?money(addition):"no new template";
-      sum.textContent=money(total);
+      sum.textContent=window.archivizUSDFormat(total);
       if(previous!==count&&!reduce.matches){sum.getAnimations().forEach(x=>x.cancel());sum.animate([{opacity:.55},{opacity:1}],{duration:280});}
       mail.href=inquiryLink('cards',{liczba:count,szablon:template.checked?'1':'0'});
     }
@@ -494,8 +494,8 @@ if(extraQuote&&extraButtons.length){
       button.textContent=selected?"Remove from quote":"Add to quote";
       const choices=extraButtons.filter(x=>x.getAttribute('aria-pressed')==='true');
       extraQuote.hidden=choices.length===0;
-      const total=choices.reduce((sum,x)=>sum+Number(x.dataset.extraPrice),0);
-      totalNode.textContent=window.archivizUSDMoney(total);
+      const total=choices.reduce((sum,x)=>sum+window.archivizUSDPrice(x.dataset.extraPrice),0);
+      totalNode.textContent=window.archivizUSDFormat(total);
       const list=extraQuote.querySelector('[data-extras-list]');
       list.replaceChildren(...choices.map(choice=>{
         const item=document.createElement('li');

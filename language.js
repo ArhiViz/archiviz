@@ -1,4 +1,8 @@
-window.archivizUSDMoney=(pln)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2}).format(Number(pln)/4.1325);
+// Round converted list prices up to the next $5; multiply/sum these displayed rates for USD quotes.
+const archivizUSDFormatter = new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',minimumFractionDigits:0,maximumFractionDigits:0});
+window.archivizUSDPrice = pln => 5 * Math.ceil(Number(pln) / (4.1325 * 5));
+window.archivizUSDFormat = usd => archivizUSDFormatter.format(usd);
+window.archivizUSDMoney = pln => window.archivizUSDFormat(window.archivizUSDPrice(pln));
 document.addEventListener('DOMContentLoaded',()=>{
  const css=document.querySelector('link[href="language-v144.css"]');
  const reveal=()=>document.querySelectorAll('[data-language-nav]').forEach(n=>{n.hidden=false;});

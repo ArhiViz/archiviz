@@ -24,14 +24,14 @@ function archivizQuoteDetails(get,service){
   const raw=get('liczba'), n=/^\d{1,3}$/.test(raw)?Number(raw):0;
   if(key==='plan-package'&&service==='Rzuty 3D mieszkań'&&n>=20){
     const unit=n>=50?175:n>=30?200:225;
-    const lines=["Number of apartments: "+n+'.',"Rate per apartment: "+money(unit)+'.',"Estimated total: "+money(n*unit)+'.'];
+    const lines=["Number of apartments: "+n+'.',"Rate per apartment: "+money(unit)+'.',"Estimated total: "+window.archivizUSDFormat(n*window.archivizUSDPrice(unit))+'.'];
     if(/^[01]$/.test(get('meble')))lines.push("Furniture: "+(get('meble')==='1'?'yes.':'no.'));
     if(/^[01]$/.test(get('nazwy')))lines.push("Room labels: "+(get('nazwy')==='1'?'yes.':'no.'));
     return lines;
   }
   if(key==='cards'&&service==='Karty mieszkań'&&n>0){
     const withTemplate=get('szablon')==='1';
-    return ["Number of sheets: "+n+" × $8.47.","Template design: "+(withTemplate?"$96.79.":'no.') ,"Estimated total: "+money(n*35+(withTemplate?400:0))+'.'];
+    return ["Number of sheets: "+n+" × "+money(35)+".","Template design: "+(withTemplate?money(400)+".":'no.') ,"Estimated total: "+window.archivizUSDFormat(n*window.archivizUSDPrice(35)+(withTemplate?window.archivizUSDPrice(400):0))+'.'];
   }
   if(key==='cards-package'&&service==='Karty mieszkań'&&n>0){
     const scope=["3D floor plan preparation","Sales sheet template design","Apartment sales sheet production"];
@@ -45,7 +45,7 @@ function archivizQuoteDetails(get,service){
       ['video-4k',["4K Video Upscaling",200]],['render-4k',["4K Rendering Enhancement",99]]
     ]);
     const selected=[...new Set((get('uslugi')||'').split(','))].filter(id=>catalog.has(id)).map(id=>catalog.get(id));
-    if(selected.length)return [...selected.map(([name,price])=>name+': '+money(price)+'.'),"Estimated total: "+money(selected.reduce((sum,row)=>sum+row[1],0))+'.'];
+    if(selected.length)return [...selected.map(([name,price])=>name+': '+money(price)+'.'),"Estimated total: "+window.archivizUSDFormat(selected.reduce((sum,row)=>sum+window.archivizUSDPrice(row[1]),0))+'.'];
   }
   return [];
 }
