@@ -118,7 +118,7 @@ if(contactForm){
   if(offer){
     const [category,title,request]=offer;
     const quantity=Number(params.get('liczba'));
-    const quantityValid=Number.isInteger(quantity)&&quantity>=(key==='plan-package'?20:1)&&quantity<=999;
+    const quantityValid=Number.isInteger(quantity)&&quantity>=(key==='plan-package'?10:1)&&quantity<=999;
     const apartments=key==='plan-package'||key==='cards-package';
     const list=[];
     if(key==='extras'){
@@ -214,6 +214,12 @@ if(contactForm){
       post.hidden=true;post.method='POST';post.action=endpoint;post.target=frame.name;
       const payload={token,origin:location.origin,subject,...Object.fromEntries(values)};
       for(const field of settings)payload[field]=params.get(field)||'';
+      if((key==='plan-single'||key==='plan-package')&&rows.length){
+        payload.oferta='';
+        const heading="Indicative estimate shown on the site:";
+        const addendum=[heading,...rows].join('\n');
+        if(get('message').length+addendum.length+2<=1800)payload.message=get('message')+'\n\n'+addendum;
+      }
       for(const [key,value] of Object.entries(payload)){const input=document.createElement('input');input.type='hidden';input.name=key;input.value=String(value);post.append(input);}
       document.body.append(frame,post);button.disabled=true;status.textContent="Sending your inquiry…";
       const timer=setTimeout(()=>{if(!pending||pending.token!==token)return; frame.remove();pending=null;button.disabled=false;status.textContent="No confirmation of dispatch. Do not send it again immediately; please contact us: archiviz.pl@gmail.com.";},25000);

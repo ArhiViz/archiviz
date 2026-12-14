@@ -362,9 +362,9 @@ if (plans) {
   const minus = pick('#plan-minus'), plus = pick('#plan-plus');
   const labels = pick('#plan-room-labels'), furniture = pick('#plan-furniture'), remarks=pick('#plan-remarks');
   const tiers = [...plans.querySelectorAll('[data-plan-tier]')];
-  let count = 30;
+  const minimum=10, unit=80;
+  let count=minimum;
   const money = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0')+' zł';
-  const unit = n => n >= 50 ? 175 : n >= 30 ? 200 : 225;
   const plural = n => n%10>=2 && n%10<=4 && !(n%100>=12 && n%100<=14) ? 'mieszkania' : 'mieszkań';
   const packageLink=pick('#plan-package-mail');
   packageLink.addEventListener('click',()=>{
@@ -387,21 +387,21 @@ if (plans) {
   function update(n, syncInput=true, animate=true) {
     if(!Number.isFinite(n))n=count;
     const prev=count;
-    count=Math.max(20,Math.min(999,Math.round(n)));
+    count=Math.max(minimum,Math.min(999,Math.round(n)));
     const rangeMax=Math.max(100,count,Number(slider.max));
     slider.max=String(rangeMax);
     slider.value=String(count);
-    slider.style.setProperty('--range-fill',(100*(count-20)/(rangeMax-20))+'%');
+    slider.style.setProperty('--range-fill',(100*(count-minimum)/(rangeMax-minimum))+'%');
     slider.setAttribute('aria-valuetext',count+' '+plural(count));
     const maxLabel=pick('[data-range-max]');
     maxLabel.textContent=String(rangeMax);
-    pick('.plan-ticks').style.setProperty('--tick50',(3000/(rangeMax-20))+'%');
-    pick('.plan-ticks').style.setProperty('--tick30',(1000/(rangeMax-20))+'%');
+    pick('.plan-ticks').style.setProperty('--tick50',(100*(50-minimum)/(rangeMax-minimum))+'%');
+    pick('.plan-ticks').style.setProperty('--tick30',(100*(30-minimum)/(rangeMax-minimum))+'%');
     if(syncInput)number.value=String(count);
-    minus.disabled=count===20; plus.disabled=count===999;
-    tiers.forEach((b,i)=>b.setAttribute('aria-pressed',String((count>=50?2:count>=30?1:0)===i)));
+    minus.disabled=count===minimum; plus.disabled=count===999;
+    tiers.forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.planTier)===count)));
     pick('#plan-total-label').textContent=count+' '+plural(count);
-    unitNode.textContent=money(unit(count)); totalNode.textContent=money(count*unit(count));
+    unitNode.textContent=money(unit); totalNode.textContent=money(count*unit);
     if(animate&&prev!==count&&!reduce.matches&&typeof totalNode.animate==='function'){
       totalNode.getAnimations().forEach(x=>x.cancel());
       totalNode.animate([{opacity:.63,transform:'translateY(3px)'},{opacity:1,transform:'translateY(0)'}],{duration:270,easing:'ease-out'});
@@ -415,7 +415,7 @@ if (plans) {
   plus.addEventListener('click',()=>update(count+1));
   tiers.forEach(b=>b.addEventListener('click',()=>update(Number(b.dataset.planTier))));
   [labels,furniture,remarks].forEach(e=>e.addEventListener('input',paintLinks));
-  update(30,true,false);
+  update(minimum,true,false);
 }
 
 for(const card of document.querySelectorAll('[data-tour-card]')){

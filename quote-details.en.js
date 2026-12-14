@@ -8,7 +8,7 @@ function archivizQuoteDetails(get,service){
     'inside-render':['Wizualizacje wnętrz',350,"from "],
     'inside-design':['Wizualizacje wnętrz',1200,"from "],
     'inside-package':['Wizualizacje wnętrz',1800,"from "],
-    'plan-single':['Rzuty 3D mieszkań',250,'',' / mieszkanie'],
+    'plan-single':['Rzuty 3D mieszkań',120,'',' / apartment'],
     'card-template':['Karty mieszkań',400,'',' jednorazowo']
   };
   const key=get('oferta');
@@ -22,8 +22,8 @@ function archivizQuoteDetails(get,service){
     return lines;
   }
   const raw=get('liczba'), n=/^\d{1,3}$/.test(raw)?Number(raw):0;
-  if(key==='plan-package'&&service==='Rzuty 3D mieszkań'&&n>=20){
-    const unit=n>=50?175:n>=30?200:225;
+  if(key==='plan-package'&&service==='Rzuty 3D mieszkań'&&n>=10){
+    const unit=80;
     const lines=["Number of apartments: "+n+'.',"Rate per apartment: "+money(unit)+'.',"Estimated total: "+window.archivizUSDFormat(n*window.archivizUSDPrice(unit))+'.'];
     if(/^[01]$/.test(get('meble')))lines.push("Furniture: "+(get('meble')==='1'?'yes.':'no.'));
     if(/^[01]$/.test(get('nazwy')))lines.push("Room labels: "+(get('nazwy')==='1'?'yes.':'no.'));

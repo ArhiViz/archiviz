@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Wizualizacje architektoniczne 3D, spacery 360° i filmy dla deweloperów oraz biur architektonicznych.">
 <title>ARCHIVIZ | Wizualizacje architektoniczne 3D</title><link rel="icon" href="assets/znak.svg"><link rel="stylesheet" href="style.css?v=hover-video-1">
-<script src="script.js?v=91" defer></script>
+<script src="script.js?v=plan-rate-1" defer></script>
 <link rel="stylesheet" href="responsive.css?v=mobile-pairs-1"><link rel="stylesheet" href="exterior-color-v87.css"><link rel="stylesheet" href="od-ukladu-v95.css?v=plan-large-1"><link rel="stylesheet" href="oferta-portfolio-v115.css"><link rel="stylesheet" href="home-films-v122.css"><script defer src="home-films-v122.js"></script><link rel="stylesheet" href="tour-alignment-v124.css"><link rel="stylesheet" href="marketing-portfolio-v129.css">
 <script defer src="marketing-portfolio-v129.js"></script><style>#uslugi-dodatkowe .compare-rooftop,#uslugi-dodatkowe .compare-motion{aspect-ratio:16/9;width:100%}.compare-rooftop .compare-shot{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:none}.compare-rooftop .compare-before .compare-shot{filter:none}.compare-motion .compare-shot{display:block;width:100%;height:100%;object-fit:cover;background:none}.compare-motion .compare-before .compare-shot{filter:none}.compare-motion .compare-divider{z-index:2}.compare-motion .compare-range{z-index:3}.compare-motion video{transform:scale(var(--quality-zoom,1));transform-origin:50% 50%}@media(prefers-reduced-motion:reduce){.compare-motion video{transform:none}}.video-quality-controls{display:flex;align-items:center;gap:.55rem;margin-top:.32rem}.video-quality-play{width:2rem;height:1.75rem;padding:0;border:1px solid #416777;border-radius:.3rem;background:#0b1c28;color:#e3ffff;cursor:pointer;font:inherit}.video-quality-seek{flex:1;min-width:0;margin:0;accent-color:#69ebe5}.video-quality-controls :focus-visible{outline:2px solid #7dfff8;outline-offset:3px}</style><style>@media(pointer:coarse){.video-quality-controls{gap:.65rem}.video-quality-play{width:2.75rem;height:2.75rem}.video-quality-seek{min-height:2.75rem}.compare-motion .compare-divider span{width:2.75rem;height:2.75rem}}</style><link rel="alternate" hreflang="pl" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="stylesheet" href="language-v144.css"><script src="language.js"></script></head>
 <body>
@@ -179,31 +179,31 @@
         <label><input id="plan-furniture" type="checkbox" checked> Umeblowanie</label>
         <label><input id="plan-room-labels" type="checkbox"> Nazwy pomieszczeń</label>
       </fieldset>
-      <div class="plan-single-price"><p><strong>250 zł</strong> <span>/ mieszkanie</span></p><a class="btn" id="plan-single-mail" href="kontakt.html?oferta=plan-single#zapytanie">Zamów rzut 3D</a></div>
+      <div class="plan-single-price"><p><strong>120 zł</strong> <span>/ mieszkanie</span></p><a class="btn" id="plan-single-mail" href="kontakt.html?oferta=plan-single#zapytanie">Zamów rzut 3D</a></div>
     </article>
     <article class="plan-package" aria-labelledby="plan-package-title">
       <p class="exterior-index">02</p><h3 id="plan-package-title">Pakiet dla dewelopera</h3>
-      <p>Więcej mieszkań, niższa cena za sztukę.</p>
+      <p>80 zł za mieszkanie w pakiecie od 10 mieszkań.</p>
       <div class="plan-art plan-package-art" role="img" aria-label="Trzy przykładowe rzuty 3D mieszkań"></div>
-      <div class="plan-tiers" role="group" aria-label="Progi cenowe pakietu">
-        <button type="button" class="plan-tier" data-plan-tier="20" aria-pressed="false"><span>20–29</span><small>mieszkań</small><strong>225 zł <small>/ szt.</small></strong></button>
-        <button type="button" class="plan-tier" data-plan-tier="30" aria-pressed="true"><span>30–49</span><small>mieszkań</small><strong>200 zł <small>/ szt.</small></strong></button>
-        <button type="button" class="plan-tier" data-plan-tier="50" aria-pressed="false"><span>50+</span><small>mieszkań</small><strong>175 zł <small>/ szt.</small></strong></button>
+      <div class="plan-tiers" role="group" aria-label="Szybki wybór liczby mieszkań">
+        <button type="button" class="plan-tier" data-plan-tier="10" aria-pressed="true"><span>10</span><small>mieszkań</small></button>
+        <button type="button" class="plan-tier" data-plan-tier="30" aria-pressed="false"><span>30</span><small>mieszkań</small></button>
+        <button type="button" class="plan-tier" data-plan-tier="50" aria-pressed="false"><span>50</span><small>mieszkań</small></button>
       </div>
       <div class="plan-controls">
         <label for="plan-qty">Liczba mieszkań</label>
         <div class="plan-stepper">
           <button type="button" id="plan-minus" aria-label="Odejmij jedno mieszkanie">−</button>
-          <input id="plan-qty" type="number" min="20" max="999" step="1" value="30" inputmode="numeric">
+          <input id="plan-qty" type="number" min="10" max="999" step="1" value="10" inputmode="numeric">
           <button type="button" id="plan-plus" aria-label="Dodaj jedno mieszkanie">+</button>
         </div>
       </div>
       <label class="sr" for="plan-range">Liczba mieszkań, suwak</label>
-      <input id="plan-range" type="range" min="20" max="100" step="1" value="30" aria-describedby="plan-range-note">
-      <div id="plan-range-note" class="plan-ticks" aria-hidden="true"><span>20</span><span>30</span><span>50</span><span data-range-max>100</span></div>
+      <input id="plan-range" type="range" min="10" max="100" step="1" value="10" aria-describedby="plan-range-note">
+      <div id="plan-range-note" class="plan-ticks" aria-hidden="true"><span>10</span><span>30</span><span>50</span><span data-range-max>100</span></div>
       <dl class="plan-totals" aria-live="polite">
-        <div><dt>Cena za mieszkanie</dt><dd id="plan-unit">200 zł</dd></div>
-        <div><dt>Razem za <span id="plan-total-label">30 mieszkań</span></dt><dd id="plan-total">6 000 zł</dd></div>
+        <div><dt>Cena za mieszkanie</dt><dd id="plan-unit">80 zł</dd></div>
+        <div><dt>Razem za <span id="plan-total-label">10 mieszkań</span></dt><dd id="plan-total">800 zł</dd></div>
       </dl>
       <details class="plan-details"><summary>Dostosuj zakres</summary><label for="plan-remarks">Dodatkowe wymagania</label><textarea id="plan-remarks" rows="2" placeholder="Np. kilka wariantów lub konkretne formaty plików"></textarea></details>
       <a class="btn primary plan-mail" id="plan-package-mail" href="kontakt.html?oferta=plan-package#zapytanie">Zapytaj o pakiet</a>
