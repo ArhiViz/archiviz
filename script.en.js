@@ -463,7 +463,7 @@ for(const card of document.querySelectorAll('[data-card-calc]')){
     if(isBundle){
       mail.href=inquiryLink('cards-package',{liczba:count,zakres:options.map(x=>x.checked?'1':'0').join('')});
     }else{
-      const addition=template.checked?400:0,subtotal=count*window.archivizUSDPrice(35),total=subtotal+window.archivizUSDPrice(addition);
+      const addition=template.checked?400:0,subtotal=count*22,total=subtotal+window.archivizUSDPrice(addition);
       const small=card.querySelector('#card-count-total'),sum=card.querySelector('#card-grand-total');
       small.textContent=count+' '+(count===1?"sheet":count%10>=2&&count%10<=4&&!(count%100>=12&&count%100<=14)?"sheets":"sheets");
       card.querySelector('#card-subtotal').textContent=window.archivizUSDFormat(subtotal);

@@ -31,7 +31,8 @@ function archivizQuoteDetails(get,service){
   }
   if(key==='cards'&&service==='Karty mieszkań'&&n>0){
     const withTemplate=get('szablon')==='1';
-    return ["Number of sheets: "+n+" × "+money(35)+".","Template design: "+(withTemplate?money(400)+".":'no.') ,"Estimated total: "+window.archivizUSDFormat(n*window.archivizUSDPrice(35)+(withTemplate?window.archivizUSDPrice(400):0))+'.'];
+    const unitUSD=22;
+    return ["Number of cards: "+n+".","Rate per card: "+window.archivizUSDFormat(unitUSD)+".","Template design: "+(withTemplate?money(400)+".":'no.'),"Estimated total: "+window.archivizUSDFormat(n*unitUSD+(withTemplate?window.archivizUSDPrice(400):0))+"."];
   }
   if(key==='cards-package'&&service==='Karty mieszkań'&&n>0){
     const scope=["3D floor plan preparation","Sales sheet template design","Apartment sales sheet production"];

@@ -214,7 +214,7 @@ if(contactForm){
       post.hidden=true;post.method='POST';post.action=endpoint;post.target=frame.name;
       const payload={token,origin:location.origin,subject,...Object.fromEntries(values)};
       for(const field of settings)payload[field]=params.get(field)||'';
-      if((key==='plan-single'||key==='plan-package')&&rows.length){
+      if((key==='plan-single'||key==='plan-package'||key==='cards')&&rows.length){
         payload.oferta='';
         const heading="Indicative estimate shown on the site:";
         const addendum=[heading,...rows].join('\n');
