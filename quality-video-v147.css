@@ -1,4 +1,4 @@
 .compare-motion .video-quality-low-canvas{object-fit:fill;image-rendering:pixelated}
 .compare-motion :is(.video-quality-low-canvas,.video-quality-low-poster){transform:none}
-.compare-motion .compare-before .compare-shot:is(.video-quality-low-canvas,.video-quality-low-poster){filter:blur(2.4px) saturate(.72) contrast(.86)}
+.compare-motion .compare-before .compare-shot:is(.video-quality-low-canvas,.video-quality-low-poster){filter:saturate(.72) contrast(.86)}
 .quality-compare[data-quality-video] .compare-motion video{transform:none}
