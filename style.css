@@ -428,16 +428,17 @@ body:has(.dusk-hero) .cover-header{position:absolute;inset:0 0 auto;background:t
 .interior-stage .exterior-card-head{min-height:clamp(8.7rem,12.25vw,10.75rem)}
 .interior-stage .exterior-card:nth-child(2) h3{max-width:18ch}
 .interior-stage .exterior-package{border:1px solid #5ae9e0a0;border-top:3px solid #56f1e8}
-.interior-ambient{position:absolute;z-index:-1;pointer-events:none;right:0;top:.7rem;width:min(61vw,900px);aspect-ratio:790/180;opacity:.9;isolation:isolate;mask-image:linear-gradient(90deg,transparent 1%,#000 46%);overflow:hidden}
-.interior-ambient::before{content:"";position:absolute;inset:0;background:url("assets/wizualizacje-wnetrz.webp") no-repeat 100% 5.85% / 183.291139% 603.333333%;mask-image:linear-gradient(180deg,transparent 1%,#000 22%,#000 64%,transparent 100%)}
+.interior-ambient{position:absolute;z-index:-1;pointer-events:none;inset-inline-end:0;top:-.5rem;width:min(67%,64rem);aspect-ratio:4/1;opacity:.94;isolation:isolate;mask-image:linear-gradient(90deg,transparent,#000 36%);overflow:hidden}
+.interior-ambient::before{content:"";position:absolute;inset:0;background:url("assets/wizualizacje-wnetrz.webp") no-repeat 100% 5.85% / 183.291139% 603.333333%;mask-image:linear-gradient(180deg,transparent 1%,#000 16%,#000 79%,transparent 100%)}
 .interior-ambient::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 82% 31%,#f0aa5e2a,transparent 31%);mix-blend-mode:screen;animation:interior-lamplight 8s ease-in-out infinite}
 @keyframes interior-lamplight{0%,100%{opacity:.32}50%{opacity:.9}}
 @media(hover:hover) and (pointer:fine){
   .interior-stage .exterior-card:hover .exterior-index i{box-shadow:0 0 14px #65fcf0}
   .interior-stage .exterior-card:hover h3{color:#c6fffa}
 }
-@media(max-width:980px){.interior-ambient{width:77vw;opacity:.55}.interior-stage .exterior-package .exterior-card-head{min-height:0}}
-@media(max-width:590px){.interior-ambient{width:100vw;right:-18vw;opacity:.34}.interior-stage .exterior-card-head{min-height:0}.interior-stage .exterior-intro{max-width:36ch}}
+@media(max-width:980px){.interior-stage .exterior-package .exterior-card-head{min-height:0}}
+@media(max-width:900px){.interior-ambient{position:relative;z-index:0;inset:auto;width:min(100%,46rem);margin:.35rem auto 1rem;aspect-ratio:3.7/1;opacity:.92;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}}
+@media(max-width:590px){.interior-stage .exterior-card-head{min-height:0}.interior-stage .exterior-intro{max-width:36ch}}
 @media(prefers-reduced-motion:reduce){.interior-ambient::after{animation:none}}
 
 .plan-single-art{--plan-ratio:645/523;--plan-size:220.000000% 211.854685%;--plan-pos:7.622739% 62.564103%}
