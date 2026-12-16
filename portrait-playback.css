@@ -1,0 +1,10 @@
+/* Fit the player itself to the portrait stream instead of letterboxing inside a wider box. */
+.case-video .case-hero-media video.portrait-fit {
+  width:min(100%, 430px, 36.5625vh); height:auto; max-height:none;
+  aspect-ratio:9/16; object-fit:contain; border:0;
+}
+.motion-player video.portrait-fit {
+  width:min(100%, 42.75vh); height:auto; max-height:none;
+  aspect-ratio:9/16; object-fit:contain; margin-inline:auto; border:0;
+}
+.motion-player:has(video.portrait-fit) figcaption { text-align:center; }

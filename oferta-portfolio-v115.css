@@ -2,7 +2,10 @@
 .interior-stage .ext-shot.portfolio-shot::before{display:none}
 .interior-stage .portfolio-shot img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
 .interior-stage .int-01-2 img,.interior-stage .int-03-4 img{object-position:center 55%}
-.interior-stage .interior-ambient::before{background:url("assets/projects/nowy-horyzont/a013.webp") no-repeat center 58% / cover}
+/* The fade is in the image alpha: avoid nested masks/blend layers at browser zoom. */
+.interior-stage .interior-ambient{background:url("assets/projects/nowy-horyzont/banner-fade-wide.webp") center / 100% 100% no-repeat;opacity:1;mask-image:none;isolation:auto}
+.interior-stage .interior-ambient::before,.interior-stage .interior-ambient::after{content:none}
+@media(max-width:900px){.interior-stage .interior-ambient{background-image:url("assets/projects/nowy-horyzont/banner-fade-narrow.webp")}}
 .spacery-360-stage .tour-live{position:relative;aspect-ratio:16/13;min-height:0;overflow:hidden;background:#0e2234;border-radius:.45rem}
 .spacery-360-stage .tour-live iframe{position:absolute;inset:0;display:block;border:0;width:100%;height:100%}
 .spacery-360-stage .tour-live-links{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45rem .9rem}
