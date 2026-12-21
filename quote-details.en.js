@@ -77,7 +77,7 @@ function archivizQuoteDetails(get,service){
   if(key==='extras'&&service==='Usługi dodatkowe'){
     const catalog=new Map([
       ['print',["Print-Ready Image Preparation",100]],['logo',["Development Logo",160]],
-      ['video-4k',["4K Video Upscaling",200]],['render-4k',["4K Rendering Enhancement",99]]
+      ['video-4k',["4K Video Upscaling (up to 30 sec)",200]],['render-4k',["4K Rendering Enhancement",99]]
     ]);
     const selected=[...new Set((get('uslugi')||'').split(','))].filter(id=>catalog.has(id)).map(id=>catalog.get(id));
     if(selected.length)return [...selected.map(([name,price])=>name+': '+money(price)+'.'),"Estimated total: "+window.archivizUSDFormat(selected.reduce((sum,row)=>sum+window.archivizUSDPrice(row[1]),0))+'.'];
