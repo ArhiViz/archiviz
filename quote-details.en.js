@@ -43,7 +43,8 @@ function archivizQuoteDetails(get,service){
   ]
 };
   if(Object.prototype.hasOwnProperty.call(customBase,key)&&service===customBase[key][0]){
-    return ["Indicative starting price: "+customBase[key][1]+".","Final price confirmed by custom quote."];
+    const terms=(key==='film-estate'||key==='film-home')?["Starting rate assumes a usable 3D model. Modelling from drawings is quoted separately."]:[];
+    return ["Indicative starting price: "+customBase[key][1]+".",...terms,"Final price confirmed by custom quote."];
   }
   const fixed=Object.prototype.hasOwnProperty.call(base,key)?base[key]:null;
   if(fixed&&service===fixed[0]){
