@@ -12,6 +12,39 @@ function archivizQuoteDetails(get,service){
     'card-template':['Karty mieszkań',400,'',' jednorazowo']
   };
   const key=get('oferta');
+  const customBase={
+  "tour-home": [
+    "Spacery wirtualne 360°",
+    "$600"
+  ],
+  "tour-estate": [
+    "Spacery wirtualne 360°",
+    "$1,125"
+  ],
+  "film-estate": [
+    "Animacja architektoniczna",
+    "$22.50 per second"
+  ],
+  "film-home": [
+    "Animacja architektoniczna",
+    "$22.50 per second"
+  ],
+  "film-ai": [
+    "Wideo AI",
+    "$225"
+  ],
+  "marketing-start": [
+    "Pełny marketing projektu",
+    "$1,500"
+  ],
+  "marketing-plus": [
+    "Pełny marketing projektu",
+    "$3,000"
+  ]
+};
+  if(Object.prototype.hasOwnProperty.call(customBase,key)&&service===customBase[key][0]){
+    return ["Indicative starting price: "+customBase[key][1]+".","Final price confirmed by custom quote."];
+  }
   const fixed=Object.prototype.hasOwnProperty.call(base,key)?base[key]:null;
   if(fixed&&service===fixed[0]){
     const lines=["Indicative price: "+fixed[2]+(key==='plan-single'?window.archivizUSDFormat(50):money(fixed[1]))+(fixed[3]||'')+'.'];
