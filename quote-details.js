@@ -42,7 +42,7 @@ function archivizQuoteDetails(get,service){
   if(key==='extras'&&service==='Usługi dodatkowe'){
     const catalog=new Map([
       ['print',['Przygotowanie obrazu do druku',100]],['logo',['Logo inwestycji',160]],
-      ['video-4k',['Poprawa jakości wideo do 4K',200]],['render-4k',['Ulepszenie wizualizacji do 4K',99]]
+      ['video-4k',['Poprawa jakości wideo do 4K (do 30 s)',200]],['render-4k',['Ulepszenie wizualizacji do 4K',99]]
     ]);
     const selected=[...new Set((get('uslugi')||'').split(','))].filter(id=>catalog.has(id)).map(id=>catalog.get(id));
     if(selected.length)return [...selected.map(([name,price])=>name+': '+money(price)+'.'),'Szacunkowa suma: '+money(selected.reduce((sum,row)=>sum+row[1],0))+'.'];
