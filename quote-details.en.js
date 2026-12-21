@@ -31,7 +31,7 @@ function archivizQuoteDetails(get,service){
   ],
   "film-ai": [
     "Wideo AI",
-    "$300"
+    "$300 / 15 sec"
   ],
   "marketing-start": [
     "Pełny marketing projektu",
