@@ -3,8 +3,8 @@ function archivizQuoteDetails(get,service){
   const money=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' zł';
   const base={
     'outside-building':['Wizualizacje zewnętrzne',350,'od '],
-    'outside-estate':['Wizualizacje zewnętrzne',900,'od '],
-    'outside-package':['Wizualizacje zewnętrzne',2400,'od '],
+    'outside-estate':['Wizualizacje zewnętrzne',650,'od '],
+    'outside-package':['Wizualizacje zewnętrzne',1950,'od '],
     'inside-render':['Wizualizacje wnętrz',350,'od '],
     'inside-design':['Wizualizacje wnętrz',1200,'od '],
     'inside-package':['Wizualizacje wnętrz',1800,'od '],
