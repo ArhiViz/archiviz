@@ -52,7 +52,7 @@
 .lv-graphic-grid figure{padding:.7rem;border:1px solid var(--border);border-radius:.5rem}
 .lv-graphic-grid figure:not(:first-child) img{aspect-ratio:3/1}
 @media(max-width:700px){.lv-identity-main,.lv-graphic-grid{grid-template-columns:1fr}}
-.lv-cast img{aspect-ratio:4/5;object-fit:contain;object-position:center;background:#0d2234}
+.lv-cast img{aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;background:#0d2234}
 .lv-production{margin:0;padding:0;list-style:none;position:relative}
 .lv-production::before{content:"";position:absolute;inset:1.55rem auto 1.55rem .39rem;width:1px;background:linear-gradient(#efd0aa 0%,#80dbe5 92%,transparent)}
 .lv-production-step{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(1.15rem,4vw,4.2rem);padding:clamp(1.25rem,3vw,2.4rem) 0 clamp(1.25rem,3vw,2.4rem) clamp(1.75rem,4vw,3.8rem);min-width:0}
